@@ -13,6 +13,11 @@ supersedes: []
 > faiths, rites of distance, shared religious space and the station's treatment of belief. See
 > `README.md` for the authoring conventions.
 
+### The Practice Note {#practice-note}
+
+> **Authoring reference retained for link continuity.** The Practice Note and belief-coverage
+> requirements are in `COMMISSION.md` §4F. This preface is excluded from world prose.
+
 ## What crossed and what changed
 
 The departure ships carried faith unevenly. Some communities brought libraries, teachers and
@@ -28,6 +33,13 @@ Covenant traditions changed around the fact of landfall. Some keep exact forms b
 makes continuity precious. Others treat any place that sustains life and receives strangers justly
 as promised ground. Their arrival rites are held at airlocks, first wells and working gardens rather
 than at scenery chosen for grandeur.
+
+Greening has given covenant houses an argument their departure libraries could not settle. Some
+keep an old sealed garden as sacred ground even after a world has breathable air. Others carry
+the gathering outdoors, where children scatter seeds beyond the walls their ancestors depended
+on. A house may preserve its old doorway and hold services on both sides. The argument reaches
+families as a practical choice about where a wedding will be held, and whose grandparents will
+agree to attend.
 
 Traditions of impermanence also found new language in the crossings. They treat departure as a
 lesson in attachment without declaring that grief is a mistake. A common practice is to give one
@@ -189,29 +201,16 @@ contact names, care obligations, memorial records and the wishes needed when a r
 The custom extends the household Second Address: faith is expected to survive an
 evacuation without making people return for an object.
 
-## Belief on the station
-
-Settlement Radio reports religion as part of ordinary life. It carries reflections, interviews,
-observance coverage, doubt and disagreement, but does not decide whether a belief is true. A guest
-speaks for their own community and experience, not for everyone who shares a label. A presenter may
-ask who performs a rite, who does the work, who may leave and what the practice costs. Ridicule and
-conversion appeals both avoid those questions, so neither is treated as useful radio.
+## Lumen and doubt
 
 The Lumen Festival's shared lighting is fixed among the observances. Faith adds
 the difference inside that common act. Some houses pray after the lamps are lit; some read names;
 some sit together without doctrine; some households simply enjoy the light. No creed owns the
 festival, and participation does not require a person to explain what the lamps mean to them.
 
-### The Practice Note {#practice-note}
-
-Every station item about belief carries a Practice Note for the presenter. It identifies what
-people actually do, who performs the work, whether participation is voluntary and which material
-constraint shapes the practice. Claims about the divine are attributed to believers in their own
-terms. The station neither endorses them nor turns them into a joke.
-
-Doubt is covered as practice too: the person attending for family, the believer changing a word and
-the household keeping a rite after losing its doctrine. Neither belief nor disbelief is spared the
-ordinary questions of conduct, cost and care.
+Religious life also includes the singer who comes for the chorus, the believer changing a word
+and the household keeping a rite after losing its doctrine. On a long voyage, close friends may
+share every meal and give entirely different accounts of what carries them through the dark.
 
 ## Canon facts
 
@@ -235,6 +234,7 @@ ordinary questions of conduct, cost and care.
    Continuists record unfinished responsibilities and ask who will freely accept them.** {#fact:faith-009}
 10. **Settlement Radio lets guests describe their own belief and doubt but does not make one speaker
     representative of a whole tradition or ask the presenter to decide whether doctrine is true.** {#fact:faith-010}
+    <!-- canon: {"status": "retired"} -->
 11. **Traditions of impermanence often mark departure by giving an ordinary possession to someone
     staying behind, treating release as a practice without declaring attachment or grief wrong.** {#fact:faith-011}
 12. **Covenant traditions divide between exact preservation and local reinterpretation; many hold
@@ -247,6 +247,7 @@ ordinary questions of conduct, cost and care.
     custom, quiet room or company — before asking anything about doctrine.** {#fact:faith-015}
 16. **A Practice Note requires a station item on religion to name what people do, who does the work,
     whether participation is voluntary and which material constraint shapes the practice.** {#fact:faith-016}
+    <!-- canon: {"status": "retired"} -->
 17. **Cold Harbor's Night Houses extend the Night Answer by taking turns monitoring the local channel
     and stopping a meeting until a household, vehicle or watch post answers the caller.** {#fact:faith-017}
 18. **Forge's Unanswered Knock is made once on a dead worker's bench, tool chest or usual rail; the
@@ -259,3 +260,6 @@ ordinary questions of conduct, cost and care.
     assent; the attendee need not recite, kneel, signal agreement or explain themselves.** {#fact:faith-021}
 22. **The Shared Table Rule lets a group keep its food customs but bars rites using communal kitchens
     from making a meal conditional on prayer or membership.** {#fact:faith-022}
+23. **Covenant houses on greened worlds disagree over retaining old sealed gardens as sacred
+    ground or moving gatherings into the open landscape. Some keep services on both sides of the
+    old doorway; families can disagree over where a wedding belongs.** {#fact:faith-greened-ground}

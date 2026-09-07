@@ -221,11 +221,12 @@ comparison Recall@10 or Recall@40; those need the running retriever and fixed re
 | `41-crime.md` | crime | `78-communication.md` | logistics |
 | `45-conflict.md` | conflict | `80-cosmos.md` | geography |
 
-All seventeen domains have content across 28 world files. The current corpus has 429 numbered
-entries: 421 active and eight retained as retired history. The original identity migration's 381
+All seventeen domains have content across 28 world files. The current corpus has 443 numbered
+entries: 431 active and twelve retained as retired history. The original identity migration's 381
 keys remain. The foundation revision and its future-capability correction added 25 entries; the
-institutions revision adds 23 and retires six duplicates, production-only instructions or replaced
-claims. Earlier assertion identities and retired wording remain available as historical evidence.
+institutions revision added 23 and retired six duplicates, production-only instructions or replaced
+claims. The culture revision adds 14 entries and retires four production-only assertions; their
+editorial requirements remain in COMMISSION §4F. Earlier assertion identities and retired wording remain available as historical evidence.
 `51-observances.md` still lacks its fact list and therefore fails `canon-lint` until the observance
 revision. A domain count or a twelve-fact retrieval cap does not prove coverage or variety: check
 the questions a programme needs to answer and the distinct particulars available to it.

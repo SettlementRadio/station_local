@@ -40,7 +40,7 @@ purposes often disagreed.
 
 ### The Blue Lesson {#blue-lesson}
 
-The Blue Lesson is the Earth unit inside the Common Lessons taught to every settled child. It
+The Blue Lesson is the Earth unit inside the Common Lessons intended for every settled child. It
 begins with the physical world: oceans, continents, moving weather, the old moon, the diversity of
 life and the difference between a native biosphere and a human-made one. It then separates three
 columns on the classroom board: what the records establish, what a particular settlement believes,

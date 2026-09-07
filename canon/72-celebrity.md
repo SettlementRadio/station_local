@@ -11,7 +11,7 @@ supersedes: []
 > **Cornerstone file — how a private person becomes a public name across the relay lag.** Living
 > musicians, racers, presenters and officials belong to generated world state; this file pins the
 > durable customs around them and the dead figures whose reputations have become part of the
-> culture. Settlement Radio's own presenters remain working voices rather than conventional
+> culture. Coverage boundaries are in `COMMISSION.md` §4F. Settlement Radio's own presenters remain working voices rather than conventional
 > celebrities, as fixed in `../core/STATION.md`. See `README.md` for the authoring conventions.
 
 ## A name crosses faster than a person
@@ -31,8 +31,9 @@ several versions of themselves, each true to a different audience for a little w
 
 Most fame remains local. The person who calls the ice races, the singer who keeps the storm-season
 dance hall full, the patient chair of a port inquiry: these people can matter intensely without
-ever becoming network names. The settled worlds do not treat that as lesser fame. A reputation is
-measured by who relies on it, not only by how far it travels. Network fame is simply the rare case
+ever becoming network names. Local loyalty can outlast a network fashion. Promoters nevertheless offer
+larger halls to a recognised network name, and home audiences can resent being treated as a
+rehearsal for somewhere else. Network fame is simply the rare case
 in which enough local audiences recognise the same name.
 
 ### The Relay List {#relay-list}
@@ -44,11 +45,13 @@ by local desks and repeated over the public channels; no office owns the whole l
 world cuts its own edition. To have "made the List" means only that a name is being discussed in
 more than one place. It is not a ranking, an award or a guarantee that the discussion is kind.
 
-The List is deliberately plain. An entry says what happened, where the report came from and when a
-reply was requested. Commentary is added by the receiving desk, which is why the same quarrel can
-sound comic on one world and grave on another. False notices do get through, but a desk that passes
-too many of them soon finds its contributions carried with a warning or omitted. Reputation keeps
-the reputation business honest more effectively than any distant authority could.
+The List is deliberately plain. An entry says what happened, where the report came from and when
+a reply was requested. Commentary is added by the receiving desk, which is why the same quarrel
+can sound comic on one world and grave on another. False notices do get through, but a desk that
+passes too many of them soon finds its contributions carried with a warning or omitted. A
+popular desk can survive several such mistakes. Small contributors have a harder time recovering
+trust, and an omitted correction can keep travelling in old copies long after the originating
+desk has repaired its own edition.
 
 ### The Reply Mark {#reply-mark}
 
@@ -65,8 +68,8 @@ Physical appearances matter because bodies still travel at the speed of ships. A
 musician does not skim through a string of settlements for brief engagements. They take a long
 route, stay long enough to work with local players, give several performances and leave behind a
 recording that will travel farther than they can. A cancelled arrival is therefore not a diary
-inconvenience but an empty hall, a stranded technical crew and months of work to rearrange. Good
-coverage names those people as readily as the missing star.
+inconvenience but an empty hall, a stranded technical crew and months of work to rearrange. A
+cancelled engagement can leave a local company paying rent on the empty room.
 
 ### The Arrival Rail {#arrival-rail}
 
@@ -81,8 +84,7 @@ Musicians build reputations through recordings, credits and the company they kee
 who wrote a piece, who played on it, which local workshop built the instrument and whether the
 headline performer remembers any of those names in public. Feuds most often begin around credit,
 money, missed appearances or a style borrowed without acknowledgement. They are followed with
-pleasure when the stakes are professional and with discomfort when real harm is involved. The
-station keeps the difference clear.
+pleasure when the stakes are professional and with discomfort when real harm is involved.
 
 Racers are known by earned call-names, but a call-name belongs partly to a crew. Mechanics, weather
 readers and course officials appear in the stories because no race is won by a pilot alone. Fans
@@ -105,11 +107,19 @@ life. A presenter can still become the subject of a light item after an on-air m
 appearance or a notable interview. The story is about the work and the shared joke, not access to
 the person behind it.
 
-Public tokens are small because mass is expensive. Signed cards, copied greetings, locally printed
-song sheets and cloth patches travel more easily than elaborate goods. Often only the design
-crosses the relay and each settlement makes its own version from available material. The variations
-become part of the pleasure: a Meridian racing patch and its Cold Harbor copy may share a call-name
-and almost nothing else.
+Public tokens made for carriage are usually small because mass is expensive. Signed cards,
+copied greetings, locally printed song sheets and cloth patches travel more easily than
+elaborate goods. Often only the design crosses the relay and each settlement makes its own
+version from available material. The variations become part of the pleasure: a Meridian racing
+patch and its Cold Harbor copy may share a call-name and almost nothing else. Collectors argue
+over whether an original pressing matters when the local copy is better made. A worn patch from
+a first public appearance can cost more than a new coat, while a household may treasure a freely
+copied greeting.
+
+Long residencies need rooms, crews and advance money. Venue owners and patrons can decide which
+performers a settlement hears in person. A network reputation helps secure backing; local
+companies sometimes pool guarantees to bring a less familiar work. Success can mean a full hall
+and enough surplus for the next invitation, while a poor run leaves the hosts dividing the bill.
 
 ## Names the record keeps
 
@@ -160,12 +170,6 @@ complaint, usually both.
 
 ## What a public name is owed
 
-Celebrity coverage is light in manner, not careless in substance. Work, appearances, public
-statements, professional rivalries and harmless vanities are fair material. Private grief, medical
-details, family members who did not seek attention and the suffering behind a public event are not
-converted into colour. A newsroom that cannot tell the difference loses contributors first and
-listeners soon after.
-
 There is no official table of fame. Chart positions come from airplay, standings come from results,
 and offices come from their own political processes; celebrity borrows from all three but governs
 none of them. The Relay List records attention without pretending to measure affection. A name may
@@ -214,3 +218,10 @@ ownership.
 15. **Celebrity coverage is limited to work, appearances, public statements, professional rivalries
     and harmless vanity; private grief, medical details and uninvolved family members are outside
     the story.** {#fact:celebrity-015}
+    <!-- canon: {"status": "retired"} -->
+16. **Venue owners, patrons and local companies fund performers' long residencies and influence
+    who appears in person. A cancelled or poorly attended run can leave local hosts paying for
+    rooms and crews.** {#fact:celebrity-residency-backing}
+17. **Collectors dispute the value of original celebrity tokens against locally made copies. A
+    worn patch associated with an early appearance can command a high price, while copied
+    greetings retain personal value.** {#fact:celebrity-token-collecting}

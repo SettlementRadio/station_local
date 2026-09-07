@@ -15,7 +15,18 @@ supersedes: []
 
 ## Schools and the Common Lessons
 
-Every settled child is schooled, and no two worlds school alike — except for the core they share. The Common Lessons are a relay-distributed curriculum kept in slow consensus across the settled worlds: the shared clock and how to read it, the distances learned by heart, the Compacts every settled person is taught to honour, the history of the crossings told plainly, and the practical competences — air, water, repair — that the frontier ethos holds no one should lack. Each world wraps the Lessons in its own language, faith, and local knowledge, so two children a month apart by ship learn the same spine of things inside very different schools. Children are schooled communally, in the household way; the teacher is a respected trade everywhere, and on small stations the teacher is usually also something else — medic, hydroponicist, archivist — because no skill travels alone out there.
+The Common Lessons are a relay-distributed curriculum kept in slow consensus: the shared clock,
+the distances, the Compacts, accounts of the crossings and practical competences in air, water
+and repair. Worlds teach this spine through different languages, histories and faiths. Schooling
+is widely expected and often communal. Missed passage, household work and disputed fees still
+interrupt it; ports with transient pupils keep places in lessons for children staying only a
+few days. Teachers argue about how much of a crossing's history fits inside the common version.
+
+On greened worlds, schools sometimes keep a survey airlock as the entrance to an open-air garden.
+Children walk through the old pressure doors carrying seedlings and forget to close them. Lessons
+compare early atmospheric records with the weather outside. In mixed-body classrooms, seats,
+handholds and working surfaces fit different reaches and ways of resting. Pupils are accustomed
+to a friend reading upside down; visiting adults take longer.
 
 ## Correspondence science
 
@@ -36,11 +47,25 @@ assemble large specialist teams and shared instruments. Small outposts rarely ca
 research depends on local ingenuity, visits and distant collaborators. The difference is access
 to people and facilities, not an inability of the whole civilisation to put experts in one room.
 
-Because the lag makes priority disputes both inevitable and unresolvable, custom has disarmed them: when two worlds reach the same result independently — and they constantly do — it is recorded as a **twin discovery**, both names attached, neither first. Arguing over precedence across weeks of lag is regarded as core vanity; the twin registry is one of the Settlement Council's quiet successes, and some researchers deliberately seek out a "twin" on a far world to check their work before they trust it.
+The **twin discovery** custom records independently reached results with both names attached,
+neither first. The Council's twin registry reduces arguments over which clock or delivery order
+deserves precedence. Researchers still quarrel over funding, instrument time and whether a claimed
+twin was independent at all. Some seek a distant group to check their work before publication;
+others resent sharing the name after spending years on the apparatus.
 
 ## Academies, practical schools, and the Circuit Scholars
 
-The core keeps the old academies — institutions older than some worlds, with archives, instruments, and the luxury of pure research; a frontier family that sends a child to a core academy is making a decade-long bet, and the child who returns (many do not return) comes back half a stranger. The frontier keeps practical schools instead, where research is indistinguishable from survival: better scrubbers, hardier crops, medicine that works in a two-room clinic. Neither tradition quite respects the other, and both are right about what the other is missing.
+The core keeps old academies with archives, large instruments and departments that can follow a
+question for generations. Frontier practical schools teach crops, medicine and the equipment a
+small settlement depends on. The division also supports a comfortable set of prejudices. Core
+laboratories build commercial devices; frontier observers spend whole careers studying a remote
+sun with no promised application. Cold Harbor's long night gives its observing schools a local
+following, including amateurs who argue about faint objects over breakfast.
+
+A distant academy can mean years away through study, work and the available return passage. Some
+students settle there, others return with a speciality their home had no place for before.
+Correspondence courses and Circuit Scholars give households other routes into learning. A family
+can be proud of an academy place and furious about what it costs.
 
 Between them travel the Circuit Scholars — teachers and researchers who ride the ships, teaching in transit and in port, carrying the newest work outward and the frontier's hard-won practical knowledge back in. A scholar's circuit takes years; crews prize them as passengers (a crossing with a scholar aboard is a crossing with a school in it), and a station that hosts one for a season treats it as a windfall. Medicine trains this way too: by apprenticeship, and by the relay casebooks — annotated case records that circulate on the queue, argued over and appended world by world, the profession's slow shared memory.
 
@@ -64,18 +89,28 @@ will permit. Neither the arguments nor the limits make curiosity disappear.
 
 ## Canon facts
 
-1. **The Common Lessons are a relay-distributed curriculum in slow consensus across the worlds — the shared clock, the distances by heart, the Compacts, the crossings, and the practical competences — each world wrapping the same spine in its own language and faith.** {#fact:knowledge-001}
+1. **The Common Lessons circulate by relay and cover the shared clock, distances, Compacts,
+    crossing histories and practical competences. Worlds teach them through local languages and
+    traditions; access to schooling can be interrupted by passage, fees or household work.** {#fact:knowledge-001}
 2. **Correspondence science can take seasons because bulk records, instrument access, experiments
     and analysis take time; short corrections can travel sooner, while great collaborations still
     grow through long exchanges between people who never meet.** {#fact:knowledge-002}
 3. **The proverb about a stranger repeating a result under another sun values independent
     scrutiny; experiments call for replication where possible, while unique observations need
     checks of records and interpretation rather than a repeat of the event itself.** {#fact:knowledge-003}
-4. **Twin discoveries are the custom that disarmed priority disputes: independent results reached on two worlds are recorded with both names attached, neither first — one of the Council's quiet successes.** {#fact:knowledge-004}
-5. **The core keeps the old academies and pure research; the frontier keeps practical schools where research is survival — neither tradition quite respects the other, and both are right about what the other is missing.** {#fact:knowledge-005}
+4. **The Council's twin registry co-credits independently reached discoveries without assigning
+    precedence. Funding, instrument access and the independence of a claimed twin can remain
+    disputed.** {#fact:knowledge-004}
+5. **Core academies support large specialist departments, while frontier practical schools
+    concentrate on local needs. Pure research also takes place on the frontier, including
+    observing schools and amateur astronomy on Cold Harbor.** {#fact:knowledge-005}
 6. **The Circuit Scholars ride the ships, teaching in transit and in port, carrying new work outward and frontier knowledge back; a crossing with a scholar aboard is a crossing with a school in it.** {#fact:knowledge-006}
 7. **Medicine is taught by apprenticeship and by the relay casebooks — annotated case records circulating on the queue, argued over and appended world by world, the profession's slow shared memory.** {#fact:knowledge-007}
 8. **Research continues to change propulsion, communications, materials and biological
     engineering; no faster-than-light machinery exists, mind-engineering remains restricted, and
     the Search for Others tests possibilities without treating silence as proof of an empty
     universe.** {#fact:knowledge-008}
+9. **Some schools on greened worlds keep survey airlocks at the entrance to open-air gardens.
+    Pupils compare early atmospheric records with the climate they now live in.** {#fact:knowledge-school-gardens}
+10. **Mixed-body classrooms provide seats, handholds and working surfaces for different reaches
+    and resting positions, allowing pupils of different human lineages to share lessons.** {#fact:knowledge-mixed-body-classrooms}

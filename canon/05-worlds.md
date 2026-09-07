@@ -147,7 +147,9 @@ living elsewhere.
 9. **A few settled worlds have native biospheres protected by compact and kept separate from
     introduced Earth life; their presence establishes neither human habitability nor that life is
     common throughout the universe.** {#fact:worlds-009}
-10. **The settled places number in the hundreds — worlds, moons, and major stations together, from planet-spanning core cities to ten-family outposts — and every settled child is taught that the count is approximate, because the far edge keeps its own ledger.** {#fact:worlds-010}
+10. **The settled places number in the hundreds, from planet-spanning core cities to ten-family
+    outposts. The Common Lessons teach this count as approximate because the far edge keeps its
+    own ledger.** {#fact:worlds-010}
 11. **The connected settled region occupies one compact system of three stars: an inner pair
     separated by tens of astronomical units and a third at a few hundred. Worlds, moons, habitats
     and major stations together make up its hundreds of settled places.** {#fact:worlds-stellar-family}

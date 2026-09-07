@@ -28,7 +28,13 @@ supersedes: []
 
 ## Legends of the Silence
 
-**The Quiet Engineer.** The name is lost; only the deed is kept. Somewhere in the worst of the Silence, one keeper stayed with a failing relay and kept it alive alone — patching, rationing, transmitting the maintenance beacon on schedule — for some forty years. When a ship finally reached the node, the relay was working and the keeper was long dead, logs in order, tools cleaned and racked. The Children of the Signal keep the Quiet Engineer as their patron-legend, and relay technicians across the worlds still rack their tools at shift's end "for the Quiet one." Every region of the settled worlds is certain the relay was theirs.
+**The Quiet Engineer.** The name is lost; only the deed is kept. In the story, somewhere in the
+worst of the Silence, one keeper stayed with a failing relay and kept it alive alone — patching,
+rationing, transmitting the maintenance beacon on schedule — for some forty years. When a ship
+finally reached the node, the relay was working and the keeper was long dead, logs in order,
+tools cleaned and racked. The Children of the Signal keep the Quiet Engineer as their patron-
+legend, and relay technicians across the worlds still rack their tools at shift's end "for the
+Quiet one." Every region of the settled worlds is certain the relay was theirs.
 
 **Verene Mere, the Mercy Round.** A Silence-era physician who rode a circuit of cut-off worlds by ship, carrying medicine, technique, and news of who still lived — decades of crossings, most of them one-way risks. Frontier medics still call a tour of remote settlements *riding the Mercy Round*, and the phrase is the profession's highest compliment. The records disagree about almost everything else: whether Mere was one person or a title passed between physicians, and the medics like it that way — it means anyone can pick the Round up.
 
@@ -54,13 +60,32 @@ supersedes: []
 
 1. **The station's founders remain nameless by old custom.** {#fact:figures-001}
 2. **Marah Onduile, the Wayfinder, is the diaspora-era navigator credited with charting the first stable lanes — claimed by half a dozen worlds at once, invoked to cool precedence quarrels; a clean route is still said to be "onduiled."** {#fact:figures-002}
-3. **Brekka Voss, the Rediscoverer, found the first of the lost worlds in the Reconnection; her logs founded the navigator-archaeologist craft, and the rediscovered world tells the story differently — both versions are told.** {#fact:figures-003}
-4. **The Quiet Engineer — name lost, deed kept — tended a failing relay alone for some forty years of the Silence and was found long dead with the relay working; patron-legend of the Children of the Signal, and technicians still rack their tools "for the Quiet one."** {#fact:figures-004}
-5. **Verene Mere, the Mercy Round, was the Silence-era physician who rode a circuit of cut-off worlds carrying medicine and news of who still lived; "riding the Mercy Round" is still the frontier medics' highest compliment, and whether Mere was one person or a passed-on title is left open.** {#fact:figures-005}
+3. **Brekka Voss is remembered as the Reconnection explorer who rediscovered the first lost
+    world; her logs helped establish navigator-archaeology. That world tells a competing account
+    in which its people rescued the late, poorly provisioned explorer. Neither account displaces
+    the other.** {#fact:figures-003}
+4. **In the Quiet Engineer legend, an unnamed keeper maintains a relay alone for some forty
+    years of the Silence and dies before rescuers arrive. The Children of the Signal keep the
+    figure as their patron-legend; relay technicians rack their tools "for the Quiet one," and
+    several regions claim the site.** {#fact:figures-004}
+5. **Verene Mere is remembered for Silence-era medical circuits carrying treatment and news
+    between cut-off worlds. Records disagree whether Mere was one physician or a title passed
+    between several; frontier medics call a respected remote tour "riding the Mercy Round."** {#fact:figures-005}
 6. **Teller Ashe, the Clock-Keeper, is the face history gives the Settlement Time agreement — the archivist remembered for reconciling the diverged calendars, though the records show a hundred hands; some worlds still raise the New Year's first glass "to Teller."** {#fact:figures-006}
-7. **Sef Varan-Idri, the Mediator, is remembered for ending the War of the Three Stations with the Treaty of Concordance and the sentence "possession is provisional"; mediators are trained on the transcripts, and "a Varan-Idri" means someone who can end a room full of wrong people with a signature.** {#fact:figures-007}
-8. **Mother Ledger is the ship-born arbiter whose captain-to-captain rulings hardened into the Law of Salvage — no portrait, no home port, just rulings recited in the between like scripture.** {#fact:figures-008}
-9. **Odessa Vail wrote one towering work — Lanternlight, the Core Harmony cycle for the Lumen Festival — and then, so far as the record shows, stopped; a finished artist is said to have "gone to the lanterns."** {#fact:figures-009}
+7. **Sef Varan-Idri is remembered as the mediator of the Treaty of Concordance ending the War of
+    the Three Stations. Mediation accounts disagree about the negotiations and the origin of
+    "possession is provisional"; mediators still study the transcripts.** {#fact:figures-007}
+8. **Mother Ledger is the name attached to early transit-age salvage rulings passed between
+    captains. The tradition preserves neither portrait nor home port nor registry; the rulings
+    contributed to the Law of Salvage.** {#fact:figures-008}
+9. **Odessa Vail is remembered for Lanternlight, a Core Harmony cycle for the Lumen Festival,
+    with almost no other surviving work. Stories of a second cycle sent to a frontier lover
+    remain unverified; "went to the lanterns" describes an artist who finishes a work and
+    stops.** {#fact:figures-009}
 10. **Corin Hale, the Vigilkeeper, spent a lifetime on one relay outpost and emerged with the Station Cycles — void ballads built around the outpost's life-support drone, which Hale refused to have repaired because it had become the tonic note.** {#fact:figures-010}
-11. **The Chorus of Nine composed entirely by relay across nine worlds, never meeting, and refused to reveal whose movement was whose — proof that the lag can be a collaborator instead of an enemy.** {#fact:figures-011}
-12. **The Anonymous of the Latecomers is the most famous name the worlds do not have; guessing the author is a parlour game and an academic sub-field, and the anonymity is held to be part of the work — it holds.** {#fact:figures-012}
+11. **The Chorus of Nine collaborated by relay across nine worlds and never met. Their names are
+    known, but the order of their contributions remains uncertain; they refused to settle that
+    question while alive.** {#fact:figures-011}
+12. **The Latecomers remains anonymous despite repeated attribution attempts. Guessing its
+    author is a parlour game and an academic pursuit; the anonymity is widely treated as part of
+    the work.** {#fact:figures-012}

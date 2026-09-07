@@ -15,7 +15,7 @@ supersedes: []
 
 Humanity left Earth not in a single exodus but in a long, uneven diaspora that stretched across centuries. The first ships were slow — generation vessels carrying thousands who would live and die and bear children in the dark, their arrival at distant stars uncertain and lifetimes away. The leaving was never organised, never centrally planned; it was the accumulation of millions of separate decisions — desperate flights, sponsored colonisations, commercial ventures, migrations of faith, scientific expeditions that became permanent homes. It is remembered now less as one event than as a slow tide outward.
 
-Earth is remembered as distant origin, spoken of fondly in classrooms across the settled region, visited rarely by people able to give decades of a life to the crossing. What every settled child learns of Earth is half record, half founding myth: the blue planet, the cradle, the place where humanity first learned to look up and wonder. The reality is less romantic. Earth is one polity among many now, no longer dominant, its resources worn by ages of use, its population a fraction of what it was at the diaspora's height. The fondness is real, but it is the fondness of the child for the parent they have outgrown, the gratitude of those who made their own way.
+Earth is remembered as distant origin, spoken of fondly in classrooms across the settled region, visited rarely by people able to give decades of a life to the crossing. The Earth taught in the Common Lessons is half record, half founding myth: the blue planet, the cradle, the place where humanity first learned to look up and wonder. The reality is less romantic. Earth is one polity among many now, no longer dominant, its resources worn by ages of use, its population a fraction of what it was at the diaspora's height. The fondness is real, but it is the fondness of the child for the parent they have outgrown, the gratitude of those who made their own way.
 
 The diaspora made the settled worlds not as a single civilisation but as a scattering of seeds, each growing by its own soil and light. Some early colonies spent generations without dependable contact with the Old System. A direct
 signal could carry news much faster than a ship wherever working equipment and alignment allowed,
@@ -71,7 +71,8 @@ The forgotten are those worlds, settlements, and expeditions that have left no t
 1. **Humanity left Earth in a long, uneven diaspora across centuries; the leaving is remembered less as one event than as a slow tide outward.** {#fact:history-001}
 2. **The named ages overlap across regions: later diaspora departures, local expansion, the
     Silence and the Reconnection did not begin or end everywhere together.** {#fact:history-002}
-3. **Earth endures as distant origin, spoken of fondly and visited rarely; what every settled child learns of it is half record, half founding myth.** {#fact:history-003}
+3. **Earth endures as distant origin, spoken of fondly and visited rarely; its place in the
+    Common Lessons combines historical records and founding myth.** {#fact:history-003}
 4. **The First Expansion founded core settlements and local relay roads; later failures cut
     different communities off at different times, while some retained contact through the
     Silence.** {#fact:history-004}

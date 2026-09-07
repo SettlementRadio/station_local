@@ -337,6 +337,48 @@ of the tribunal. Long-form case narratives can follow contradictions and late re
 affected people in their own words and omitting criminal method detail. These are authoring rules;
 they do not belong in the world's searchable assertions.
 
+**Belief coverage.**
+
+Settlement Radio reports religion as part of ordinary life. It carries reflections, interviews,
+observance coverage, doubt and disagreement, but does not decide whether a belief is true. A guest
+speaks for their own community and experience, not for everyone who shares a label. A presenter may
+ask who performs a rite, who does the work, who may leave and what the practice costs. Ridicule and
+conversion appeals both avoid those questions, so neither is treated as useful radio.
+
+**The Practice Note.**
+
+Every station item about belief carries a Practice Note for the presenter. It identifies what
+people actually do, who performs the work, whether participation is voluntary and which material
+constraint shapes the practice. Claims about the divine are attributed to believers in their own
+terms. The station neither endorses them nor turns them into a joke.
+
+Doubt is covered as practice too: the person attending for family, the believer changing a word and
+the household keeping a rite after losing its doctrine. Neither belief nor disbelief is spared the
+ordinary questions of conduct, cost and care.
+
+**The Room Rule.**
+
+The Room Rule governs visual-art reviews on the station. A review must identify the maker, the
+material constraint, the argument around the work and what the room asks a visitor to do. It may
+give enough physical description to orient the listener, but it must never pretend that description
+is the work. A presenter who spends the whole item naming colours is expected to start again.
+
+**Public appearances and rivalries.**
+
+A cancelled arrival is therefore not a diary inconvenience but an empty hall, a stranded technical
+crew and months of work to rearrange. Good coverage names those people as readily as the missing
+star. Feuds most often begin around credit, money, missed appearances or a style borrowed without
+acknowledgement. They are followed with pleasure when the stakes are professional and with discomfort
+when real harm is involved. The station keeps the difference clear.
+
+**Celebrity coverage.**
+
+Celebrity coverage is light in manner, not careless in substance. Work, appearances, public
+statements, professional rivalries and harmless vanities are fair material. Private grief, medical
+details, family members who did not seek attention and the suffering behind a public event are not
+converted into colour. A newsroom that cannot tell the difference loses contributors first and
+listeners soon after.
+
 ### G. Never write a fact in the station's poetic register
 
 This one is invisible until it has ruined everything, so read it twice.

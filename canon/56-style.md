@@ -10,46 +10,51 @@ supersedes: []
 
 > **Cornerstone file — what people wear across the settled worlds, and what it says.** This is the
 > `fashion` domain. The economy of textiles-as-luxury is in
-> `35-economy.md`; the home aesthetic and the "display of excess is vulgar" ethos are in
+> `35-economy.md`; home aesthetics and their competing tastes are in
 > `50-daily-life.md`. See `README.md` for the authoring conventions.
 
 ## Workwear first
 
-All settled dress descends from workwear. Clothes out here are equipment before they are anything
-else — thermal layers for the cold worlds, storm gear for Meridian's coasts, the close-fitting
-shipsuit whose every pocket has a reason, the dock jacket built to take a tool's weight and a
-cable's snag. A world's look is readable from its work and its weather the way its accent is
-readable from its distance: you can place a stranger to within a few worlds by their boots. And
-because the frontier ethos holds the display of excess to be vulgar, distinction went where it
-could: into detail. The cut of a collar, the closures, the stitching, whose hands did the mending
-and how visibly — settled dress is a quiet language of exactly such small things, fluent
-everywhere, showy nowhere.
+Workwear supplies much of settled dress: thermal layers, storm gear, shipsuits and dock jackets
+whose pockets must take weight without catching a cable. A tailor reads the habits of a wearer
+in a stretched cuff. A traveller can guess an origin from boots and be gloriously wrong; people
+copy, inherit and choose clothes from places they have never visited.
 
-Mending is the heart of it. Cloth crosses the dark at freight prices, so a garment is kept in
-service for decades, and the mending is done openly — contrast thread, deliberate patches, the
-repair displayed rather than hidden. A patched jacket carries its history on its surface: this tear
-from the dock, that burn from the engine room, the shoulder rebuilt by a partner's hands. "Worn
-well" is a real compliment, and it is aimed at the wearer as much as the coat.
+Among households that prize the frontier aesthetic, distinction lives in collars, closures and
+visible repairs. Admirers call it "a quiet language, fluent everywhere, showy nowhere." "Worn
+well" is a real compliment, aimed at the wearer as much as the coat. A patched jacket carries
+its history on its surface: this tear from the dock, that burn from the engine room, the
+shoulder rebuilt by a partner's hands.
+
+There is also public delight in excess. Halcyon evening markets sell mantles whose coloured ribs
+open around the shoulders under garden lights. The wearer folds them close for a crowded tram,
+then spreads them again at the restaurant. Forge dance clothes can flash polished surfaces above
+boots plain enough for the walk home. Households that regard these displays as vulgar live beside
+people who have saved carefully to make one.
 
 ## Cloth and where it comes from
 
-Every world's cloth names its origin. Fibre comes from what a world can grow or culture — vat-silk
-on the stations, coarse crop-fibres on the agricultural worlds, real wool and cotton from the
-garden worlds of the core, moving in small lots at luxury prices with the fruit. Dyes come from
-local chemistry, so a world's palette is very nearly its geology: Cold Harbor's greys and sea-glass
-blues, Forge's rust and char, the unlikely greens the garden worlds can afford. A trained eye reads
-a bolt of cloth like a manifest — what it is made of says where it is from, and what it cost says
-how far it has come.
+Local cultivation, chemical synthesis and fabrication make ordinary cloth widely available in
+prosperous settlements. Vat-silk grows on stations; garden worlds keep wool and cotton alongside
+engineered fibres. Imported provenance, difficult finishes and particular makers command freight
+and luxury prices. Colour ranges well beyond local geology, though Cold Harbor's sea-glass blues
+and Forge's rust and char remain recognisable choices.
 
-That is why a textile is the classic heirloom of the settled worlds. A length of home-world cloth
-carried across generations — re-cut, re-sewn, never discarded — outlasts the memory of the world it
-came from and stands in for it. Handling a family's textile is handling their map.
+Responsive weaves adjust insulation and fit within the range built into the garment. Fine
+closures release where a wearer needs a handhold; patterned panels accommodate elongated torsos,
+grasping feet and prostheses. Powered effects need charging and responsive fibres eventually
+need renewal. A tailor keeps fittings for several bodies in the same household, along with notes
+about who wants to look nothing like their relatives.
+
+A length of home-world textile can be kept through generations even when replacement cloth is
+cheap nearby. Re-cut and re-sewn, it outlasts the memory of the world it came from and stands in
+for it. Handling a family's textile is handling their map.
 
 ## What comes out of an old coat
 
 ### The Unpicking Table {#the-unpicking-table}
 
-When a garment can no longer take another patch, it is not thrown away. It goes to an **Unpicking
+A cherished garment that can no longer take another patch may go to an **Unpicking
 Table**, usually a broad bench in a settlement laundry or repair room, where a cutter takes it apart
 in the company of whoever brought it. Sound panels become patch cloth; narrow strips become ties
 and binding; worn fibre becomes stuffing or cleaning rag. Closures, cord, labels, and any thread
@@ -82,16 +87,16 @@ anyway.
 Fashion crosses the dark at two speeds, like everything else. A cut, a pattern, a way of wearing a
 collar — those are information, and they ride the broadcast tier: a style can sweep the settled
 worlds in weeks as pure description. But the cloth itself, the actual made garment, travels by ship.
-So every fashion arrives everywhere twice — first as news, then as freight — months apart, and by
+An imported fashion may arrive twice — first as news, then as freight — months apart, and by
 the time the garments arrive the local tailors have already built their own version from the
 description, better suited to local cloth and local weather. The style comes back changed, and both
 versions keep the name. Who wore it first is unanswerable across the lag, and argued anyway, with
 pleasure.
 
-Formality is owned by occasions, not wealth. Nearly everyone keeps one good garment — the arrival
-coat, most worlds call it — worn for arrivals and departures, for weddings, and for the Sending of
-the Dead: the moments when the settled worlds dress up are exactly the moments someone crosses a
-threshold. Festival dress is light-work: Lumen garments carry lamplight thread and polished
+Many households keep an arrival coat for arrivals, departures, weddings and the Sending of the
+Dead. Some borrow one or refit a shared garment; wealthy households can keep several good outfits.
+Dressing for a threshold has a long history beside the pleasure of dressing for an ordinary night
+out. Festival dress is light-work: Lumen garments carry lamplight thread and polished
 closures, made to be seen by lamplight in the year's warmest dark.
 
 ## Clothes with more than one wearer
@@ -127,8 +132,8 @@ the pockets are checked carefully all the same.
 
 ### The Dye Ladder {#the-dye-ladder}
 
-Water, mordants, and colour stock are too dear to spend on one exact shade at a time. Settlement
-dye rooms work a shared bath as a **Dye Ladder**, taking the palest cloth first and darkening the
+In repair rooms conserving water, mordants and colour stock, an individual dye bath can be costly.
+Their shared bath becomes a **Dye Ladder**, taking the palest cloth first and darkening the
 bath as it weakens or muddies. Households book a rung rather than a guaranteed colour. The sample
 strip pinned beside the vat is a promise of direction, not a match, and anyone demanding otherwise
 is invited to price a fresh bath themselves.
@@ -153,24 +158,23 @@ missed the point.
 
 ## Canon facts
 
-1. **All settled dress descends from workwear — clothes are equipment first — and a world's look is
-   readable from its work and weather; you can place a stranger to within a few worlds by their
-   boots.** {#fact:style-001}
-2. **With display of excess held vulgar, distinction lives in detail — collars, closures,
-   stitching, the provenance of a patch — a quiet language fluent everywhere and showy nowhere.** {#fact:style-002}
-3. **Cloth is dear, so garments serve for decades and mending is done openly — contrast thread,
-   deliberate patches, repairs displayed rather than hidden — and "worn well" is a real
-   compliment.** {#fact:style-003}
-4. **Every world's cloth names its origin — fibre from what it can grow or culture, dye from local
-   chemistry, a palette that is nearly geology — so a trained eye reads a bolt like a manifest.** {#fact:style-004}
-5. **A length of home-world textile is the classic settled heirloom — re-cut and re-sewn across
-   generations, never discarded — standing in for a world the family may no longer remember.** {#fact:style-005}
-6. **Fashion arrives everywhere twice — first as news on the broadcast tier, then as freight months
-   later — and by then local tailors have built their own version from the description; both keep
-   the name, and who wore it first is argued with pleasure.** {#fact:style-006}
-7. **Nearly everyone keeps one good garment — the arrival coat — worn for arrivals, departures,
-   weddings, and the Sending of the Dead: the settled worlds dress up exactly when someone crosses
-   a threshold.** {#fact:style-007}
+1. **Settled workwear fits local work and weather: thermal layers, storm gear, shipsuits and
+    dock jackets. Its forms also enter everyday dress, where copying and inherited garments make
+    appearance an uncertain guide to origin.** {#fact:style-001}
+2. **Frontier aesthetics favour detail and visible repair; conspicuous dress also has devoted
+    wearers, including Halcyon's opening evening mantles and Forge's reflective dance clothes.** {#fact:style-002}
+3. **Heirloom and hard-used garments can serve for decades through visible mending. Among people
+    who value that practice, "worn well" compliments both the clothing and its wearer.** {#fact:style-003}
+4. **Local cultivation, synthesis and fabrication supply ordinary cloth; imported provenance and
+    specialist finishes can make a textile expensive. Established palettes express local tastes
+    alongside a wider available range of colours.** {#fact:style-004}
+5. **Some households preserve home-world textiles by re-cutting and re-sewing them across
+    generations, even when replacement cloth is cheap locally.** {#fact:style-005}
+6. **Fashion descriptions travel by public relay before imported garments arrive by ship.
+    Tailors make local versions from descriptions, and different versions can retain the same
+    name.** {#fact:style-006}
+7. **The arrival coat is a widespread garment for arrivals, departures, weddings and the Sending
+    of the Dead; households may own, borrow or refit one.** {#fact:style-007}
 8. **Festival dress is light-work: Lumen garments carry lamplight thread and polished closures,
    made to be seen by lamplight in the year's warmest dark.** {#fact:style-008}
 9. **At an Unpicking Table, a garment beyond repair is dismantled into patch cloth, binding,
@@ -184,9 +188,12 @@ missed the point.
 12. **A station work uniform's outer shell belongs to the post and is refitted for each wearer;
     replaceable tabs show the current role, while an inside strip records earlier wearers and major
     repairs.** {#fact:style-012}
-13. **A Dye Ladder stretches one shared dye bath from pale cloth to progressively darker loads;
-    households book a rung rather than an exact shade, and the sample strip is not a colour
-    guarantee.** {#fact:style-013}
+13. **Repair rooms that conserve dye stock use a Dye Ladder, taking pale cloth before
+    progressively darker loads in one shared bath. Households book a rung rather than an exact
+    shade.** {#fact:style-013}
 14. **The Two-World Sleeve rebuilds one damaged sleeve from contrasting strips. Forge puts the
     piecing on the tool arm, Halcyon puts it on the bracing arm, and both say the other settlement
     misunderstood the original relay description.** {#fact:style-014}
+15. **Responsive weaves adjust insulation and fit within a garment's designed range. Tailors fit
+    elongated torsos, grasping feet and prostheses; powered effects need charging and worn
+    responsive fibres need renewal.** {#fact:style-responsive-fit}

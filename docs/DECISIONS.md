@@ -3498,3 +3498,33 @@ restored verbatim, with one addition kept from CR-03: a gate lives with its revi
 until that mechanism exists no command claims to have run it. A rewrite that re-scopes a section
 must not quietly downgrade the rulings inside it; a weakened rule is its own decision and needs its
 own entry here.
+
+### D-113 · Cultural variety, attributed memory and editorial boundaries — 2026-09-07
+
+Pavel authorised CR-06 within the closed CR-01–CR-09 exception. Its canon additions are
+agent-drafted under that authorisation and presented for operator acceptance; they are not
+operator-written. Eight cultural chapters now give everyday consequences to six centuries of
+advancement: mixed-body schools, responsive clothing, free-fall gardens, regional dishes,
+interpretation, unfamiliar household language and changing artworks. Frontier speech, learning,
+domestic life and dress contain internal differences. A corpus sweep also aligns four school-access references in worlds, history and Earth with the
+Common Lessons as a shared curriculum whose actual delivery can be interrupted. Local clocks and
+routines agree with the
+shared civil count in core/TIME.md. Claims of universal restraint, practical-only frontier learning
+and automatically honest reputation systems become situated customs and contested institutions.
+
+Legend summaries retain attribution independently of their prose; Brekka Voss's rescue reversal
+and the Chorus of Nine's uncertain contribution order are explicit. No living figure, current
+event or exact new historical date is introduced. All earlier fact keys and subject anchors
+remain. Four production-only assertions (faith-010, faith-016, arts-019, celebrity-015) retain
+their wording as retired history. Their requirements and reasons move to excluded COMMISSION §4F
+without weakening. The Practice Note and Room Rule heading anchors remain in excluded authoring
+prefaces for link continuity; active source prose contains no such production directions.
+The relocation also retains the celebrity rules about affected crews and professional rivalries.
+No architecture ruling or other normative editorial restriction is downgraded.
+
+The revision adds 14 assertions, leaving 443 entries: 431 active and twelve retired. The nine
+protected particulars survive; the SF brief and all six corrected future-capability probes remain
+intact. These are authored source changes and manual reference-context reviews. Ingestion,
+summaries, retrieval and broadcast generation remain unavailable for runtime validation. The
+observance fact list, Ashfall reception timing and music/sport interfaces remain CR-07; its
+canon-lint integration must wait until the content command is clean.

@@ -13,6 +13,11 @@ supersedes: []
 > criticism and the rooms in which art becomes public. See `README.md` for the authoring
 > conventions.
 
+### The Room Rule {#room-rule}
+
+> **Authoring reference retained for link continuity.** The visual-review requirements are in
+> `COMMISSION.md` §4F. This preface is excluded from world prose.
+
 ## Stories that can travel
 
 Story holds first place among the settled arts because it survives bad conditions. A sculpture
@@ -48,9 +53,9 @@ worlds made their own answers, many of which survived the Reconnection.
 ### Hard, Soft and Social Speculation {#speculation-schools}
 
 Speculative writers keep an old three-way argument. Hard Speculation accepts only premises its
-makers can defend from known science. Soft Speculation allows an uncertain premise when the human
-consequence is exact. Social Speculation changes an institution rather than a machine and follows
-who gains a room, a vote, a meal or a way out.
+makers can defend from the science of their own century. Soft Speculation allows an uncertain
+premise when the human consequence is exact. Social Speculation changes an institution rather
+than a machine and follows who gains a room, a vote, a meal or a way out.
 
 ### Contact Speculation {#contact-speculation}
 
@@ -58,6 +63,12 @@ Contact Speculation imagines other minds without claiming the Search for Others 
 strongest works leave something unresolved: a signal that could be natural, a visitor whose purpose
 cannot be translated, or a human interpretation exposed as vanity. The genre is less interested in
 winning an encounter than in what duties begin before certainty does.
+
+Comedy has its own uses for distance. **Return comedies** follow letters, recipes or instructions
+that come home after being improved by every recipient. A family may spend an act defending a
+tradition it invented by misreading its own earlier message. Port audiences favour the versions
+with a delayed lover; cooks prefer the ones in which the final dish is better and its
+originator refuses to taste it.
 
 ### Responsive Literature {#responsive-literature}
 
@@ -68,11 +79,12 @@ answered by readers they will never meet and whose version of the question may b
 
 ## The maker, the material and the room
 
-Physical art is local even when its reputation is not. Gravity decides how a body enters a stage,
-how a sculpture bears its weight and whether an audience stands on a floor or clips to a rail.
-Atmosphere changes sound, drying time and what can safely be released into a public room. Scarcity
-decides whether a maker receives new material, clean scrap or the back of a panel already painted
-on its other side. These conditions are part of the work's account of where it was made.
+Physical art is local even when its reputation is not. Gravity decides how a body enters a
+stage, how a sculpture bears its weight and whether an audience stands on a floor or clips to a
+rail. Atmosphere changes sound, drying time and what can safely be released into a public room.
+Local provision and patronage decide whether a maker receives a responsive surface, a cultured
+material, clean scrap or the back of a panel already painted on its other side. These conditions
+are part of the work's account of where it was made.
 
 ### The Synthesis School {#synthesis-school}
 
@@ -85,8 +97,8 @@ credit and work.
 ### The Material Tradition {#material-tradition}
 
 The Material Tradition leaves evidence of making visible: a repaired edge, a changed batch of
-pigment, a tool mark or the join where local stock ran out. Frontier workshops favour it because
-perfect replacement material is rarely available, but it is not a claim that hand tools are morally
+pigment, a tool mark or the join where local stock ran out. Many frontier repair workshops favour it because
+they work with several generations of stock, but it is not a claim that hand tools are morally
 pure. A maker may use complex equipment and still belong to the tradition if the finished work is
 honest about what the equipment and the material did.
 
@@ -97,6 +109,12 @@ several spaces. Circle Theatre grew where one cleared room and a ring of chairs 
 Neither name guarantees quality. Immersive productions are mocked when machinery does the acting;
 Circle productions are mocked when closeness is used to excuse poor rehearsal. Both forms travel,
 but each becomes different when installed under another world's gravity and fire rules.
+
+Responsive materials have made **slow sculpture** familiar in gardens and public rooms. A work
+changes its folds, colour or balance over hours within a designed range. Regular visitors choose
+a favourite phase; a traveller may leave before seeing the opening promised by the maker. Some
+schools ask pupils to draw the same work on successive visits. The differences include the
+patient movement of the object and the child's changing mind about it.
 
 ### The Weight Ledger {#weight-ledger}
 
@@ -193,13 +211,6 @@ occupies this room and the disagreement among those standing there. Room tone, f
 audience voices give the listener evidence without turning the presenter into a substitute pair of
 eyes.
 
-### The Room Rule {#room-rule}
-
-The Room Rule governs visual-art reviews on the station. A review must identify the maker, the
-material constraint, the argument around the work and what the room asks a visitor to do. It may
-give enough physical description to orient the listener, but it must never pretend that description
-is the work. A presenter who spends the whole item naming colours is expected to start again.
-
 ### The Listening Bench {#listening-bench}
 
 Many galleries keep a Listening Bench near the exit, with a plain recorder and no questions on the
@@ -231,9 +242,9 @@ programme may reach a world before the work, after it, or without it ever arrivi
 5. **The Synthesis School gives exacting execution to machine tools, while the Material Tradition
    leaves repairs, substitutions and tool marks visible; their dispute is about human labour and
    credit, not machine personhood.** {#fact:arts-005}
-6. **Hard Speculation limits itself to defensible science, Soft Speculation permits an uncertain
-   premise for an exact human consequence, and Social Speculation changes an institution and
-   follows who is affected.** {#fact:arts-006}
+6. **Writers of Hard Speculation argue from the science of their own settled century; Soft
+    Speculation permits uncertain premises for their human consequences, while Social
+    Speculation follows changes to institutions.** {#fact:arts-006}
 7. ***The Latecomers* is the most widely read settled novel, an anonymous work about a generation
    ship continuing toward a destination that was settled before it arrived.** {#fact:arts-007}
 8. ***The Silence Chronicles* is a large cycle of plays about worlds that never reconnect; smaller
@@ -245,8 +256,9 @@ programme may reach a world before the work, after it, or without it ever arrivi
     without its conditions.** {#fact:arts-010}
 11. **The Station Canon is the unofficial group of works the station treats as common references;
     listeners infer its boundary from programming and regularly dispute whose work it leaves out.** {#fact:arts-011}
-12. **Contact Speculation imagines other minds without treating rumour as evidence, and its strongest
-    works leave some part of the encounter unresolved.** {#fact:arts-012}
+12. **Contact Speculation imagines other minds and often leaves an encounter unresolved: a
+    possibly natural signal, an untranslated purpose or a mistaken human interpretation. Its
+    imagined encounters supply no evidence of confirmed contact.** {#fact:arts-012}
 13. **Immersive Theatre uses large venues to move an audience through several spaces; Circle Theatre
     uses one cleared room and a ring of chairs, and both forms change under local gravity and safety
     rules.** {#fact:arts-013}
@@ -262,9 +274,16 @@ programme may reach a world before the work, after it, or without it ever arrivi
     emergency lights, and maintenance crews sign the installation record with the curator.** {#fact:arts-018}
 19. **The Room Rule requires a station review to cover the maker, material constraint, dispute and
     visitor's place in the room, without pretending that spoken description reproduces visual art.** {#fact:arts-019}
+    <!-- canon: {"status": "retired"} -->
 20. **A Listening Bench lets gallery visitors record what held, irritated or confused them; curators
     send selected reactions and disagreements with the station's review material.** {#fact:arts-020}
 21. **A Handling Table offers labelled offcuts, failed trials and material samples that visitors may
     touch; the pieces are evidence of making, not miniature versions of the work.** {#fact:arts-021}
 22. **A widely discussed work may have a signal opening and a later physical opening, when visitors
     compare the arrived or locally built work with the version they imagined from the broadcast.** {#fact:arts-022}
+23. **Return comedies follow letters, recipes or instructions altered by successive recipients
+    before reaching their originators. Port audiences favour delayed lovers, while cooks enjoy
+    disputes over an improved dish its originator refuses to taste.** {#fact:arts-return-comedies}
+24. **Slow sculptures use responsive materials to change folds, colour or balance over hours
+    within a designed range. Regular visitors favour different phases, and a traveller may leave
+    before seeing the work fully open.** {#fact:arts-slow-sculpture}
