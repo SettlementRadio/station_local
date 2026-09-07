@@ -378,7 +378,10 @@ RTMP push to YouTube; **secrets** exactly two, `ICECAST_SOURCE_PASSWORD` and `YO
 
 ## 5. Knowledge architecture
 
-Four tiers, assembled for every generation call — three of canon and world knowledge, plus the
+The following tiers specify the planned generation pipeline. The current `canon-lint` implements
+source parsing and bounded integrity checks only (§7); summaries, sync and retrieval are not built.
+
+Four tiers, to be assembled for every generation call — three of canon and world knowledge, plus the
 moving present. **Constant cost regardless of how large the
 world grows** — this is what lets the canon expand for years without the prompt expanding with it.
 
@@ -392,26 +395,31 @@ retrieval could reach it):
 
 | Source | Loaded |
 |---|---|
-| `core/*.md` — station identity, premise, the clock concept | **whole and verbatim**, in filename order |
+| `core/STATION.md`, then `core/TIME.md` — an explicit allowlist | **whole and verbatim**, in that order |
 | `cast/CAST.md` — cards for whoever is on air (§35 C2) | the cards for that programme's speakers only |
 | the register spec (§11a) | assembled from `grid.yaml` and the speech profile on the `cast` row |
 
-**`core/` is not canon and is never parsed.** No frontmatter, no atomising, no `fact_key`, no
-embedding — `canon-check` and `canon-sync` do not read it, and nothing in it is retrievable. It is
-prompt text. That is the whole contract, and it is what keeps this tier a fixed cost.
+**These core inputs are not retrieved canon.** No frontmatter, atomising, `fact_key` or
+embedding. `canon-lint` checks that the two allowed files exist and are nonempty, and reads their
+text; the generation assembler must use this same explicit selection. `core/COMMISSION.md` is an
+authoring brief and is excluded, as is any extra file in `core/`. Canon's three named guides are
+also excluded (§7), regardless of whether someone accidentally adds frontmatter.
 
 **Tier 0 has no growth mechanism on purpose.** It is the only tier every call pays for in full, so
-a file added to `core/` raises the floor of every prompt in the station. Two files is the intended
-size; a third needs a reason.
+a new runtime input requires an explicit allowlist change and review of its prompt cost. Merely
+adding a file does not add instructions. Two files is the intended size; a third needs a reason.
 
 ### Tier 1 — Domain summaries (always present, ~3k tokens)
 
 **This is the piece that prevents flatness.** Every canon domain — the seventeen of
 `PROGRAMMING.md` §3, and only those — has a 150–200 word summary, regenerated whenever that
-domain's files change. **All summaries always ship.**
+domain's active world prose changes. **All summaries always ship.** Authoring prefaces and guide
+text are excluded; retired documents are historical only. Facts and prose can both influence
+aired claims. Summary review must preserve uncertainty, material constraints and differences
+within societies, without turning every programme into the prose's most lyrical register.
 
 The effect: the model always knows the *shape* of the world — that a religion exists, roughly what
-the war was about, that the currency is tied to relay time — even when no religion fact was
+the war was about, that exchange systems differ across worlds — even when no religion fact was
 retrieved. Detail is retrieved; structure is always resident. Seventeen domains is ~4k tokens, and
 the mechanism would still hold at twice that — but the domain list is closed at seventeen
 (`PROGRAMMING.md` §3), so this tier does not grow with the world. Only Tier 2 does.
@@ -460,8 +468,10 @@ query = programme brief  +  today's top beats  +  the show's declared angle
   facts is historical coverage rendering (§7).
 
 **Retrieval is measured, not tuned by feel.** Maintain `tests/eval/retrieval.yaml`: 30 hand-written
-queries each with 5–10 `fact_key`s that *should* be retrieved. Report **Recall@10** and
-**Recall@40**. Without this you will eventually change the embedding model or the fusion constant
+queries with manually justified relevant `fact_key`s, often 5–10 but never padded to meet a
+quota. Include queries where evidence is absent; score their unsupported-answer risk separately
+from recall, whose denominator would otherwise be zero. Report **Recall@10** and **Recall@40**
+only from the running retriever. A source-coverage comparison is a separate result. Without this you will eventually change the embedding model or the fusion constant
 and have no idea whether you improved anything — which is exactly how retrieval quietly degrades.
 
 **The retrieval strategy is versioned like a prompt.** `retrieval_version` covers the embedding
@@ -505,22 +515,24 @@ normalisation between BM25 and cosine similarity, which is exactly why it is the
 facts(
   fact_key   text primary key,   -- assigned once, stable across edits
   text_hash  text,               -- SHA of normalised text; drives re-embedding
-  supersedes text[],
+  supersedes text[],            -- other fact: keys, not source-file IDs
+  subject_refs text[],          -- explicit heading anchors; not fact identities
+  source_hash text,              -- exact source bytes, including uncommitted edits
   domain     text,
   text       text,
   context_prefix text,
   embedding  vector(N),          -- N is substituted from models.yaml when the migration
                                  -- is GENERATED; never hand-written (§2)
   tsv        tsvector,
-  source_file text,              -- which canon/*.md it came from; canon-sync retires
-                                 -- facts whose source file no longer contains them
+  source_file text,              -- location, not identity; resolve the whole source set before
+                                 -- retiring a missing key so a move is not a deletion
   scope      text,               -- 'universe' | 'station'
   station_id int null,
   status     text                -- 'active' | 'retired'
 )
 ```
 
-`scope` and `station_id` are present but unused today. They cost nothing and mean a second station
+`scope` and `station_id` are reserved in this planned schema; source validation checks their shape. They cost nothing and mean a second station
 sharing the universe is a query change rather than a migration. **Do not build anything else for
 multi-station until a second station actually exists.**
 
@@ -629,11 +641,12 @@ settlements(id, name, kind, founded_year, population, parent_id, summary)
             -- kind: station | ring | surface | ship | outpost
 ```
 
-**Ruling on factions and ships, because §7 pass 4 validates references to them:** factions and named
-ships are **canon facts, not rows** — they change only when you change the bible, and they carry no
-per-day state. Link integrity therefore resolves a reference by looking for a `fact_key` matching
-`faction:*` or `ship:*`. Settlements *are* rows because five tables join to them. Anything that
-needs a foreign key is a row; anything that is only ever named is a fact.
+**Factions and named ships are subjects described by facts.** Their source anchors use
+`faction:*` and `ship:*`; assertions about them have separate `fact:*` keys and explicit `refs`.
+One subject can have many assertions, and one assertion can name several subjects. Settlements
+and figures also need database rows for joins. Future ingestion must map source subjects to those
+rows explicitly and reuse established cast/music identities; it must not guess that a heading
+anchor is a fact or invent a second artist. `canon-lint` checks source links only, not these joins.
 
 ### Programmes, segments and charts
 
@@ -706,6 +719,12 @@ coverage(id, thread_id, beat_id, aired_at, programme_id, dj_id,
 -- gate rejects or back-timing drops must leave no trace claiming it was said
 ```
 
+The world slice must distinguish event time (`occurs_at`) from station knowledge time (when a
+report could be received). Eligibility for a broadcast uses its knowledge cutoff; a nightly batch
+knowing tomorrow's report cannot make it available to tonight's presenter. Preserve report
+provenance and arrival time through later corrections. This is a runtime requirement, not a
+capability of the source checker; the world-state schema and queries must implement it together.
+
 Coverage is continuity. It produces *"the convoy we told you about this morning has docked"*
 instead of the same paragraph twice, and across days it gives "still no word", "three days after",
 "a week ago now".
@@ -738,99 +757,128 @@ cheapest depth you will ever get.
 
 ## 7. Canon ingestion, validation, and seeding
 
-Canon is **markdown in git**; the database is **derived and disposable**. That direction never
-reverses.
+Canon is authored Markdown; the planned database projection is derived. The direction never
+reverses. `canon/README.md` is the exact source contract and `canon/SPIRIT.md` the creative brief.
 
 ```
-canon/
-  00-premise.md
-  10-history.md
-  15-figures.md
-  20-geography.md
-  30-finance.md
-  40-music.md          ← artists, labels and scenes live here as prose
-  ...
+core/STATION.md       ← Tier 0, followed by core/TIME.md; explicit allowlist
+core/COMMISSION.md    ← excluded authoring brief
+canon/README.md       ← excluded guide, along with SPIRIT.md and COMMISSION.md
+canon/05-worlds.md    ← world content with frontmatter, prose and numbered facts
+canon/30-polities.md
+canon/70-music.md     ← cultural context; music/wiki and catalogue own repertoire identities
+...
 ```
 
-Each file carries YAML frontmatter:
+### Available now: `make canon-lint`
 
-```yaml
----
-id: finance
-domain: finance
-scope: universe
-status: active
-supersedes: []
----
-```
+This read-only, deterministic command implements the source format and bounded link checks. It
+requires no model, database or runtime settings. `JSON=1` emits the parsed documents, core inputs,
+excluded paths and diagnostics. An issue gives a nonzero exit status; none are silently waived.
+It is separate from `make check`, whose unit tests exercise the parser and checker. No canon
+pre-commit/pre-push hook is installed by this task.
 
-### `make canon-check` — the validation gate
+**Membership.** Exclude exactly the three canon guides by their root-relative names. They must
+omit frontmatter; every other Markdown file under `canon/` must have it. Missing headers fail.
+Validate unique file ID, the seventeen-domain list, scope/station ID, status and file-level
+supersession. A title and authoring preface precede the first `## ` heading. World prose begins
+there, stops before `## Canon facts`, and retains in-world quotations. Active content must supply
+active numbered facts; a missing section is reported, not synthesised from prose.
 
-**Where it runs.** The deterministic passes (1, 4, 5, 7) run on **pre-commit**, as
-`canon-check --fast` — they need no model and finish in seconds, and they are listed among the
-pre-commit hooks in §22. The model passes (2, 3, 6) need a loaded writer, so they run in the full
-`make canon-check` on **pre-push**, and never inside `make check`, which stays fast and model-free
-so the definition of done means the same thing on every machine. Putting seven passes with per-fact
-LLM calls on pre-commit would violate §22's fast-hooks rule and get bypassed inside a week.
+**Identity.** Each numbered assertion has its own permanent trailing `{#fact:...}` key. Heading
+anchors identify entities or topics, never assertions. Preserve both kinds through edits and
+moves. Numbering is consecutive display order only; never assign or recover identity from that
+order, a changing filename, a generated slug or a text hash. The initial migration's numeric
+suffixes were assigned once and persisted. `text_hash` is SHA-256 of assertion text after outer
+bold/identity markup and metadata are removed and whitespace is normalised.
 
-**Anything a model pass blocks, it blocks at push, not at commit** — including pass 3's summary
-review. The wording matters because the two hooks are different gates.
+**Why not a SHA primary key:** if identity were the hash of the text, fixing a typo would
+create a "new" fact, retire the old one, and orphan every `coverage` and `quotes` row pointing
+at it — silently breaking continuity for material that has already aired. With the split, an
+edit is a version change and history survives. Where a fact is genuinely *replaced*,
+`supersedes` records it; retrieval reads active facts only, and historical coverage resolves
+through the supersession chain to render what was said at the time.
 
-Seven passes on the local model, cost zero:
+**Links.** A three-space-indented single-line JSON comment may supply `refs`, `supersedes` and
+`status`. `refs` targets subject anchors; fact-level `supersedes` targets fact keys. File-level
+`supersedes` targets file IDs. Defaults and exact syntax are in README §§1–4. A heading with
+several facts needs explicit links; no nearest-heading inference applies to the final fact list.
+Reject malformed or duplicate IDs, broken explicit links, duplicate metadata fields, self-links
+and cycles in replacement, or replacement of still-active targets. Retired source files retire
+their facts; active facts cannot refer to subjects whose declarations have been retired.
 
-1. **Parse & atomise.** Split into facts. **Identity and version are separate columns** —
-   `fact_key` is the identity, `text_hash` is the version. There is no third column.
-   `fact_key` comes from an explicit `#anchor` in the markdown, or is slugified from the fact's
-   subject on first sight and then never changes. `text_hash` drives re-embedding **and
-   contextual-prefix regeneration** — the prefix is part of the indexed text and must move with it.
+**Retirement and historical versions.** Keep retired blocks/files in source so clean rebuilds
+retain their identities. A same-assertion edit changes its hash and preserves its key; a genuinely
+different replacement has a new key and points back to the retired one. A stable key alone does
+not retain the previous wording. Future sync must keep immutable `fact_versions` identified by
+`(fact_key, text_hash)`, plus source snapshots and metadata provenance. Compute snapshot identity
+from the actual input paths and byte hashes, including uncommitted edits, rather than relying on
+a commit ID. An unchanged assertion may still have new source metadata provenance.
 
-   **Why not a SHA primary key:** if identity were the hash of the text, fixing a typo would
-   create a "new" fact, retire the old one, and orphan every `coverage` and `quotes` row pointing
-   at it — silently breaking continuity for material that has already aired. With the split, an
-   edit is a version change and history survives. Where a fact is genuinely *replaced*,
-   `supersedes` records it; retrieval reads active facts only, and historical coverage resolves
-   through the supersession chain to render what was said at the time.
+Every generated segment must preserve the exact assembled context and source versions used.
+Historical coverage uses its segment's saved context and the actual stored `quotes.text` where
+relevant. It must never follow supersession to render current wording as an old quote. Current
+retrieval excludes retired facts. Version/snapshot storage, database projections, context capture
+and historical rendering remain unbuilt; the checker only exposes source and text hashes.
 
-2. **Contradiction detection.** For each new or changed fact, retrieve the 8 most similar existing
-   facts using the same hybrid retriever, then ask the model whether they conflict.
+**Authority and attribution.** README §§5–6 assigns persistent world knowledge to authored canon,
+station identity to the two core inputs, presenter identity to cast, music identity to its wiki
+and catalogue, and the moving present to world-state records. A script cannot create a persistent
+fact to fill missing evidence. Preserve belief, legend, evidence limits and disputed memory in
+each standalone assertion and summary; do not rely on a heading or contextual prefix for the
+only qualification. Legal status is not a scientific claim about consciousness.
 
-   **`canon-check` computes query embeddings ephemerally and does not persist them** — persistence
-   is `canon-sync`'s job, and it runs after. Without this the dense half of the retriever has no
-   vector for the new fact and pass 2 silently degrades to BM25-only, which is exactly when
-   contradiction detection matters least and you would not notice. Output names
-   both `fact_key`s and the nature of the clash.
+### Planned: `make canon-check` — the full review
 
-3. **Domain summaries are pinned.** The summary prompt is versioned and frozen; each summary
-   stores its prompt version and source tree hash. A summary regenerating in a different register
-   shifts *every prompt in the station at once* — the highest blast radius of any change in the
-   system.
+The seven-pass design below is not implemented by `canon-lint`. Its future fast subset belongs
+on pre-commit and model-assisted review on pre-push; model calls never belong in `make check`.
+Deterministic errors block their command. Model or summary review blocks a future push only
+when that review mechanism exists; today's command neither installs it nor claims it ran.
+
+1. **Source parsing.** Use the explicit source identities and membership above; no model
+   atomisation or auto-generated keys. Sync regenerates contextual prefixes and embeddings when
+   indexed content changes; prefix or embedding-model changes also invalidate vectors.
+2. **Contradiction review.** Hybrid retrieval of the eight nearest existing assertions followed
+   by a model comparison is a candidate screen, not proof that all contradictions were found.
+   Include cross-file foundation checks and retain both keys and the evidence for each finding.
+   Query embeddings are ephemeral during checking; only sync persists them.
+3. **Domain-summary review.** Pin prompt and source-snapshot versions; show changed summaries for
+   explicit review before activation. Check preserved constraints, uncertainty and programme
+   voice, not only wording differences. A summary regenerating in a different register shifts
+   *every prompt in the station at once* — the highest blast radius of any change in the system.
 
    **A changed summary is an `error`, not a `warn`.** It blocks the **push** until the diff is
    reviewed and explicitly accepted (`make canon-sync ACCEPT_SUMMARIES=1`). The same applies to a
    canon edit pushing a domain's aphorism density above the ceiling. This is the one place a review
    gate earns its cost, because the alternative is the whole station's voice shifting as a side
-   effect of fixing one paragraph.
+   effect of fixing one paragraph. The gate lives with the review mechanism; until that mechanism
+   exists, no command claims to have run it.
+4. **Entity resolution.** Extend explicit source links to settlement/figure/music mappings and
+   declared aliases. Resolve names beyond explicit markup deliberately; the current checker does
+   not claim to recognise every entity in prose or validate database references.
+5. **Originality screen.** String/fuzzy and model-assisted candidates for human judgement.
+   Apply the approved Earth/Solar System and Old System vocabulary exceptions without importing
+   real authors, performers, franchises or their creations. A flag is not an automatic verdict.
+6. **Register diagnostics.** Epigram density, banned abstractions, hedge rate. Applied to canon
+   **because canon is what the world tick imitates** — fix the register at the source or every
+   figure becomes an aphorist regardless of how the DJ cards are written. Distinguish rich prose
+   from plain assertions and day/news/night voices, and preserve necessary uncertainty and
+   attribution. Metrics locate passages for review; they do not grade the product or replace
+   reading and listening (§29).
+7. **Timeline review.** Check the dynamic year offset, relative history, permissible travel and
+   message delays, and station knowledge time. Relative dates need human/semantic review beyond
+   arithmetic checks; a source parser alone cannot certify physical or historical consistency.
 
-4. **Link integrity.** Every referenced settlement, figure, faction, ship or year resolves to a
-   known entity or is explicitly declared new in the same commit. Dangling references fail.
-
-5. **IP / copyright screen.** String and fuzzy match against `banned-entities.yaml` (real
-   franchises, trademarks, living authors' creations), plus a model pass asking whether any passage
-   reads as derived from an identifiable existing work. Flags for adjudication, never auto-rejects.
-
-6. **Register check.** Epigram density, banned abstractions, hedge rate. Applied to canon **because
-   canon is what the world tick imitates** — fix the register at the source or every figure becomes
-   an aphorist regardless of how the DJ cards are written.
-
-7. **Timeline sanity.** No fact dated after in-world now; no birth after death; no settlement
-   founded before the migration.
-
-Output is `canon-report.md` — a derived artifact, gitignored like the rundown, and not one of the
-six documents in §32. It carries severities. `error` blocks the commit; `warn` prints. Resolution
-per conflict: **keep both** (compatible), **supersede** (new wins, old marked retired — never
-deleted, because the world may already have aired it), or **edit**.
+The planned derived `canon-report.md` is a derived artifact, gitignored like the rundown, and not
+one of the six documents in §32. It carries severities: `error` blocks the commit, `warn` prints.
+It records evidence and resolution per conflict: **keep both** (compatible), **edit**, or
+**supersede** (new wins, old marked retired — never deleted, because the world may already have
+aired it). Source-coverage checks, generated-context checks and actual retrieval Recall@10/40 are
+separate results; unavailable runtime checks are marked unrun, never replaced by a synthetic pass.
 
 ### Sync commands
+
+This is the designed command surface; `ADMIN.md` lists only commands that currently exist.
 
 | Command | Destructive? | Does |
 |---|---|---|
@@ -2323,6 +2371,7 @@ reach for is speculation, and what you reach for in the first month *is* the bac
 ```
 make setup             install deps, hooks, check system tools
 make check             ruff + mypy + unit tests  (fast, model-free; the pre-push gate)
+make canon-lint         deterministic source structure and explicit links, no writes (available)
 make migrate           alembic upgrade head
 make canon-check       validation report, no writes
 make canon-sync        idempotent canon → DB
@@ -2827,10 +2876,10 @@ settlement-radio/
 │       ├── rsync.py  snapshots.py  credentials.py    # C2PA
 │
 ├── prompts/                    # jinja templates, versioned
-├── core/                       # Tier 0 — station identity + the clock concept (§5).
-│                               # Loaded WHOLE and VERBATIM into the cached prefix.
-│                               # Never parsed, never embedded, never retrieved
-├── canon/                      # the bible — markdown, hand-authored, frontmatter = world content
+├── core/                       # Tier 0: only STATION.md then TIME.md, whole and verbatim (§5).
+│                               # COMMISSION.md and extra files are excluded.
+│                               # Never atomised, embedded or retrieved
+├── canon/                      # authored world content; three named guides excluded (§7)
 ├── cast/                       # DJ cards + speech profiles (§11a, C2) — Tier 0, not canon
 ├── music/                      # yaml manifests (audio files on the external volume)
 ├── voices/                     # reference clips — COMMITTED, irreplaceable
@@ -2896,7 +2945,7 @@ This kills more overnight jobs than any software bug.
 | Package manager | **uv** — `uv sync --frozen`, `uv.lock` committed |
 | Lint + format | **ruff** (both), configured in `pyproject.toml` |
 | Types | **mypy** — `strict` on `providers/`, `clock.py`, `*/store.py`, `retrieval/` |
-| Hooks | **pre-commit**: ruff, ruff-format, gitleaks, mypy-on-changed, large-file guard, `canon-check --fast` (the model-free passes, §7). **pre-push**: `make check` and full `make canon-check`. **Never the test suite on commit** — slow hooks get bypassed |
+| Hooks | Current hooks: ruff, ruff-format, gitleaks, mypy-on-changed and the large-file guard on **pre-commit**; `make check` on **pre-push**. Canon hooks remain planned; `canon-lint` is manual (§7). **Never the test suite on commit** — slow hooks get bypassed |
 | System tools | Homebrew: `ffmpeg`, `liquidsoap`, `icecast`, `postgresql@16` — versions in README |
 | JS | **pnpm**, Node version in `.nvmrc` |
 | Migrations | **alembic**, forward-only |
@@ -3091,8 +3140,8 @@ do not budget around a speedup you have not observed.
 
 | Cache | Key | Invalidated by |
 |---|---|---|
-| Embeddings | `fact_key` + `text_hash` | text change only |
-| Domain summaries | domain + git tree hash of its files | a file in that domain changing |
+| Embeddings | `fact_key` + hash of prefixed text + embedding model/revision | assertion, prefix or model change |
+| Domain summaries | domain + active-prose source snapshot + summary prompt version | relevant source or prompt change, including uncommitted edits |
 | Track durations | path + mtime | file replacement |
 | Rendered pool + imaging | script hash + voice + engine | never — that is the point |
 | `now.json` at the edge | — | `Cache-Control: max-age=15` |
@@ -3237,7 +3286,10 @@ There is no sixth.**
 
 1. **Unit** — pure logic with real consequences: the clock and phrase renderer, the back-timer, the
    world ranker, rotation separation and fatigue, chart scoring, duration estimation, the diversity
-   constraint, the horizon bounds. Target ~60 tests total.
+   constraint, the horizon bounds, source identity and content exclusion. Canon fixtures must
+   prove that several facts about one subject survive an edit, reordering, file move and clean
+   rebuild with the same keys; detect missing fact sections and broken explicit references.
+   Structural tests must not be described as retrieval or literary-quality evaluations.
 2. **Conformance** (§3) — every provider implementation against one shared suite, plus the timed
    assembly test. This is what makes the seams real.
 3. **Model benchmark** (`make benchmark MODEL=…`) — the gate a candidate must pass before replacing

@@ -33,6 +33,10 @@ its own task (§33); it does not get folded into the one in progress.
   pieces, or any audio asset. That is the operator's, always. Structured config with validations
   behind it — `grid.yaml`, `banned-entities.yaml`, imaging placement, `music/catalogue.yaml` — is
   fair game on a task that names it (§33).
+  **One exception, closed and named:** the canon revision CR-01 – CR-09, authorised 2026-09-06 and
+  recorded in D-107 – D-112. Canon written under it is agent-drafted and operator-accepted, not
+  operator-written. It ends when CR-09 closes; it licenses nothing outside its own task list, and
+  no later task may cite it. Outside that revision this rule stands unchanged.
 - **Never regenerate something because it could be better.** Ship it; note it in Observations.
 - **Never take a destructive action without asking.** `make reset-world` and anything irreversible.
 

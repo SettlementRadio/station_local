@@ -5,65 +5,36 @@
 > [`SPIRIT.md`](SPIRIT.md) — the creative brief — which is what makes the writing *good*. This file
 > only makes it correct.
 >
-> **This file is not world content.** It carries no frontmatter (see §2), so the loader skips it.
+> **This file is not world content.** It is explicitly excluded by name, along with README and
+> SPIRIT. All three must omit frontmatter. `make canon-lint` checks sources now; full RAG
+> ingestion and the seven-pass `canon-check` remain planned.
 
-**The premise, in four lines.** Humanity lives scattered across many settled worlds, six centuries
-on from now. Travel between worlds takes **weeks**; there is no faster-than-light anything and never
-will be. Radio is the thread that connects them, and Settlement Radio is the station that broadcasts
-it, drifting between the worlds so it can talk to everyone. Earth is distant history, spoken of
-fondly.
+**The premise.** Six centuries on from now, humanity lives across the planets, moons and habitats
+of a compact multiple-star system. Ordinary trunk journeys take weeks or months; local ferries
+can be shorter. No ship or signal exceeds light speed. Settlement Radio follows the relay roads,
+its common programme reaching different listeners after different delays. Earth is the distant
+interstellar origin: its signals take years and its ships much longer.
 
 ---
 
 ## 1. What to write
 
 **This file is the standing brief.** Sections 2–6 are the contract and do not change between
-commissions. §2's domain list is closed, so a commission is always *more depth in an existing
+commissions. README §2's domain list is closed, so a commission is always *more depth in an existing
 domain*, never a new one.
 
-The first commission — five new files and four top-ups — brought every one of the seventeen domains
-to at least twelve facts, the number the station can draw on for a single programme. **This second
-one is about variation rather than coverage.**
+All seventeen domains have content. After the institutions revision, `30-polities.md` has 26
+active facts and `45-conflict.md` has 25; `41-crime.md` has 18 numbered entries, 16 active, and
+`36-logistics.md` has 14 active facts. These are file counts, not domain totals. Further work should
+answer specific missing questions and supply distinct useful particulars; a fact count does not
+prove variety. The 12-per-domain retrieval cap limits a context, not the amount or quality a domain
+needs. `51-observances.md` has prose but still needs its fact list.
 
-### The current commission — two top-ups
-
-| File | Domain | Now | Target | Add |
-|---|---|---|---|---|
-| *(none outstanding)* | | | | |
-
-**The second commission is complete.** `30-polities.md` 13 → 22 and `45-conflict.md` 12 → 22. Both
-fast domains now carry enough material that a programme drawing on them daily reaches for different
-facts each time.
-
-> **These two showed the strongest technique in the bible: build the trap's answer into the world's
-> own institutions**, rather than remembering to be tasteful while writing.
->
-> - Politics' trap is *all process, no consequence*. The **Burden Note** makes every tariff proposal
->   name who absorbs it — shipper, port, settlement store, or the person at the counter. *"A
->   committee may choose the burden; it may not call the burden nobody's."*
-> - Conflict's trap is *spectacle*. The **Contact Record**'s public copy "does not grade equipment
->   or reconstruct manoeuvres" — it names the injured worker, the cargo turned back, the family
->   still waiting. The **No Parade Rule** lets a returning crew decline a welcome. The **Two Names
->   Board** keeps the person who covered the job beside the person who left it.
->
-> In both files the forbidden vocabulary appears only inside its own prohibition. That is the
-> standard: a domain that polices itself needs no external gate.
-
-**Why these two, and why so many.** Both are **fast** domains in the station's schedule — politics
-runs in the morning *and* evening magazines, conflict in the evening magazine — so they are drawn on
-almost daily, while a slow domain with the same number of facts is used weekly. Twelve facts stops a
-domain repeating itself; it does not give it *variety*. Each of these domains has about five
-sub-areas, and at thirteen facts there are only two or three per area, so a programme about tariffs
-and one about appointments reach for nearly the same material. At around twenty-two, each sub-area
-has its own cluster.
-
-That number is not a guess: `41-crime.md` and `36-logistics.md` were built from almost nothing in
-the first commission and landed at 27 and 22 facts without anyone specifying a target. That is what
-a properly written domain turns out to weigh.
-
-**Format:** these are top-ups, not new files. Add new `## ` prose sections and append new numbered
-facts to the existing list. You may edit the facts already there if the new material needs it — see
-the mechanical notes below.
+**Format:** extend existing files where appropriate. Keep every existing fact key through edits
+and reordering; give each new assertion its own permanent key. Match the file's wrapping, roughly
+100 characters. Preserve useful institutional detail, while asking who has power, who bears the
+cost, and what happens when a good rule fails. An in-world safeguard is not proof that a domain
+needs no editorial scrutiny.
 
 ### What each domain covers, and the trap in it
 
@@ -88,10 +59,9 @@ and the top-ups to `52-sports.md`, `56-style.md`, `54-health.md`, `20-peoples.md
 
 Five lessons came out of them, in the order they matter:
 
-1. **Put the texture in the fact list, not the prose.** The fact list is the only part of a file the
-   station can quote (§3). `41-crime.md` made the basket of dry socks by the tribunal door a *fact*,
-   so the tribunal can be described on air; `72-celebrity.md` left its best details in paragraphs,
-   where they shape the domain summary and are never spoken.
+1. **Give important texture a searchable fact.** Prose feeds domain summaries and can influence
+   speech, but does not provide reliable individual retrieval. The tribunal's dry socks and a
+   celebrity's distinctive working habit need facts if programmes should be able to find them.
 
 2. **Extend a neighbouring fact; never restate it.** `36-logistics.md` took burn day — already
    established in `70-music.md` as lane-rock's great occasion — and wrote the freight crew's side of
@@ -99,10 +69,10 @@ Five lessons came out of them, in the order they matter:
    historians keep *unknown* distinct from *dead*. Reading the neighbouring files is not a
    consistency chore; it is where the strongest material comes from.
 
-3. **Write the system, not the procedure.** Every domain has a trap (§4F). `54-health.md` must never
-   read as medical advice, and it sidesteps that completely by writing about access rather than
-   treatment — who gets seen, who travels, who goes with them, where they stay. Not one line of
-   medicine, and still the most affecting file in the bible.
+3. **Write capabilities and consequences, not actionable procedure.** Every domain has a trap
+   (§4F). `54-health.md` can describe patient-grown organs, advanced diagnostics and adaptive care
+   alongside who gets seen, who travels and where they stay. It must not supply real treatment
+   instructions. Explaining what future medicine enables is part of the setting, not medical advice.
 
 4. **Anchor to canon without using a year.** `11-earth.md` and `72-celebrity.md` both date a figure
    against Breathe Easy's unreliable first air plant (`06-gazetteer.md`) rather than a date. That is
@@ -113,12 +83,14 @@ Five lessons came out of them, in the order they matter:
    Cold Harbor's Night Answer, the Forge knock, Ashfall's Second Address. A custom a world actually
    keeps is worth more than a paragraph about what its people are like.
 
-**On real subjects:** `11-earth.md` cleared the hardest bar in this document. Earth is the one
-real-world subject §5 permits, and the file names no real nation, city, person, institution or work
-anywhere — every hook is an invented in-world artefact. That is how to write about something real.
+**On real subjects:** `11-earth.md` uses invented in-world artefacts to remember Earth. The
+approved naming boundary also permits established Solar System names and the music guide's Old
+System vocabulary; it does not permit real authors, performers, works, brands or franchises in
+world content. Preserve existing music identities instead of inventing parallel versions.
 
 **Two mechanical notes.** A top-up may **edit** the facts already there, not only append; editing is
-safe because a fact's identity is fixed and only its text changes. And **match the existing file's
+identity-preserving only if its explicit key stays fixed. Historical wording also needs saved
+versions; a stable key alone does not preserve it (README §4). And **match the existing file's
 line wrapping** — roughly 100 characters. `52-sports.md` came back with 800-character paragraphs,
 which load fine but make every future one-word change look like a full rewrite in version control.
 
@@ -138,15 +110,16 @@ supersedes: []
 ---
 ```
 
-- **`id`** — the filename without its number and extension. Unique across the folder.
-- **`domain`** — from the table in §1. **Copy it exactly.** There are seventeen domains in the whole
+- **`id`** — a permanent file ID, initially a readable slug. Unique across the folder; do not
+  change it when renaming the file.
+- **`domain`** — from README §2's closed list. **Copy it exactly.** There are seventeen domains in the whole
   system and they are a closed list; you cannot invent one, and a typo will fail the load.
 - **`scope`** — always `universe` for everything in this commission.
 - **`status`** — always `active`.
 - **`supersedes`** — always `[]`.
 
-**A file without this block is treated as a note, not as world content, and never reaches the
-station.** That is the only thing marking the difference. The number in the filename (`41-`, `72-`)
+**A content file without this block fails validation.** Only the three named authoring guides
+are excluded; an accidental fourth note must not disappear silently. The number in the filename (`41-`, `72-`)
 is human reading order and carries no meaning — just don't reuse a number already in the folder.
 
 ---
@@ -171,17 +144,20 @@ At the end of the file, a numbered list:
 ## Canon facts
 
 1. Hollowball is the stations' own sport — five a side in the weightless hollow of a rotation hub,
-   every station's court a different shape, so the home advantage is real and everyone accepts it.
+   every station's court a different shape, so the home advantage is real and everyone accepts it. {#fact:sport-hollowball}
 2. Most sport is amateur: shift leagues, children's leagues, the crowded gymnasium after work, and
-   wagering that is small, constant, and settled on reputation.
+   wagering that is small, constant, and settled on reputation. {#fact:sport-amateur}
 ```
+
+These illustrate syntax, not additional canon; a top-up must reuse the established assertions'
+keys instead of adding duplicate sports facts.
 
 - **One atomic assertion each, 1–3 sentences.** Not a paragraph. Not a topic. One checkable thing
   the writers must stay consistent with.
-- **This list is the only part of your file that can be quoted on air.** The prose shapes how the
-  station understands the domain; the facts are what it can actually reach for and say. A detail
-  left in a paragraph will colour the station's sense of the world and never be spoken. **If it
-  should reach the microphone, make it a fact.**
+- **Facts are individually retrievable; prose feeds summaries.** Both may influence speech.
+  Important detail needs a fact, with its subject, attribution and limits in the assertion itself.
+  Do not rely on nearby prose to distinguish a belief from an observation or a legal rule from
+  a scientific conclusion. The summary and the retrieved fact must preserve those distinctions.
 - **Extend a neighbouring fact; never restate it.** Before writing, search the other files for your
   subject. If canon already establishes something, do not say it again in your own words — add the
   part nobody has written yet. `36-logistics.md` is the model: `70-music.md` had already made burn
@@ -197,29 +173,30 @@ At the end of the file, a numbered list:
   anything — a world, a league, a ship, a company. Invent names freely; then be consistent.
 - **Plain and concrete.** See §4G — this is the rule writers break most.
 
-### Anchors
+### Permanent identities and explicit links
 
-Put a `{#anchor}` on any **named thing the world will refer back to** — an institution, an
-observance, a legendary figure, a named ship, a faction:
-
-```markdown
-### The Ashfall Minute {#the-ashfall-minute}
-```
-
-Lowercase, hyphens, no apostrophes. Once written, an anchor is permanent — the station may have
-already broadcast something that points at it. Adding is free; renaming breaks continuity.
-
-**Two kinds of thing take a prefix.** Named **ships** and **factions** are the only entities the
-validator resolves by pattern, because everything else it checks is a database row and these are
-not. Give them `ship:` or `faction:` before the slug — the one place a colon belongs in an anchor:
+A heading names a subject; every numbered assertion has a separate trailing `{#fact:...}` key.
+Keys are written once and preserved through edits, moves and reordering. Display numbers remain
+consecutive from 1; they never assign identity. Existing heading anchors remain unchanged.
 
 ```markdown
 ### The Long Patience {#ship:long-patience}
-### The Halcyon Compact {#faction:halcyon-compact}
 ```
 
-`12-crossings.md` has the first of these. If you name a vessel or an organised group the world will
-mention again, use the prefix; if you are unsure whether something counts, a plain anchor is safe.
+Lowercase letters, digits, separating hyphens and colons only; start with a letter. `fact:` is
+reserved for facts, `ship:` and `faction:` identify those subjects, and existing plain subject
+anchors remain valid. A subject can have many facts; a fact can describe several subjects.
+
+For explicit links, put one three-space-indented JSON comment under the assertion:
+
+```markdown
+   <!-- canon: {"refs": ["ship:long-patience"]} -->
+```
+
+`refs` targets declared subject anchors, not fact keys, filenames or guessed names. There is no
+automatic association with the last prose heading. Optional `status` and fact-level `supersedes`
+support replacement: keep the old assertion as retired and name its key in the replacement.
+File-level `supersedes` instead names retired file IDs. README §§3–4 define the complete format.
 
 ### Cross-references — link by naming the thing, never the file
 
@@ -233,7 +210,7 @@ When you build on something another file established, **name the thing**. Do not
 Two reasons, and the second is the one that bites.
 
 1. **A name is findable; a filename is not.** Retrieval matches "the Forge knock" and "the Carrying
-   Lists" by their names (§3). A file path is invisible to it, and it breaks the moment anything is
+   Lists" by their names (§3). A file path is production metadata, and it breaks the moment anything is
    renamed or merged.
 2. **Prose becomes the domain summary that ships on every call.** A paragraph reading *"as
    `55-language.md` records"* puts a file path into the digest the station carries into **every
@@ -251,21 +228,23 @@ clearly enough yet — fix that instead.
 Everything here fails validation, gets a segment killed, or quietly rots the world. It is the most
 important section in this document.
 
-### A. No dates, no fixed years, no counted durations
+### A. No fixed present year or dated current occurrence
 
 The in-world year is **always the real year plus 600**, calculated fresh every time the station
-speaks. It is never written down.
+speaks. Do not store today's resulting year as a permanent canon claim.
 
-- ❌ `2627` · `In the year 2626…` · `by 2650`
-- ❌ "three hundred years after the Founding" · "eleven years since the war"
-- ❌ "The Lumen Festival falls on the 24th"
+- ❌ "It is now 2626" · "The next vote will be in 2627"
+- ❌ "It has been eleven years since the war" (a moving elapsed-time claim)
+- ❌ "This year's Lumen Festival falls on Thursday the 24th"
 - ✅ "six centuries on" · "generations ago" · "within living memory" · "long enough that no one
   remembers starting it"
 
-**A recurring thing is canon; a dated instance of it is not.** Write the festival — what it is, what
-people do, what it means. The date it lands on this year is generated, not authored. Anything with a
-date in it goes stale the moment the calendar moves past it, and the station will still be reading
-it aloud.
+**A recurring thing is canon; a dated instance of it is world state.** Write the festival, its
+standing timing rule, what it means and what people do. Generate this year's occurrence separately.
+Fixed durations, relative historical order and explicitly established recurring timing are allowed;
+they do not become false as the present moves. Keep them consistent with the six-century human
+setting. Preserve exact historical release dates where the music wiki owns them; this rule does
+not rewrite the catalogue or turn a dated archive into a current event.
 
 ### B. Nothing the world generates for itself
 
@@ -274,27 +253,48 @@ untrue without anyone editing a file, it is not canon:
 
 | Don't write | Because it is |
 |---|---|
-| Living people, who currently holds an office | generated world state |
+| Current office-holders and new living public figures | world-state records; reuse cast and music identities already established |
 | Current disputes, ongoing storylines, "tensions are rising" | generated storylines |
 | Prices, results, standings, chart positions | generated daily |
 | "A ferry ran late", "the harvest was poor this year" | disposable one-day texture |
 
 **Legendary and dead figures are canon. Living figures are not.** Write the pilot whose call-name
-outlived her; do not write the pilot currently leading the circuit.
+outlived her; do not write the pilot currently leading the circuit. Existing living musicians
+and presenters have approved identities in music and cast sources; the tick must reuse them. A
+script cannot turn an unsupported persistent detail into canon: say it is unknown or choose a
+supported angle. README §6 assigns authority for each kind of material.
 
-### C. Physics the world has already settled — these are fixed
+### C. Future capabilities and the boundaries of this setting
 
-The limits are the shape of this world, not obstacles awaiting a solution. Contradicting them
-breaks the premise the whole station rests on:
+The station speaks from real time plus six centuries. Author the capabilities of that civilisation.
+Present-day engineering is a reference for questions and consequences, not a ceiling on what its
+people can build, discover or become. An established future capability is stated as an in-world
+fact even when contemporary engineers cannot demonstrate it. Research notes about what an audit
+has not certified belong outside world prose.
 
-- **No faster-than-light. Nothing that shortens a crossing.** No one is researching it; the universe
-  has answered no. Weeks between worlds is load-bearing.
-- **No instant communication.** Signals hop relay to relay — hours to the near worlds, a day or two
-  to the frontier. The lag is the point, not a problem being fixed.
-- **No medical miracles.** No regenerated limbs, no reversal of ageing, no copying a mind out of a
-  body. Human bodies and lifespans are unchanged: illness happens, death comes.
-- **Machine minds are tools, not persons**, by settled custom. Humanity is, so far as it knows,
-  alone.
+- **Preserve the chosen distance premise.** No faster-than-light ship or signal. The connected
+  worlds share a compact stellar family and Earth lies outside it. Propulsion can advance
+  substantially while ordinary trunk journeys still take weeks or months.
+- **Keep cause and knowledge in order.** Local signals take minutes, inner stellar links hours
+  and outer roads a day or two. Carriage, queues and bounded priority affect delivery; source,
+  receipt and broadcast times remain distinct.
+- **Make advancement concrete.** Planetary greening, inherited and adult biological adaptation,
+  machines that maintain other machines, responsive materials and advanced reconstruction are
+  established capabilities in the relevant canon files. Give them useful particulars and
+  consequences. Do not reduce them to today's equipment merely to avoid speculation.
+- **Separate medical capability from universal rescue.** Patient-grown organs, tissue engineering,
+  adaptive treatments and responsive prostheses can change lives. Preparation, compatibility,
+  recovery, access and irreversible choices still matter. The current setting retains no regrown
+  lost limbs, reversed ageing or copied minds; these are explicit creative choices, not scientific
+  conclusions about what must remain impossible six centuries from now.
+- **Separate law from nature.** Machine minds lack personhood under the Compacts; that does not
+  settle consciousness. No independent extraterrestrial technological civilisation has been
+  confirmed; a failed search does not prove an empty universe.
+
+A new enduring capability still needs approval into canon before a script can rely on it.
+The author's freedom to establish future technology does not give each generated programme
+permission to invent a convenient breakthrough. Review proposed limits as carefully as proposed
+capabilities: each should serve this setting, rather than express present-day uncertainty.
 
 ### D. No modern-AI futurism
 
@@ -310,9 +310,10 @@ they raise. The wonder here is **human** — distances, letters, lamps, the radi
 
 ### E. Nothing real
 
-No real place, nation, brand, corporation, religion, language, or living person, by name or by
-thin disguise. **Earth is the single exception** — Earth and the pre-diaspora past are canon, and
-are spoken of fondly and at a distance. See §5 for the IP rule, which is stricter still.
+Do not import real nations, brands, corporations, religions or people by name or thin disguise.
+Earth, established Solar System place names and the music guide's traditional Old System genre
+vocabulary are permitted. These exceptions do not license real authors, performers, works or
+franchises. Earth and its past remain distant; see §5 for the creative boundary.
 
 ### F. The trap in each domain
 
@@ -331,6 +332,11 @@ Each of these kills a segment outright. If you are writing the domain, this line
 | `finance` | Abstraction kills it. Prices are somebody's rent. |
 | `logistics` | It is people and cargo and delay, not schedules. |
 
+Court reports state the claim, status, known harm and next formal step without deciding guilt ahead
+of the tribunal. Long-form case narratives can follow contradictions and late replies while keeping
+affected people in their own words and omitting criminal method detail. These are authoring rules;
+they do not belong in the world's searchable assertions.
+
 ### G. Never write a fact in the station's poetic register
 
 This one is invisible until it has ruined everything, so read it twice.
@@ -339,8 +345,8 @@ This one is invisible until it has ruined everything, so read it twice.
 
 **Canon facts: write plainly.** Facts steer generation directly — the world's machinery imitates
 them — so a bible full of luminous aphorisms produces a station where the sports desk and the
-market report both talk like a poem at midnight. Validation measures this and will block work whose
-epigram density is too high.
+market report both talk like a poem at midnight. Register diagnostics are planned; `canon-lint` does not measure or judge prose.
+Read for usable facts and distinct programme voices, without deleting necessary qualifications.
 
 - ❌ "The relay is the thread of light that binds the lonely dark, and every soul leans toward it."
 - ✅ "Relay maintenance is coordinated once a year; for six hours the far worlds hear nothing, and
@@ -383,11 +389,16 @@ authors and your canon cannot.
 - [ ] 1,000–2,000 words of `## Topic` prose, plus one `## Canon facts` numbered list at the target
       count.
 - [ ] Every fact is one assertion, 1–3 sentences, plainly written.
-- [ ] `{#anchor}` on every named thing the world will refer back to.
+- [ ] Permanent subject anchors where needed and a distinct `{#fact:...}` key on every fact.
+- [ ] Explicit references resolve; attribution survives retrieval without surrounding prose.
+- [ ] `make canon-lint` run; any remaining source issue identified rather than hidden.
 - [ ] Searched your own file for a four-digit year. There are none.
 - [ ] Nothing living, current, or dated. Nothing that could become untrue on its own.
-- [ ] FTL, instant messaging and medical miracles all still absent.
-- [ ] No real author, work, character, franchise, place, brand or person anywhere.
+- [ ] Future capabilities are concrete and agree with the canon; present-day feasibility has not
+  become an unintended ceiling.
+- [ ] Distance, delayed knowledge and the explicit medical story limits remain consistent.
+- [ ] No borrowed author, work, character, franchise, brand or person; place/vocabulary
+      exceptions follow §4E, with established names and music identities preserved.
 - [ ] Read the facts aloud. If they sound like poetry, rewrite them as speech.
 - [ ] Read the neighbouring files. Confirm you contradicted none of them — **and that you restated
       none of them either.** Where canon already covers your subject, you extended it.

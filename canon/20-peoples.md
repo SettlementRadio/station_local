@@ -11,54 +11,86 @@ supersedes: []
 > **Cornerstone file — who the settled humans are now.** See `README.md` for the
 > authoring conventions.
 
+## Bodies with histories
+
+The settled peoples share human ancestry, but the departure-era body is no longer the measure
+of every human life. Inherited engineering, development under unfamiliar conditions and deliberate
+changes made during a person's lifetime have altered proportions, circulation, metabolism and
+senses. Some lineages began aboard the first ships; others were established on settled worlds,
+and the work continues. These histories are recorded unevenly, mixed with family accounts of what
+an ancestor chose and what a later generation could no longer choose away.
+
+The familiar heavy, light and Betweener labels overlap. Each includes several bodily histories,
+and some people move between them. A legal category or a port label cannot settle a biological
+classification. Researchers disagree about which inherited differences amount to emerging human
+branches; shared ancestry, mixed families and continuing intervention make any neat boundary
+difficult to defend. The Compacts recognise their humanity without waiting for that argument.
+
+Some bodies would be unfamiliar even to a physician aboard a departure ship. Difference reaches
+beyond height: the loading a skeleton can bear, the air a person can comfortably use, the way a
+limb finds a handhold or the balance a room assumes. None of those differences assigns a person
+their politics, occupation or temperament.
+
 ## The heavy-worlders
 
-The heavy-worlders are those who live where gravity pulls harder than Earth ever did. Their bodies
-are shorter, denser, their bones thicker, their hearts more powerful. They move slowly,
-deliberately, conserving energy in an environment that punishes waste. On standard-gravity worlds
-they are uncomfortable, their joints aching, their balance uncertain, their bodies built for a pull
-that no longer holds them. They are a reminder that human form is not fixed, that the body answers
-its conditions, that what is "normal" is only ever local.
+Heavy-worlders live where the habitual load is above Earth-standard. Some lineages inherit
+dense supporting bones, reinforced tendon structures and vascular adaptations that maintain
+circulation under loads their distant ancestors could not have lived with. Compact builds are
+common, but there is no single heavy-world body. Childhood, work and available care also shape
+what a person can comfortably do. Homes tend to put shelves, seats and handholds close to the
+body. Those choices are readable even in an empty room.
 
-The heavy-worlders have grown cultures that prize endurance and deliberation. Their art runs to the
-monumental, their music to the slow and deep, their dealings to the formal and sustained. Others see
-them as dour, patient, reliable — sometimes as plodding, unimaginative, stuck. They see themselves
-as grounded, literal, rooted in a physical reality their lighter cousins can afford to ignore. The
-heavy-worlds are generally poor, dependent on trade for what they cannot make, their exports mostly
-raw materials and the labour of their strong bodies. Their resentment of the lighter worlds is old
-and deep.
+Lower gravity usually reduces the load on a visitor's body. It can still make familiar movements
+awkward, and a particular injury or inherited condition may need accommodation; it does not make
+every heavy-worlder fail simply because the downward pull is weaker. A visitor can be strong at
+a lifting task and quite unpractised at stopping a floating cup.
+
+Endurance and deliberation are virtues claimed by several heavy-world traditions. Traders turn
+them into a reputation for reliability, and rivals into a complaint about stubbornness. The label
+travels farther than the evidence. Heavy-world cities also contain hurried apprentices, light
+comedy, speculative research and people who detest monumental art. Wealth follows control of
+resources, machinery, routes and labour; a body's weight does not assign it a place in the
+accounts.
 
 ## The light-worlders
 
-The light-worlders live where gravity is gentler than Earth-standard — on small planets, moons,
-orbital habitats where the body moves freely, where the effort of living is less. Their bodies are
-taller, thinner, their bones more fragile, their muscles less developed. They move quickly,
-gracefully, their gestures wide in the space that light gravity allows. On standard or heavy worlds
-they are weak, their hearts labouring, their bones at risk under loads they were never built to
-bear.
+Light-worlders grow up on lower-gravity surfaces or in habitats spun below Earth-standard.
+Some lineages have elongated torsos and limbs, an extraordinary reach and an economy of movement
+that makes a standard room feel crowded. Others carry altered oxygen-handling and metabolic
+traits suited to the air of particular habitats. Such bodies were shaped by engineering as well
+as upbringing; they are not what simply happens to every child raised under a weaker pull.
 
-The light-worlders have grown cultures that prize speed and reach. Their art runs to the aerial,
-the mobile, the ephemeral; their music is fast, their dealings quick and intense, their attention
-moving rapidly from one thing to the next. Others see them as flighty, superficial, impatient —
-sometimes as free, creative, unburdened. They see themselves as liberated, their bodies released
-from the tyranny of weight that binds their heavier cousins. The light-worlds are often wealthy,
-their orbital stations centres of manufacturing and research, their populations educated and
-mobile. Their disdain for the heavy-worlders is casual and pervasive.
+A reach that is effortless at home can become an exhausting lift elsewhere. The same inherited
+structure that makes a body well suited to one place can make another unsafe. Injury, illness
+and inadequate support add their own limits. Preparing a visit may require treatment, powered
+supports and a place to recover, not just a ticket.
+
+Aerial games and wide gestures give outsiders one familiar picture of light-world life. There
+are also crowded workshops, sedentary scholars, ponderous ceremonial music and people afraid of
+the open volume above a public floor. *Flighty* is a prejudice, not a measurement. Research
+habitats can be wealthy while a neighbouring low-gravity work settlement cannot afford spare
+parts. Their shared gravity supplies no common answer to who gets a comfortable room.
 
 ## The Betweeners
 
-The Betweeners are those who live in the ships and stations, in the transit corridors and the relay
-outposts, never settling on any world. They are born in zero gravity, or in the spun gravity of
-rotation, their bodies shaped to conditions that planet-dwellers find alien. They are taller than
-heavy-worlders, more compact than light-worlders, their bodies answering the particular demands of
-their environments: the need to move in three dimensions, to conserve resources, to endure the
-radiation and isolation of the void.
+The Betweeners make their homes in ships, stations, transit corridors and relay outposts. They
+include people born aboard, people raised between ports and people who joined that life later.
+It is a belonging shared by many body types. Some transit lineages have grasping feet, unusually
+mobile shoulder joints and a spatial sense trained from childhood in rooms with no permanent
+floor. They pass tools along a corridor while keeping both hands on their own work. A surface
+visitor may first notice the difference when offered a boot that is made to close around a rail.
+
+Families use rotating rooms and specialised gestation and developmental care where their bodies
+need them; others spend much of their lives in free fall. Inherited tissue-repair adaptations and
+medical protection reduce some exposure risks, while shielding and dosimetry remain part of ship
+life. No adaptation makes a person immune to unlimited radiation or removes the need to care for
+a developing child.
 
 The Betweeners have grown a culture that prizes adaptability and self-sufficiency. They are the
 traders, the pilots, the engineers, the go-betweens of the worlds. They speak a dialect that blends
-the tongues of a dozen planets, they keep customs that are portable, they form relationships intense
-and temporary, suited to the brief encounters of transit. Planet-dwellers see them as rootless,
-mercenary, untrustworthy — sometimes as cosmopolitan, sophisticated, free. They see themselves as
+the tongues of a dozen planets, they keep customs that are portable, they keep both brief port friendships
+and households whose obligations survive years on different routes. Planet-dwellers see them as rootless,
+mercenary, untrustworthy — sometimes as cosmopolitan, sophisticated, free. Some claim to be
 the truest humans of the settled worlds, the ones who have adapted most fully to existence between
 the stars, who have made a home of the void itself. It is among the Betweeners that the
 journey-is-destination conviction runs deepest — held as outright faith only by the small Wayfarer
@@ -67,7 +99,8 @@ the arrival, is the point.
 
 The Betweeners include the Children of the Signal, those who have chosen to live in the relay
 stations, keeping the network that binds the worlds together. They are a subculture within the
-Betweeners — more isolated, more dedicated, stranger. They speak of the relays as living things,
+Betweeners, with long isolated watches and a shared vocation; other keepers are secular and do
+not belong to the creed. They speak of the relays as living things,
 they grow rituals around the maintenance of equipment, they form communities that span the distance
 between stations through their shared labour and their shared listening.
 
@@ -117,15 +150,18 @@ paired with one quiet elder who complains about the stored bedding and renews it
 ask. Children learn both routes and write both addresses on school forms. To give only one is to
 sound either newly arrived or far too confident about a volcanic world.
 
-The world-lost are those who have left their natal worlds and cannot go back. The heavy-worlder who
-moves to a standard world finds their body failing; the light-worlder who settles on a planet finds
-themselves trapped by gravity; the Betweener who tries to settle finds themselves restless, unable
-to sleep in a bed that does not move, unable to bear the open sky. The world-lost are a growing
-population, the casualties of the very mobility the settled worlds permit. They gather in the
-stations, in the orbital habitats, in the places that come closest to the conditions they have
-adapted to. They are a reminder that adaptation does not reverse, that the human form is plastic but
-not endlessly so, that the price of variety is sometimes exile from a whole range of human
-experience.
+The world-lost are people for whom a once-familiar home has become inaccessible. An inherited
+specialisation, a chosen bodily alteration, years in low gravity, lasting injury or illness can
+make return to a heavier surface impossible for a particular person. A traveller may reach their home world's orbit and still be unable to go down.
+Others can make the physical journey but cannot afford the accommodation that would let them
+stay. The name is also used by people whose changed sense of home resists return; that experience
+is not a diagnosis attached to every Betweener.
+
+They gather in stations and habitats that come closest to the conditions they can live in, with
+relatives visiting from a surface visible through the windows. Some return after rehabilitation
+or changes at home; others never can. Human form is plastic but not endlessly so, and the price
+of mobility can still be exile. No group label tells a port clerk which outcome belongs to the
+person in front of them.
 
 ## Kinship, gender & the shapes of belonging
 
@@ -141,61 +177,70 @@ of them at once — long ago learned the grammar of asking.
 
 ## The question of the human
 
-The settled worlds have not resolved the question of what human means. The word is used, needed,
-heavy with history and hope. But it strains at the edges. Are the heavy-worlders and the
-light-worlders the same kind? They can have children together, but those children are often frail,
-caught between adaptations that do not combine well. Are the Betweeners human in the same way as
-the world-bound, with cultures that planet-dwellers can barely follow, bodies shaped to conditions
-that would kill their ancestors? Are the Children of the Signal still human, with their rituals and
-their isolation, their bodies marked by the radiation of the relays?
+The settled worlds have not stopped arguing over what human means. Bodies, senses and the
+conditions of birth can differ enough that a familiar family word describes an unfamiliar
+experience. Some parents need reproductive medicine to have children together; others do not.
+Compatibility belongs to particular bodies and histories. The claim that every child of mixed
+parentage must be frail is a prejudice, not a finding about all such families.
 
-The legal answer is that all are human, owed the rights and protections of the Compacts. The
-biological answer is that the settled worlds hold a spread of variation that earlier ages would
-have called the beginning of speciation. The cultural answer is that humanity is a choice, a
-commitment, a way of being that is learned and kept rather than simply given. The practical answer
-is that the worlds must deal with one another — must trade, must speak, must find ways to recognise
-kinship across differences that once would have seemed absolute.
+The Compacts recognise the settled human populations with the same rights. Their legal answer
+does not end the biological argument about divergence or the cultural argument about belonging.
+People can share a language while having to live in different air, or recognise a parent's face
+in a child whose limbs move in a way the parent cannot imitate. Kinship sometimes requires more
+imagination than a declaration.
 
-The prejudices of the settled worlds follow these lines of difference. The heavy-worlders look down
-on the light-worlders as weak, decadent, overreaching. The light-worlders look down on the
-heavy-worlders as crude, limited, stuck in the mud. The planet-dwellers look down on the Betweeners
-as rootless, amoral, not fully human. The Betweeners look down on the planet-dwellers as provincial,
-bound by gravity and air, unable to see the larger picture. These prejudices are not universal —
-there are individuals who rise above them, communities that mix, places where the lines blur — but
-they are stubborn, shaping the meetings of peoples, the politics of the Settlement Council, the
-patterns of migration and settlement.
+Who learns whose language, whose chair a public office provides, which households can visit a
+surface and whose ordinary body is treated as an exception remain practical questions.
+Prejudices persist in work, housing and travel, argued over within communities as well as across
+the distance. A mixed port can accommodate different bodies in its public rooms and still pay
+some of their owners less. Recognition is a practice that can fail.
 
 ## Canon facts
 
-1. **After centuries apart, humanity has branched: each world's gravity, light, and air shaped its
-   settlers, so "human" now spans a wide spectrum.**
+1. **Settled humans share ancestry but have substantial inherited and engineered differences in
+    body structure, circulation, metabolism and senses; heavy, light and Betweener labels overlap,
+    and legal humanity does not settle biological debates about divergence.** {#fact:peoples-001}
 2. **The worlds regard one another with a mix of kinship and wariness — fascination across distance,
-   prejudice up close, and a shared word that strains to hold them all.**
+   prejudice up close, and a shared word that strains to hold them all.** {#fact:peoples-002}
 3. **The people of the ships and the relays, born or raised in the between, are a culture of their
-   own — at home in transit.**
-4. **Heavy-worlders have grown shorter, denser bodies and cultures that prize endurance and
-   deliberation, often seen by others as dour and reliable.**
-5. **Light-worlders have grown taller, thinner bodies and cultures that prize speed and reach,
-   often seen by others as flighty and creative.**
+   own — at home in transit.** {#fact:peoples-003}
+4. **Some heavy-world lineages have dense bones, reinforced tendons and vascular adaptations for
+    loads their ancestors could not tolerate; endurance and deliberation are cultural ideals and
+    stereotypes, not personalities determined by those bodies.** {#fact:peoples-004}
+5. **Some light-world lineages have elongated bodies, unusual reach or altered oxygen-handling and
+    metabolism; they may need treatment and supports on heavier worlds, while their bodies do not
+    determine speed of thought, character or occupation.** {#fact:peoples-005}
 6. **The Betweeners include the Children of the Signal, a subculture who keep the relay stations
-   alive with their own rituals and isolation.**
-7. **The world-lost are those who can no longer return to their natal worlds, their bodies adapted
-   past reversal, gathering in stations and orbital habitats.**
-8. **Legal, biological, cultural, and practical definitions of "human" coexist uneasily across the
-   settled worlds' spread of variation.**
+   alive with their own rituals and isolation.** {#fact:peoples-006}
+7. **The world-lost cannot readily return to a former home because of inherited specialisation,
+    bodily alteration, injury, changed physical needs or inaccessible conditions; medicine and
+    accommodation help some return but cannot guarantee it for everyone.** {#fact:peoples-007}
+8. **The Compacts recognise settled human populations as human while biological and cultural
+    boundaries remain disputed; some mixed families need reproductive medicine, but compatibility
+    and a child's needs cannot be inferred from broad population labels.** {#fact:peoples-008}
 9. **Prejudices follow the lines of difference — heavy against light, planet against void — shaping
-   politics and the patterns of migration.**
+   politics and the patterns of migration.** {#fact:peoples-009}
 10. **Kinship and gender take different shapes on different worlds — blood-kin, household-kin,
     crew-kin, and social genders the old words never anticipated — treated across the worlds like
-    dialect: locally obvious, mutually strange, translatable with patience.**
+    dialect: locally obvious, mutually strange, translatable with patience.** {#fact:peoples-010}
 11. **On Meridian's storm coast, everyone sealed in one building during a closure forms a storm
     household; afterward they call one another storm-kin and owe each other first shelter at a later
-    closure.**
+    closure.** {#fact:peoples-011}
 12. **Cold Harbor's Night Answer requires a voice on a local channel during the long night to be
-    acknowledged before anyone asks who is calling; Cold Harbor people carry the reflex off-world.**
+    acknowledged before anyone asks who is calling; Cold Harbor people carry the reflex off-world.** {#fact:peoples-012}
 13. **Forge people knock on an unfamiliar door, chair, rail, or work surface before trusting it with
     weight; the workshop habit follows them into ordinary homes, where it is often mistaken for
-    criticism.**
+    criticism.** {#fact:peoples-013}
 14. **Each Ashfall household keeps a Second Address in another district, with sleeping space,
     copies of essential records, and a reciprocal obligation to receive the paired household if its
-    own district closes.**
+    own district closes.** {#fact:peoples-014}
+15. **Betweeners include several bodily lineages and later arrivals; rotating environments,
+    specialised developmental care, inherited adaptations and shielding support lives spent partly
+    or largely in free fall.** {#fact:peoples-betweener-bodies}
+16. **Inherited adaptation and adult bodily treatments continue across the settlements; surgery,
+    tissue engineering and metabolic adjustment can prepare particular people for different
+    conditions, but recovery, compatibility and irreversible changes prevent a universal
+    conversion for every world.** {#fact:peoples-adaptation-limits}
+17. **Some Betweener transit lineages have grasping feet and unusually mobile shoulder joints,
+    with clothing and rooms fitted to movement around rails and open volume; these traits belong
+    to particular lineages, not every person who makes a home aboard.** {#fact:peoples-transit-lineages}

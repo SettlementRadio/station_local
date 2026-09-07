@@ -30,28 +30,29 @@ expected, what was actually present and who absorbed the difference. The central
 the one set by the Settlement Compacts: what harm was done, and what repair will let
 people continue living and trading together?
 
-The people doing this work are rarely professional investigators. A port inquiry usually combines
-a records examiner, someone who understands the cargo or system involved, and a Compact mediator.
-On a small station these may be ordinary workers released from their shifts. They inspect, ask,
-record and preserve; they do not chase suspects through corridors or perform for a crowd. If a case
-crosses jurisdictions, each port contributes its piece and the final account is assembled over the
-relays.
+A port cargo inquiry usually combines a records examiner, someone who understands the cargo or
+system involved, and a Compact mediator. Large ports have professional investigators; on a small
+station the inquiry may release ordinary workers from their shifts. Automatic cargo records,
+material assays and equipment histories help establish what passed through a dock. They do not
+alone establish who knew a certification was false or who could refuse an unsafe order. If a case
+crosses jurisdictions, each port contributes its piece and the account is assembled over the relays.
 
 Fraud is treated seriously because trust substitutes for proximity. An Exchange House cannot
 visit every warehouse behind a note it honours. A frontier cooperative cannot inspect parts before
 committing its future income to them. A ship's crew may finish a crossing before learning that its
 profit share was calculated from false accounts. The damage is usually distributed among people
 who never met the person responsible: a repair postponed, a ration tightened, a worker paid late.
-Crime reporting names those consequences without turning hardship into atmosphere.
+The person who can absorb the loss is not always the person responsible for it.
 
 ## Inquiry across the lag
 
-There is no universal police service and no court that follows a case instantly from world to
-world. The first safe jurisdiction secures the record; other jurisdictions decide what authority
-they recognise; the Settlement Council receives only the disputes that parties are willing and
-able to carry that far. This produces untidy justice, but the untidiness is visible. Every serious
-case leaves a packet of claims, replies, technical findings and proposed repair that another port
-can inspect.
+There is no universal police service and no court that follows a case instantly from world to world.
+The first safe jurisdiction secures the record; other jurisdictions decide what authority they
+recognise; the Settlement Council receives only the disputes that parties are willing and able to
+carry that far. The recognised process calls for a packet of claims, replies, technical findings and
+proposed repair that another port can inspect. An employer may control the records needed to
+challenge its own account; a witness may depend on the accused for wages or room. Outside
+examination helps only when someone can obtain the evidence and sustain the claim through the delay.
 
 ### The First Port Hearing {#first-port-hearing}
 
@@ -77,8 +78,8 @@ because the relay queue kept them silent.
 
 The rule gives case narratives their layered shape. Listeners may hear the confident local finding,
 then the missing ship's account, then the technical reply, each recorded at a different point in the
-same dispute. Settlement Radio dates those layers in the live world state when it reports them; the
-canon fixes only the standing right of late evidence to be heard.
+same dispute. The case record dates those layers separately; late receipt does not change when the original
+event occurred.
 
 ### The Harm Ledger {#harm-ledger}
 
@@ -90,9 +91,13 @@ salvage or accepting a disputed cargo.
 
 Entry in the Ledger is not a conviction. Some claims end with no finding; others reveal an error
 rather than deception. The outcome stays attached to the entry, because an accusation that travels
-without its resolution is another kind of harm. Clearing a false or satisfied claim from the
-working list is a small formal ceremony: the clerk reads the resolution, closes the account and
-sends the corrected entry back along every relay path that carried the original.
+without its resolution is another kind of harm. A port may suspend credit on an unresolved claim
+without finding guilt. A later correction can restore eligibility while arriving too late to save a
+missed order or a household's room. Claimants and accused parties both have an interest in the
+status being accurate; neither is guaranteed that every distant copy has caught up. Clearing a false
+or satisfied claim from the working list is a small formal ceremony: the clerk reads the resolution,
+closes the account and sends the corrected entry back along every relay path that carried the
+original.
 
 ## The cases everyone knows
 
@@ -168,6 +173,19 @@ keeps one rejected housing on an ordinary floor stand. Apprentices are asked fir
 who lost credit and who had to repeat the work; only then are they asked what was wrong with the
 part.
 
+## Harm outside the cargo account
+
+A paid wage is not proof of a safe workplace or household. Assault, coercion, theft of personal
+property and pressure exercised through accommodation also reach Compact mediators and local courts.
+A neighbour who brings meals may be the person someone is afraid to contradict. The shared life that
+makes a witness easy to find can make a confidential conversation difficult to arrange.
+
+A person seeking protection may give a separate statement and decline reconciliation with the
+accused. A port can arrange temporary separation or another place to stay while responsibility is
+examined. Its capacity and willingness vary, and moving the person who reported harm can cost them
+work or access to their own support. Advanced diagnostics can establish an injury; no scan answers
+whose account should be trusted about every choice around it.
+
 ## Smuggling without romance
 
 Smuggling is undeclared movement, not a single moral category. Some cargo is prohibited because it
@@ -176,61 +194,64 @@ ordinary gift entered wrongly by a tired crew member. A tribunal distinguishes a
 the harm differs, but necessity does not turn concealment into heroism and a rule does not become
 just merely because it exists.
 
-The attractive version of a smuggling story centres the clever carrier and the narrow escape. The
-settled worlds know the less attractive remainder: the port worker held responsible for an
-unrecorded load, the cooperative whose legitimate cargo loses space, the receiving settlement left
-with goods it cannot verify, the family that paid for something confiscated before delivery. Good
-reporting begins there. It can examine an unjust restriction or a desperate choice without giving
-the offence a set of instructions or treating consequences as scenery.
+The costs can fall far from the carrier: on a port worker held responsible for an unrecorded load,
+a cooperative whose booked cargo loses space, or a family that paid for goods confiscated before
+delivery. Traders and residents may campaign to change a restriction while disagreeing about the
+cargo already seized. A legitimate grievance does not settle every claim arising from it.
 
-Salvage disputes require the same discipline. Salvagers perform necessary and often brave work,
-but the romance of a recovered ship can hide the original crew's wages, tools, letters and cabins
-inside the word *property*. The First Port Hearing asks what must be rescued before it asks what can
-be claimed. The most respected salvage concerns publish the disputes they lost as well as the ones
-they won, because a market built on trust needs evidence of correction.
-
-Settlement Radio treats a court report and a case narrative differently. The report states the
-claim, status, known harm and next formal step without deciding ahead of the tribunal. The long
-narrative can follow the record through contradictions and late replies, but it keeps the people
-affected in their own words and never makes the offender the only interesting person in the room.
-The attraction is not technique. It is the slow work of finding an account that people in several
-places can accept as true.
+Salvage operators perform necessary and often brave work. The romance of a recovered ship can hide
+the original crew's wages, tools, letters and cabins inside the word *property*. The First Port
+Hearing asks what must be rescued before it asks what can be claimed. Some respected salvage
+concerns publish disputes they lost alongside the ones they won; others disclose only what a port
+requires. Reputation rewards correction unevenly, especially where there is little choice of help.
 
 ## Canon facts
 
 1. **Interworld inquiries begin by establishing what was expected, what was present and who
-   absorbed the difference; repair under the Settlement Compacts is the aim.**
-2. **There is no universal police service; a port inquiry usually combines a records examiner, a
-   worker who understands the cargo or system, and a Compact mediator.**
+   absorbed the difference; repair under the Settlement Compacts is the aim.** {#fact:crime-001}
+2. **There is no universal police service; cargo inquiries draw on records, technical expertise
+    and Compact mediation, with professional investigators at large ports and workers released
+    from other duties at smaller stations.** {#fact:crime-002}
 3. **The First Port Hearing records the condition and urgent use of a disputed ship or cargo at the
-   first safe jurisdiction without pretending to settle ownership for every world.**
+   first safe jurisdiction without pretending to settle ownership for every world.** {#fact:crime-003}
 4. **The Late Word Rule allows a finding to be reopened when relevant testimony or records arrive
-   after the tribunal, but the later material must be tested against the existing record.**
+   after the tribunal, but the later material must be tested against the existing record.** {#fact:crime-004}
 5. **The Harm Ledger indexes unresolved interworld claims and their outcomes under the Common Trade
-   Code; an entry is a notice, not a conviction, and private testimony is not published in it.**
+   Code; an entry is a notice, not a conviction, and private testimony is not published in it.** {#fact:crime-005}
 6. **The Far Reach Return Case held that silence and temporary absence in a dark zone did not prove
    a hauler abandoned; the crew recovered the ship, while the port, buyers and salvage concern
-   shared restitution for goods already dispersed.**
+   shared restitution for goods already dispersed.** {#fact:crime-006}
 7. **The Breathe Easy Stores Inquiry found that false assurances and neglected checks had left the
    old air plant without the reserve shown in its accounts; essential stores have been counted
-   openly at shift handover ever since.**
+   openly at shift handover ever since.** {#fact:crime-007}
 8. **The Halcyon Double Claim made a certifying Exchange House responsible when several station
    cooperatives held competing claims to one consignment; verification carries liability as well
-   as a fee.**
+   as a fee.** {#fact:crime-008}
 9. **The Cold Harbor Thaw Docket hears disputes over undeclared cargo when the sea lanes reopen; it
-   sits beside the wet docks and keeps dry socks by the door for witnesses coming off the ice.**
+   sits beside the wet docks and keeps dry socks by the door for witnesses coming off the ice.** {#fact:crime-009}
 10. **The Forge False Mark Inquiry joined minor reports of improperly certified heavy parts from
     several settlements and required the workshops and failed certifiers to share replacement
-    costs.**
-11. **Cargo fraud commonly concerns missing goods, false certification, competing claims or unpaid
-    crew shares; reports focus on the postponed repair, tightened ration or late wage rather than
-    the trick used.**
-12. **Smuggling covers undeclared cargo ranging from prohibited goods to levy avoidance and
-    disputed embargoes; tribunals judge the harm and necessity without treating concealment as
-    heroism.**
+    costs.** {#fact:crime-010}
+11. **Cargo fraud includes missing goods, false certification, competing claims and unpaid crew
+    shares; losses can postpone repairs, tighten household budgets or leave workers unpaid.** {#fact:crime-011}
+12. **Smuggling includes undeclared dangerous goods, levy avoidance and breaches of disputed
+    embargoes; tribunals distinguish the harm, necessity and validity of the restriction rather
+    than treating every undeclared load alike.** {#fact:crime-012}
 13. **A salvage claim is heard only after rescue needs are met; personal effects, crew wages and
-    working tools are accounted for separately from the vessel and saleable cargo.**
+    working tools are accounted for separately from the vessel and saleable cargo.** {#fact:crime-013}
 14. **Court reports state the claim, status, known harm and next formal step without deciding guilt
-    ahead of the tribunal.**
+    ahead of the tribunal.** {#fact:crime-014}
+    <!-- canon: {"status": "retired"} -->
 15. **Long-form case narratives may follow contradictions and late replies, but they keep affected
-    people in their own words and omit criminal method detail.**
+    people in their own words and omit criminal method detail.** {#fact:crime-015}
+    <!-- canon: {"status": "retired"} -->
+16. **Automatic records and assays can establish cargo movements and condition, while witnesses
+    or record keepers may depend on an accused employer for work or housing; an outside inquiry
+    still needs access to evidence.** {#fact:crime-evidence-and-dependence}
+17. **An unresolved Harm Ledger claim may affect credit without establishing guilt; corrections
+    travel with delay and can restore standing after an order or housing opportunity has already
+    been lost.** {#fact:crime-delayed-corrections}
+    <!-- canon: {"refs": ["harm-ledger"]} -->
+18. **Compact inquiries also hear assault, coercion and harm within households or workplaces; a
+    claimant may give separate testimony and decline reconciliation, while temporary protection
+    depends on local capacity and action.** {#fact:crime-personal-harm}

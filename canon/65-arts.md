@@ -160,8 +160,8 @@ they had assembled in their heads. The most common verdict is that the imagined 
 *The Latecomers* remains the most widely read novel in the settled worlds. Its anonymous author
 tells of a generation ship that learns its destination was settled by people from nearer shores
 while it was still crossing, and continues toward a world that no longer needs its mission. Schools
-argue over whether the book is about duty, pride, migration or the right to change one's mind. The Anonymous remains unnamed; attribution games are part of the culture, not an
-invitation for canon to settle them.
+argue over whether the book is about duty, pride, migration or the right to change one's mind.
+The Anonymous remains unnamed; attribution games are part of the culture, and remain unresolved.
 
 ### The Silence Chronicles {#the-silence-chronicles}
 
@@ -221,50 +221,50 @@ programme may reach a world before the work, after it, or without it ever arrivi
 ## Canon facts
 
 1. **Story is the most portable settled art: it can cross by voice, text or memory when a physical
-   work, cast or instrument cannot travel.**
+   work, cast or instrument cannot travel.** {#fact:arts-001}
 2. **Art moves at two speeds, with descriptions and instructions travelling by signal while people
-   and objects travel by ship, so local scenes often answer work they have not physically received.**
+   and objects travel by ship, so local scenes often answer work they have not physically received.** {#fact:arts-002}
 3. **Settlement Radio keeps cultural memory by carrying criticism, performances and makers' voices
-   between worlds; it does not claim that a broadcast replaces being in the room.**
+   between worlds; it does not claim that a broadcast replaces being in the room.** {#fact:arts-003}
 4. **The Exodus, First Contact That Never Was and the Silence are the three shared story families,
-   retold differently because the worlds disagree about departure, solitude and reconnection.**
+   retold differently because the worlds disagree about departure, solitude and reconnection.** {#fact:arts-004}
 5. **The Synthesis School gives exacting execution to machine tools, while the Material Tradition
    leaves repairs, substitutions and tool marks visible; their dispute is about human labour and
-   credit, not machine personhood.**
+   credit, not machine personhood.** {#fact:arts-005}
 6. **Hard Speculation limits itself to defensible science, Soft Speculation permits an uncertain
    premise for an exact human consequence, and Social Speculation changes an institution and
-   follows who is affected.**
+   follows who is affected.** {#fact:arts-006}
 7. ***The Latecomers* is the most widely read settled novel, an anonymous work about a generation
-   ship continuing toward a destination that was settled before it arrived.**
+   ship continuing toward a destination that was settled before it arrived.** {#fact:arts-007}
 8. ***The Silence Chronicles* is a large cycle of plays about worlds that never reconnect; smaller
-   companies commonly stage one room or correspondence rather than the whole work.**
+   companies commonly stage one room or correspondence rather than the whole work.** {#fact:arts-008}
 9. ***The Empty Chair* exists as authorised local versions in different materials and gravities;
-   their ledgers credit the workshops and repairs, and none is treated as a mere replica.**
+   their ledgers credit the workshops and repairs, and none is treated as a mere replica.** {#fact:arts-009}
 10. **The drift is the cultural lag between scenes; the Frontier Aesthetic grew from direct
     materials and visible repair, and core copies are resented when they imitate its surface
-    without its conditions.**
+    without its conditions.** {#fact:arts-010}
 11. **The Station Canon is the unofficial group of works the station treats as common references;
-    listeners infer its boundary from programming and regularly dispute whose work it leaves out.**
+    listeners infer its boundary from programming and regularly dispute whose work it leaves out.** {#fact:arts-011}
 12. **Contact Speculation imagines other minds without treating rumour as evidence, and its strongest
-    works leave some part of the encounter unresolved.**
+    works leave some part of the encounter unresolved.** {#fact:arts-012}
 13. **Immersive Theatre uses large venues to move an audience through several spaces; Circle Theatre
     uses one cleared room and a ring of chairs, and both forms change under local gravity and safety
-    rules.**
+    rules.** {#fact:arts-013}
 14. **Responsive Literature travels with spaces for distant replies, which receiving libraries bind
-    behind the work before sending the enlarged copy onward.**
+    behind the work before sending the enlarged copy onward.** {#fact:arts-014}
 15. **A Weight Ledger travels with a physical artwork and records its intended gravity, support,
-    handling points, accepted substitutions and changes made at each installation.**
+    handling points, accepted substitutions and changes made at each installation.** {#fact:arts-015}
 16. **A Relay Edition sends measurements, instructions and tolerances to a receiving workshop;
-    originating maker and local fabricators share credit, and every material substitution is named.**
+    originating maker and local fabricators share credit, and every material substitution is named.** {#fact:arts-016}
 17. **A Witness Patch leaves a small part of an older station wall or mural visible after repainting,
-    extending the witness-seam custom from clothing to shared architecture.**
+    extending the witness-seam custom from clothing to shared architecture.** {#fact:arts-017}
 18. **The Clear Hand Rule bars station art from hiding handholds, inspection panels, route marks or
-    emergency lights, and maintenance crews sign the installation record with the curator.**
+    emergency lights, and maintenance crews sign the installation record with the curator.** {#fact:arts-018}
 19. **The Room Rule requires a station review to cover the maker, material constraint, dispute and
-    visitor's place in the room, without pretending that spoken description reproduces visual art.**
+    visitor's place in the room, without pretending that spoken description reproduces visual art.** {#fact:arts-019}
 20. **A Listening Bench lets gallery visitors record what held, irritated or confused them; curators
-    send selected reactions and disagreements with the station's review material.**
+    send selected reactions and disagreements with the station's review material.** {#fact:arts-020}
 21. **A Handling Table offers labelled offcuts, failed trials and material samples that visitors may
-    touch; the pieces are evidence of making, not miniature versions of the work.**
+    touch; the pieces are evidence of making, not miniature versions of the work.** {#fact:arts-021}
 22. **A widely discussed work may have a signal opening and a later physical opening, when visitors
-    compare the arrived or locally built work with the version they imagined from the broadcast.**
+    compare the arrived or locally built work with the version they imagined from the broadcast.** {#fact:arts-022}

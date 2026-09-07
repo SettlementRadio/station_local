@@ -13,59 +13,162 @@ supersedes: []
 
 ## The local nature of distant justice
 
-With courts and help weeks away, justice is mostly local and immediate, resting on shared compacts every settled person is taught to honour. A crime committed on a frontier station cannot wait for a judge to arrive from the core; the evidence grows cold, the witnesses scatter, the community's need for resolution becomes urgent. So justice devolves to those present: the station administrator, the council of elders, the assembled crew, the captain of the ship. They apply not statutory law but custom — the accumulated wisdom of what has worked before, what has kept the peace, what has let communities survive in conditions where survival is never guaranteed.
+An interworld judge may be weeks away; the nearest court need not be. Core cities and large stations
+have professional courts, investigators and written law. Small settlements may turn to an
+administrator, an elected panel, a Compact mediator or an assembled crew. Distance makes first
+responsibility local. It does not make every jurisdiction informal or every local judgement final.
 
-This local justice is not arbitrary. The Settlement Compacts provide a framework, a set of principles agreed across the worlds, taught to every child, invoked in every dispute. The Compacts are not a code; they are a tradition, a way of thinking about justice that puts restoration over punishment, community over individual, survival over principle. A Compact judge asks not "what law was broken?" but "what harm was done, and how can it be mended?" — not "who is guilty?" but "how do the parties go on living together?"
+The Settlement Compacts supply shared rights and a tradition of repair alongside local statutes,
+charters and transit custom. A judge asks what happened, who is responsible and what can be repaired.
+Restoration is a preference, not permission to assign guilt without evidence or to treat a harmed
+person as an obstacle to harmony. Some jurisdictions emphasise repayment, others mediated agreement,
+and others exclusion. The variation matters to people who share a route but not a legal home.
 
-The Compacts vary in their specifics. Some worlds emphasise restitution: the thief must repay, the vandal must repair, the debt must be settled in kind. Others emphasise reconciliation: the parties must speak, must understand each other, must find a way to resume their relationship. Others emphasise exclusion: those who cannot live by the community's rules must leave, must find other communities or make their way alone. The choice among these depends on the nature of the harm, the history of the parties, the resources of the community, the judgement of those empowered to decide.
+Local knowledge can help a hearing and compromise it. On a small station, the person examining an
+employer's records may owe that employer their own room. Parties can challenge an interested panel
+member or seek an outside mediator, but the replacement must be found and the delay borne. A larger
+court offers more separation of roles and can still be expensive, slow or partial. A Compact promise
+is something to invoke against power; it is not evidence that power has already behaved well.
 
 ## Rights and their limits
 
-Certain rights are held to be owed to every settled person regardless of world; their limits are argued, but the core is common ground. The Right to Breathe is the most fundamental: no one may be denied the air, water, and food necessary for survival. This right trumps property, trumps punishment, trumps the community's convenience. A station that casts someone into the void without suit and supply commits not merely a crime but a sin against the fundamental condition of settlement. The right is not generous; it is pragmatic. The settled worlds are too fragile, too interdependent, to let anyone be treated as disposable.
+The Right to Breathe protects every person's basic air, water and food regardless of employment,
+property or an accusation against them. Cutting off those essentials to enforce a debt or punishment
+violates the Compacts. The right applies in a cultivated open-air city as well as a pressure hull;
+its old name does not mean everyone buys oxygen. Authorities can fail it, and a hungry person needs
+local stores opened before a distant statement of principle can help.
 
-The Right to Work follows from the right to breathe. Every person able to contribute must be allowed to contribute; every person who contributes must be sustained by the community's labour. This is not charity but exchange: the community provides survival, the individual provides effort. Those who refuse to work may be denied the comforts beyond survival, assigned the least desirable tasks, treated with the contempt the settled worlds reserve for freeloaders. But they cannot be starved, cannot be expelled, cannot be abandoned to the void.
+The Right to Work protects a person's opportunity to contribute and share in the community's
+provision. Worlds disagree about what contribution counts: care, study, civic service, paid work and
+membership in a productive cooperative carry different standing. In a place where machines tend
+most routine production, an authority cannot explain every disputed roster by claiming there is
+barely enough labour to survive. Some settlements reduce required work; others retain duties that
+critics regard as a test of obedience. Refusing an assignment does not cancel the Right to Breathe.
 
-The Right to Speak is more contested. The Compacts guarantee the freedom to voice grievance, to call for redress, to argue for change. But this freedom is balanced against the community's need for order, for the ability to make decisions and enforce them. A speaker who incites violence, who undermines the community's capacity to survive, who turns words into weapons against the vulnerable, may be silenced, excluded, denied the platform the community provides. The line is drawn differently on different worlds, argued endlessly, adjusted to circumstance.
+The Right to Speak protects grievance and demands for redress. Local authorities also restrict
+incitement and threats to public safety, and disagree over where those restrictions end. An owner
+may call a complaint about unsafe work a threat to the station; workers may call the same complaint
+an attempt to preserve it. Records, public hearings and access to another jurisdiction can help
+contest censorship. None gives a distant speaker immediate access to a closed local channel.
 
-The Right to Leave is the final guarantee. No one may be held against their will on a world or station where they do not wish to remain. This right is limited by practicality: the one who wishes to leave must find a ship willing to carry them, must have the means to sustain themselves on arrival, must accept that departure may mean never returning. But the right itself is absolute. A community that prevents departure becomes a prison, and prisons are remembered in the history of the settled worlds as failures — places where the Compacts were broken and the consequences were terrible.
+The Right to Leave protects people against being held to an employer, debt or unwanted residency.
+It does not provide a free berth or make a destination able to receive every traveller. Lawful
+quarantine, an immediate shipboard safety restraint or custody under a locally reviewable criminal
+order can delay departure; such a hold needs grounds apart from the person's wish to leave.
+Employment debt alone is not those grounds. On a ship, leaving must await a safe port or transfer;
+beyond the last relay, an Edge Charter must say how a departure request will be met when no return
+vessel is present. Practical delay can become an excuse for captivity, and that distinction is a
+recurring Compact dispute.
 
 ## Crime and redress
 
-Crime in the settled worlds is defined not by statute but by harm: acts that damage the community's capacity to survive, that violate the rights of others, that undermine the trust cooperation depends on. Theft is grave not because property is sacred but because resources are scarce, because to take what another needs is to threaten their survival. Violence is grave because the means to treat injury are limited, because a person incapacitated is a person who cannot contribute, because the habit of violence spreads and threatens the peace on which all depend. Deception is grave because the settled worlds run on information — on the trust that what is reported is true, that what is promised will be delivered, that a given word can be relied upon.
+Local law defines offences; Compact hearings examine harm to persons, common systems, property and
+trust. An assault or coercion inside a household matters even if every pump keeps running. Advanced
+medicine can reconstruct tissue and replace organs without undoing the injury to a person's safety,
+consent or memory. A lost week's wages, a threatened home and a stolen personal object also count
+without having to endanger the whole settlement.
 
-The response to crime follows the logic of restoration. The thief must return what was taken, or its equivalent, or work to replace it. The violent must make their victim whole, must provide the labour the victim cannot, must show that they have learned control. The deceitful must own their lies, must repair the damage of false information, must accept the diminished trust that will follow them. Punishment as such is rare, kept for those who cannot or will not accept restoration, who repeat their harms, who show that they cannot live by the Compacts.
+Restitution can replace goods, cover care, restore income or require a responsible institution to
+change its conduct. A harmed person need not forgive the offender, meet them face to face or resume
+a household to receive a remedy. An inquiry must distinguish what can be repaired from what cannot.
+The Far Reach crew got their ship back; not all their dispersed personal effects came home with it.
 
-Exile is the final sanction. Those who cannot be restored, who threaten the community's survival by their presence, who have exhausted the patience of their fellows, may be sent away. Exile is not death; the exile is given supplies, equipment, the means to seek another community or to survive alone if they can. But exile is grave. The exile leaves behind everyone they know, everything familiar, the protection of the community they have forfeited. They enter the between — the dangerous space of ships and stations where they are unknown, untrusted, unwelcome until they prove themselves again. Exile into the dark is among the gravest sentences, kept for the most serious violations, imposed with sorrow rather than anger.
+Authorities also use exclusion from duties, supervised separation or custody when safety cannot be
+secured through agreement. The terms and review depend on local law, and a finding can be reopened
+under the Late Word Rule when relevant evidence arrives. A pending accusation is not a conviction.
+The insistence on review does not make an unjust hold disappear while the witness's reply is in transit.
+
+Exile remains among the gravest sanctions. Under the Compacts, it requires safe passage and a
+receiving community or viable supported place to live, with supplies suited to the person's body.
+A suit and an uncertain chance of rescue are not enough. Where no safe destination is available,
+the authority must arrange safe separation and review instead of abandoning the person. Losing
+one's home and community is grave even when the journey is survived; calling it restoration does
+not make the receiving household, the exile or the people left behind agree.
 
 ## The law of ships and the between
 
-The ships and the between answer to no single world, so the law of transit is old custom and mutual need. A ship is a community unto itself, bound by the captain's authority, the crew's obligations, the passengers' temporary submission. The captain's word is law during transit, subject only to the ultimate authority of the ship's owners and the customs that govern the treatment of crew and passengers. A captain who abuses this authority may find themselves unable to hire crew, unable to secure cargo, unable to dock at stations where their reputation has spread. The market enforces what no court can reach.
+A captain directs the ship during passage and can act on an immediate safety need without waiting
+for a court ashore. Owners' interests do not override the crew's Compact rights. Ship logs, crew
+agreements and testimony can be examined at port, and a captain may face a local claim as well as
+loss of crew, cargo and docking access. Reputation matters most when another port is able and willing
+to act on what it hears. It is a weaker protection for a person still aboard.
 
-The Law of Salvage governs the between: the right to claim abandoned vessels, the obligation to rescue those in distress, the sharing of reward among those who risk their own safety to help others. Salvage is honourable work, respected across the worlds, governed by customs that make sure assistance is given and that those who give it are repaid. A ship that ignores a distress signal is shunned; a ship that claims salvage dishonestly is pursued. The customs are enforced by reputation, by the network of captains and crews who share information, by the plain necessity that those who travel the between must be able to trust each other.
+The Law of Salvage puts rescue before claims to a vessel or cargo. Silence and temporary absence do
+not prove abandonment; the First Port Hearing records needs and possession without treating arrival
+at the dock as title. Honest salvagers can claim a reward for useful recovery without owning the
+rescued people's effects or erasing unpaid crew shares. When disputed essentials must be used, the
+port records their use and the value owed for later restitution.
 
-Piracy lives in the gap between worlds, where no authority is present and enforcement is distant. The response to piracy is not legal but practical: armed ships, convoys, the refusal of ports to trade with known raiders. A captured pirate may be tried by the nearest authority, may be exiled or punished according to local custom, may be ransomed or exchanged. There is no consistent law, only the accumulation of practices that have proven effective at suppression. The worlds have not agreed whether piracy is a crime against all humanity or a local offence, whether captured raiders are prisoners of war or common criminals, whether death is a just sentence or an excessive one. Each case is decided locally, by the customs of the capturing authority, the severity of the offence, the politics of the moment.
+There is no common police force for the between. Ports, local patrols and convoys suppress piracy;
+captured raiders face the capturing jurisdiction's law and recognised transit obligations. Authorities
+disagree over classification, custody, exchange and sentences, including whether a death sentence can
+be reconciled with the Right to Breathe. A port's ability to impose a sentence does not establish that
+other ports accept it as lawful.
 
-## The Settlement Council and the dream of common law
+## The Settlement Council and the reach of common law
 
-The Settlement Council represents the aspiration toward common law — toward a justice that transcends the local and applies equally across the worlds. The Council has no enforcement power; its authority rests on the willingness of worlds to submit disputes to its judgement, to accept its recommendations, to treat its pronouncements as binding. This willingness varies. The core, densely interconnected, appeals to the Council often; the frontier, distant and independent, rarely does. The Council's docket fills with trade disputes, with questions of jurisdiction, with appeals from parties who believe local justice has failed them.
+The Council can mediate and hear disputes submitted under arrangements its members recognise. It
+cannot send its own police, command a prison or enforce a judgement against a determined government.
+Local courts, port administrations and trade partners supply whatever enforcement follows. Cases
+crossing several jurisdictions can take years through submissions, ordinary relay queues, missing
+witnesses, hearings and local implementation. The light journey is only one part of that delay.
 
-The Council's procedures are slow, deliberate, shaped by the distance that separates its members. A case may take years: the submission of documents, the appointment of mediators, the hearing of testimony, the deliberation of judges who may never meet in person, who confer through the relays, who render judgements that arrive weeks after they are composed. The Council is not a court of first resort but of last — the place parties go when local justice has failed, when the stakes are high enough to justify the delay, when the principle matters more than the practical outcome.
+The Common Trade Code allows contracts, debts and claims recognised in one adopting jurisdiction to
+be pursued in another, subject to their local variations. Courts can order restitution or act against
+assets within their reach; ports and Exchange Houses can refuse access or credit. These consequences
+make the Code useful without making payment certain. A large supplier can survive exclusion from a
+small port more easily than that port can replace its supplier.
 
-The Council's greatest achievement is the Common Trade Code, a set of rules governing trade between worlds that has been adopted, with local variation, across the settled worlds. The Code provides certainty: contracts made in one jurisdiction will be honoured in another, debts incurred will be repaid, fraud will be answered. The Code is enforced not by the Council but by the market: those who break it find themselves unable to secure credit, unable to find partners, unable to take part in the trade that sustains the worlds. It is law without enforcement, custom with the force of necessity behind it.
-
-The Council's greatest limitation is its inability to reach the individual — to give justice to the person wronged by their own community, to protect the rights the Compacts guarantee. A person on a frontier station who believes their rights have been violated has no appeal to the Council; the Council has no presence there, no power to enforce its judgements, no way to reach the individual without the cooperation of the very authority that has wronged them. The Council is a forum for worlds, not for people; its justice is abstract, distant, slow. The person who needs justice now must seek it locally, must accept the judgement of those present, must hope the Compacts are honoured in their case.
+Individuals can seek local redress and ask a mediator, recognised body or another jurisdiction to
+carry a dispute further. The Council is a forum for participating polities, not an individual appeal
+court with universal jurisdiction. A petition does not compel a hearing, and a hearing does not put
+an enforcer beside the person who needs protection. The limits are sharpest when the authority whose
+cooperation is needed is the authority accused of the harm.
 
 ## Canon facts
 
-1. **With courts and help weeks away, justice is mostly local and immediate, resting on shared compacts every settled person is taught to honour.**
-2. **Certain rights are held to be owed to every settled person regardless of world; their limits are argued, but the core is common ground.**
-3. **The ships and the between answer to no single world, so the law of transit is old custom and mutual need — and exile into the dark is among the gravest sentences.**
-4. **The Settlement Compacts frame justice around restoration over punishment, community over individual, survival over principle.**
-5. **The Right to Breathe is the most fundamental — no one may be denied the air, water, and food of survival; to deny them is held a sin against settlement itself.**
-6. **The Right to Work, the Right to Speak, and the Right to Leave are guaranteed with varying limits; no one may be held against their will, though departure needs practical means.**
-7. **Crime is defined by harm to the community's survival; responses follow restoration, with exile as the final sanction for those who cannot be restored.**
-8. **The captain's word is law during transit, enforced by reputation and the market; the Law of Salvage governs rescue and the claiming of abandoned vessels.**
-9. **The Settlement Council has no enforcement power; its authority rests on voluntary submission, with the core appealing often and the frontier rarely.**
-10. **The Common Trade Code governs trade between worlds, enforced by the market rather than the Council, giving certainty to contracts and debts.**
-11. **The Council's great limitation is its inability to reach individuals wronged by their own communities; its justice is abstract, distant, and slow.**
-12. **Piracy in the gap between worlds is met with practical measures rather than consistent law; captured raiders face variable justice by local custom.**
+1. **First responsibility for justice is local: core cities and large stations have professional
+    courts and written law, while smaller settlements may use panels or Compact mediators;
+    interworld witnesses and outside help can take weeks to arrive.** {#fact:law-001}
+2. **The Settlement Compacts recognise rights shared across jurisdictions, but local
+    interpretation, resources and willingness to enforce them differ; a recognised right is not
+    proof that it has been honoured.** {#fact:law-002}
+3. **Transit law combines ship authority, crew agreements and Compact obligations; exile
+    requires safe passage and a viable destination rather than abandonment in the between.** {#fact:law-003}
+4. **The Settlement Compacts favour restoration alongside local law; responsibility must be
+    established, and a harmed person need not forgive, meet an offender or resume a relationship
+    to receive a remedy.** {#fact:law-004}
+5. **The Right to Breathe protects basic air, water and food regardless of work, debt or
+    accusation; withholding those essentials for payment or punishment violates the Compacts.** {#fact:law-005}
+6. **The Right to Work protects contribution and a share in provision, while the Right to Speak
+    protects grievance; jurisdictions dispute what contribution counts and when safety
+    restrictions on speech are justified.** {#fact:law-006}
+7. **Local offences include harm to persons, property and trust as well as shared survival
+    systems; advanced medical repair does not erase a violation of bodily safety or consent.** {#fact:law-007}
+8. **A captain directs a ship and may act on immediate safety needs during passage, but remains
+    bound by Compact rights; port hearings can examine logs, crew agreements and testimony about
+    the captain's conduct.** {#fact:law-008}
+9. **The Settlement Council has no police or direct enforcement power; recognised disputes
+    depend on participating jurisdictions and local action, with the core using Council
+    mediation more often than the frontier.** {#fact:law-009}
+10. **The Common Trade Code supports recognition of contracts and claims between adopting
+    jurisdictions; local courts, ports and Exchange Houses enforce it through remedies, access
+    and credit, with local variation and no guarantee of repayment.** {#fact:law-010}
+11. **An individual can seek local redress or ask a recognised body to carry a dispute further,
+    but the Council is not a universal individual appeal court and cannot compel a government to
+    protect a claimant.** {#fact:law-011}
+12. **Captured pirates face the capturing jurisdiction and its transit obligations; authorities
+    disagree over custody and sentencing, and a sentence imposed by one port may be rejected as
+    unlawful by another.** {#fact:law-012}
+13. **The Right to Leave bars compulsory employment, debt captivity and unwanted residency,
+    without guaranteeing free passage; quarantine, immediate safety restraints or custody under
+    a locally reviewable criminal order require separate grounds for delaying departure.** {#fact:law-departure-and-holds}
+14. **Compact exile requires safe passage, supplies suited to the person and a receiving
+    community or viable supported destination; without one, the authority must arrange safe
+    separation and review rather than abandonment.** {#fact:law-safe-exile}
+15. **Parties can challenge an interested local panel member or seek an outside mediator, but
+    finding a replacement and waiting for evidence can leave a claimant dependent on the
+    institution they accuse.** {#fact:law-interested-hearings}
+16. **The Law of Salvage puts rescue before ownership claims; silence and temporary absence do
+    not establish abandonment, and a First Port Hearing distinguishes urgent use, title,
+    personal effects and crew claims.** {#fact:law-salvage-and-rescue}

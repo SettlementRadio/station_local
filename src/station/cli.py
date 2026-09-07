@@ -16,12 +16,14 @@ from typing import TYPE_CHECKING
 import typer
 
 from station import __version__
+from station.canon.cli import canon_lint
 
 if TYPE_CHECKING:
     from station.config import Settings
     from station.music.tag import Result
 
 app = typer.Typer(add_completion=False, help="Settlement Radio — operator commands (§17).")
+app.command("canon-lint")(canon_lint)
 
 
 @dataclass(frozen=True)
@@ -62,6 +64,7 @@ def _boot() -> Settings:
 CONFIG_FREE = frozenset(
     {
         "version",
+        "canon-lint",
         "music-albums",
         "music-screen",
         "music-dispatch",

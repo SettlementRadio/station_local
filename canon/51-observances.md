@@ -12,13 +12,13 @@ supersedes: []
 > silences that recur every cycle, and what they mean to the people keeping them. See
 > [`README.md`](README.md) for conventions.
 
-## The recurring observances
-
 These are **institutions, not occurrences.** Each one recurs, so what is canon is the observance
 itself — its shape, its meaning, what people do — never a date. A *dated instance* of one is a
 **beat**, written by the nightly tick (ARCHITECTURE §6), which is what lets a presenter say "the
 Lumen Festival is on Thursday" without a fixed year going stale in a file. The in-world year is
 always `real year + 600`, computed at generation time.
+
+## The recurring observances
 
 ### Lumen Festival {#lumen-festival}
 

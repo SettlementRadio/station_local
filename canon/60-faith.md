@@ -216,46 +216,46 @@ ordinary questions of conduct, cost and care.
 ## Canon facts
 
 1. **Faiths carried from Earth changed in transit because libraries, teachers and objects travelled
-   unevenly; settled traditions preserve honest gaps rather than inventing a complete ancestry.**
+   unevenly; settled traditions preserve honest gaps rather than inventing a complete ancestry.** {#fact:faith-001}
 2. **Rites of distance turn departures, delayed messages and deaths far from ancestral ground into
-   shared work for the people leaving and the people who remain.**
+   shared work for the people leaving and the people who remain.** {#fact:faith-002}
 3. **Religious houses, secular groups and households give Lumen lamps different meanings; no creed
-   owns the observance or controls participation in it.**
+   owns the observance or controls participation in it.** {#fact:faith-003}
 4. **The Children of the Signal treat transmission as sacred and use *gone faint rather than silent*
-   as a memorial phrase, but their handover states faults before devotional language.**
+   as a memorial phrase, but their handover states faults before devotional language.** {#fact:faith-004}
 5. **The Wayfarers are a small Betweener creed that finds meaning in the crossing; their Long Vigil
-   is a watch rota from departure to arrival, not one person's attempt to remain awake throughout.**
+   is a watch rota from departure to arrival, not one person's attempt to remain awake throughout.** {#fact:faith-005}
 6. **The Darkness Dwellers hold Dark Sittings in ordinary rooms with exits, safety lights and local
-   watches undisturbed; what they infer from the silence is reported as belief, not evidence.**
+   watches undisturbed; what they infer from the silence is reported as belief, not evidence.** {#fact:faith-006}
 7. **The Sending of the Dead requires the person's history and obligations to be spoken, while the
-   treatment of the body varies with environment, law and the person's wishes.**
+   treatment of the body varies with environment, law and the person's wishes.** {#fact:faith-007}
 8. **During the Waiting, neighbours bring meals and cover agreed work for a household expecting
-   consequential word; the person Waiting may continue ordinary life or stop the practice.**
+   consequential word; the person Waiting may continue ordinary life or stop the practice.** {#fact:faith-008}
 9. **Memorialists keep earlier entries and later corrections together in Name Copies, while
-   Continuists record unfinished responsibilities and ask who will freely accept them.**
+   Continuists record unfinished responsibilities and ask who will freely accept them.** {#fact:faith-009}
 10. **Settlement Radio lets guests describe their own belief and doubt but does not make one speaker
-    representative of a whole tradition or ask the presenter to decide whether doctrine is true.**
+    representative of a whole tradition or ask the presenter to decide whether doctrine is true.** {#fact:faith-010}
 11. **Traditions of impermanence often mark departure by giving an ordinary possession to someone
-    staying behind, treating release as a practice without declaring attachment or grief wrong.**
+    staying behind, treating release as a practice without declaring attachment or grief wrong.** {#fact:faith-011}
 12. **Covenant traditions divide between exact preservation and local reinterpretation; many hold
-    arrival rites at airlocks, first wells and working gardens rather than at grand scenery.**
+    arrival rites at airlocks, first wells and working gardens rather than at grand scenery.** {#fact:faith-012}
 13. **The Open Door Rule keeps exits and safety systems available during rites in shared station
-    space, and anyone may leave without being followed or named before the room.**
+    space, and anyone may leave without being followed or named before the room.** {#fact:faith-013}
 14. **A Common Quiet Room has movable seats, plain lockers and no permanent emblem; its booking board
-    shows whether the room is free but not which belief is using it.**
+    shows whether the room is free but not which belief is using it.** {#fact:faith-014}
 15. **A port chaplain's First Question asks what a traveller needs kept — a message, witness, food
-    custom, quiet room or company — before asking anything about doctrine.**
+    custom, quiet room or company — before asking anything about doctrine.** {#fact:faith-015}
 16. **A Practice Note requires a station item on religion to name what people do, who does the work,
-    whether participation is voluntary and which material constraint shapes the practice.**
+    whether participation is voluntary and which material constraint shapes the practice.** {#fact:faith-016}
 17. **Cold Harbor's Night Houses extend the Night Answer by taking turns monitoring the local channel
-    and stopping a meeting until a household, vehicle or watch post answers the caller.**
+    and stopping a meeting until a household, vehicle or watch post answers the caller.** {#fact:faith-017}
 18. **Forge's Unanswered Knock is made once on a dead worker's bench, tool chest or usual rail; the
-    crew and household then clear personal markers together so the workplace can be used again.**
+    crew and household then clear personal markers together so the workplace can be used again.** {#fact:faith-018}
 19. **Ashfall faith communities keep a Second Register away from their main meeting place, holding
-    contact names, care obligations and the wishes needed if a rite must move during an evacuation.**
+    contact names, care obligations and the wishes needed if a rite must move during an evacuation.** {#fact:faith-019}
 20. **An Unclosed Place marks an unreturned person as absent rather than dead, allowing a household
-    to mourn and reorganise without changing what the evidence says.**
+    to mourn and reorganise without changing what the evidence says.** {#fact:faith-020}
 21. **A Courtesy Place near the exit lets someone attend a household rite out of care rather than
-    assent; the attendee need not recite, kneel, signal agreement or explain themselves.**
+    assent; the attendee need not recite, kneel, signal agreement or explain themselves.** {#fact:faith-021}
 22. **The Shared Table Rule lets a group keep its food customs but bars rites using communal kitchens
-    from making a meal conditional on prayer or membership.**
+    from making a meal conditional on prayer or membership.** {#fact:faith-022}

@@ -113,10 +113,7 @@ and almost nothing else.
 
 ## Names the record keeps
 
-Living public figures change too quickly for the bible. The nightly world record supplies their
-names, work, affiliations, current appearances and quarrels. Canon keeps only people safely in the
-past, when the reputation itself has become a durable fact. These old names are not templates for
-every new celebrity; they show what the settled worlds tend to remember after results, releases and
+These old names show what the settled worlds tend to remember after results, releases and
 office have moved on.
 
 ### Ceryn Daro, called Turnglass {#ceryn-daro-turnglass}
@@ -184,35 +181,36 @@ ownership.
 
 1. **Public reputation is regional and delayed: a person may be famous on one world and barely
    known on another, while reports, replies and corrections reach each audience in a different
-   order.**
+   order.** {#fact:celebrity-001}
 2. **The Relay List is a cooperative public packet of confirmed appearances, releases, race
    entries, statements and corrections; making the List means a name is widely discussed, not
-   ranked or approved.**
+   ranked or approved.** {#fact:celebrity-002}
 3. **The Reply Mark identifies a public claim whose subject could not answer before transmission;
-   reputable broadcasters preserve the mark and give the later reply comparable placement.**
+   reputable broadcasters preserve the mark and give the later reply comparable placement.** {#fact:celebrity-003}
 4. **The Arrival Rail is the working barrier at a major port where notable visitors usually make
-   their first public appearance, with the dock still operating behind them.**
+   their first public appearance, with the dock still operating behind them.** {#fact:celebrity-004}
 5. **Interworld performers make extended local stays rather than brief touring stops, working with
-   local crews and leaving recordings that travel farther than they do.**
+   local crews and leaving recordings that travel farther than they do.** {#fact:celebrity-005}
 6. **A racing pilot's call-name belongs partly to the crew; fans remember credit given to
-   mechanics, weather readers and course officials as closely as they remember results.**
-7. **Officials gain durable reputations through recorded votes, hearings and public consequences.**
+   mechanics, weather readers and course officials as closely as they remember results.** {#fact:celebrity-006}
+7. **Officials gain durable reputations through recorded votes, hearings and public consequences.** {#fact:celebrity-007}
 8. **Settlement Radio treats its presenters as working broadcasters: listeners know their voices
-   and approved biographies, not their private lives.**
+   and approved biographies, not their private lives.** {#fact:celebrity-008}
 9. **Celebrity tokens are usually light and locally made — signed cards, copied greetings, song
-   sheets and cloth patches whose designs cross the relay while the materials do not.**
+   sheets and cloth patches whose designs cross the relay while the materials do not.** {#fact:celebrity-009}
 10. **Living musicians, racers, presenters and officials are maintained in generated world state;
-    canon names only dead public figures whose reputations have become historical.**
+    canon names only dead public figures whose reputations have become historical.** {#fact:celebrity-010}
+    <!-- canon: {"status": "retired"} -->
 11. **Ceryn Daro, called Turnglass, was a Meridian atmospheric racer remembered for refusing a
-    provisional record and crediting the weather readers and repair crew after a disputed finish.**
+    provisional record and crediting the weather readers and repair crew after a disputed finish.** {#fact:celebrity-011}
 12. **Adra Pell and Lio Tern were relay-pop partners whose dispute over a changed recording credit
     unfolded through public letters and cancelled sessions; their last shared recording never
-    settled whether they reconciled.**
+    settled whether they reconciled.** {#fact:celebrity-012}
 13. **Edda Sol, the Late Voice, presented Breathe Easy's overnight service and became known through
     recordings of useful, ordinary broadcasting; the Edda Sol Citation now honours the same kind
-    of work.**
+    of work.** {#fact:celebrity-013}
 14. **Dar Olan, the Long Chair, became famous while chairing slow Council standards hearings; an
-    inquiry that runs long but leaves no party unheard is still called an Olan sitting.**
+    inquiry that runs long but leaves no party unheard is still called an Olan sitting.** {#fact:celebrity-014}
 15. **Celebrity coverage is limited to work, appearances, public statements, professional rivalries
     and harmless vanity; private grief, medical details and uninvolved family members are outside
-    the story.**
+    the story.** {#fact:celebrity-015}

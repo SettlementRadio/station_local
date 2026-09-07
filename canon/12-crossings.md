@@ -29,7 +29,10 @@ workshop, the sound of rain on a world humanity had made green. Later founders d
 themselves as repeating the first diaspora. They were leaving one human world to make another, and
 they knew exactly how much could be lost between those verbs.
 
-The largest generation ships were not vehicles with unusually long passenger lists. They were
+Generation ships belong to the founding interstellar crossings and to later expeditions whose
+destinations were beyond ordinary local roads. A voyage between established neighbours in the
+stellar family does not produce a shipborn generation merely because passengers call it a
+crossing. The largest generation ships were not vehicles with unusually long passenger lists. They were
 towns under thrust. Children were born into work rosters and neighbourhood disputes their parents
 had once considered temporary. Schools taught both ship maintenance and the intended destination,
 though the destination was an image assembled from survey records rather than a remembered place.
@@ -52,8 +55,10 @@ the local sun had been coloured correctly. The answer changed whenever a cleaner
 ### The Landing Compact {#landing-compact}
 
 Before a generation ship committed to landfall, its adult community renewed a Landing Compact.
-The document assigned provisional work, set rules for common stores, affirmed the Settlement
-Compacts and stated how the settlement could revise decisions made aboard. It also required a
+The document assigned provisional work, set rules for common stores and stated how the
+settlement could revise decisions made aboard. The earliest examples predate the Settlement
+Compacts. Later communities ratified them under the common protections; archives distinguish the
+original arrival text from those later endorsements. The original compact also required a
 recorded dissent from anyone who believed the site should be refused. Arrival was too consequential
 to be remembered later as unanimous merely because the ship could not turn back easily.
 
@@ -190,27 +195,30 @@ survived well enough to disagree.
 ## Canon facts
 
 1. **Most later settlements were founded from worlds and stations that were already settled, so
-   the long scattering carried newer human homes outward as well as the memory of Earth.**
+   the long scattering carried newer human homes outward as well as the memory of Earth.** {#fact:crossings-001}
 2. **Generation ships developed departure, shipborn and landfall generations with different claims
-   on the mission; arrival decisions were civic decisions, not merely navigation.**
+   on the mission; arrival decisions were civic decisions, not merely navigation.** {#fact:crossings-002}
 3. **The generation ship *The Long Patience* recorded the ship itself as the birthplace of people
-   born aboard, treating life in transit as citizenship rather than a pause before arrival.**
-4. **The Landing Compact set provisional work, common stores and rights before landfall, and kept
-   recorded dissent so a site choice could not later be remembered as unanimous.**
+   born aboard, treating life in transit as citizenship rather than a pause before arrival.** {#fact:crossings-003}
+4. **The Landing Compact set provisional work, common stores and rights before landfall and kept
+    recorded dissent; early originals predate the Settlement Compacts, whose later endorsements
+    are recorded separately.** {#fact:crossings-004}
 5. **The Second Map corrected orbital survey with surface experience; founding archives keep it
-   beside the confident first map, and mature streets still bend around some of its old corrections.**
+   beside the confident first map, and mature streets still bend around some of its old corrections.** {#fact:crossings-005}
 6. **The First Door is the earliest certified common entrance from a founding, preserved in a public
-   room when possible and used by children in arrival plays.**
+   room when possible and used by children in arrival plays.** {#fact:crossings-006}
 7. **The Founding Table marks the first communal meal made entirely from dependable local production;
-   its original plain menu is preserved and improved versions are argued over.**
+   its original plain menu is preserved and improved versions are argued over.** {#fact:crossings-007}
 8. **The Founding Shelf keeps a Landing Compact, early maps, a ration book, a local-made tool and the
-   last recognisable ship part removed from use, favouring clear provenance over impressive relics.**
+   last recognisable ship part removed from use, favouring clear provenance over impressive relics.** {#fact:crossings-008}
 9. **A settlement may end through organised withdrawal or absorption without its people dying;
-   historians distinguish those outcomes from failure with survivors and an unknown fate.**
+   historians distinguish those outcomes from failure with survivors and an unknown fate.** {#fact:crossings-009}
 10. **The Orchard Withdrawal succeeded by moving every resident, seed stock, records and tools after
     the water cycle proved unsustainable; its final manifest preserves a long dispute over a
-    communal cooking pot.**
+    communal cooking pot.** {#fact:crossings-010}
 11. **The Unfinished Roll records the last verified status of ended or unreachable settlements and
-    keeps *unknown* distinct from *dead*, with later corrections beside the original entry.**
+    keeps *unknown* distinct from *dead*, with later corrections beside the original entry.** {#fact:crossings-011}
 12. **The Last Key is the manual key, tag or tool carried out during an organised withdrawal; former
-    residents keep it as evidence that the settlement was deliberately closed.**
+    residents keep it as evidence that the settlement was deliberately closed.** {#fact:crossings-012}
+13. **Generation ships served interstellar founding crossings and distant expeditions; ordinary
+    weeks-long journeys within the settled stellar family are not generation-ship voyages.** {#fact:crossings-generation-voyages}

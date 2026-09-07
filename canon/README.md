@@ -1,204 +1,239 @@
 # canon/ — the world bible
 
-> **Markdown in git is the source of truth; the database is derived and disposable. That direction
-> never reverses** (ARCHITECTURE §7). You write prose and facts here; `canon-check` validates them
-> and `canon-sync` projects them into Postgres. Nothing is ever hand-edited in the database.
+Markdown is the authored source of truth; the planned database projection is derived. Read
+[`SPIRIT.md`](SPIRIT.md) for the product's idea and its debt to twentieth-century science fiction,
+then this contract for the source format. [`COMMISSION.md`](COMMISSION.md) is the writer's brief.
+These are the only three canon authoring guides.
 
-This README is the **authoring contract** — the file shape, how a fact is identified, and what does
-and does not belong here. Two companions:
+**Available now:** `make canon-lint` reads the sources and checks their structure and explicit
+links. **Not built:** `canon-check`, `canon-sync`, domain-summary generation and production
+retrieval. The tiers below describe their required inputs, not a running RAG pipeline.
 
-- [`SPIRIT.md`](SPIRIT.md) — the creative brief: the idea, the SF tradition, the register, and the
-  IP firewall. **Read it first.** It is what makes the writing good; this file only makes it load.
-- [`COMMISSION.md`](COMMISSION.md) — the self-contained brief handed to a commissioned writer: what
-  is missing, the header block, the format, the forbidden-fact list and the IP rule, assuming no
-  access to this repo (`DECISIONS.md` D-027).
+## 1. Content membership and the file shape
 
-None of the three carries frontmatter, so none is world content (§1 below). **These three are the
-only authoring guides**, and there is no fourth: *checking* canon is `canon-check`'s job (§6), never
-a runbook's (D-026).
-
----
-
-## 1. The file shape
-
-Every canon file is Markdown with a **YAML frontmatter block**:
+The loader explicitly excludes `canon/README.md`, `canon/SPIRIT.md` and `canon/COMMISSION.md`.
+They must not carry frontmatter. Every other Markdown file under `canon/` must be world content
+with this header at the very start; an accidental note or missing header is an error, never a
+silent omission. Keep other working notes outside this folder.
 
 ```yaml
 ---
-id: economy          # unique across canon/; the file's stable name
-domain: finance      # one of the seventeen — see §2
-scope: universe      # universe | station
-status: active       # active | retired
-supersedes: []       # ids this file replaces
+id: economy
+domain: finance
+scope: universe
+status: active
+supersedes: []
 ---
 ```
 
-**Frontmatter is what marks a file as world content.** A file without it — `README.md` and
-`SPIRIT.md` — is an authoring guide, is skipped by `canon-check` and `canon-sync`, and never
-reaches the DJs. That is what lets `SPIRIT.md` name real authors freely.
+`id` is a permanent, globally unique file ID, independent of the filename. Lowercase letters,
+digits and separating hyphens only, starting with a letter. `domain` is from §2. `scope` is
+`universe` or `station`; station scope requires a positive integer `station_id`, and universe
+scope omits it. `status` is `active` or `retired`. `supersedes` is a list of **file IDs** this file
+replaces, not fact keys; each target must exist and be retired. Unknown or duplicate header
+fields fail validation.
 
-The numeric filename prefix (`35-economy.md`) is **reading order for humans only**. Nothing keys off
-it: `id` and `domain` carry the meaning. Leave gaps so a new file slots in without renumbering.
-**Several files may share a domain** — `50-daily-life.md`, `55-language.md` and `58-knowledge.md`
-are all `culture`. One domain per *file*, not one file per *domain*.
+The numeric filename prefix is human reading order. Renaming a file does not rename its `id`
+or any fact or subject within it. Several files may share a domain.
+
+After the header, put the document title and any authoring preface **before the first `## `
+heading**. World prose starts at that heading and ends at `## Canon facts`; the numbered list
+is the last section. No authoring instructions, filenames or generation machinery belong in
+either world prose or active facts. Quoted beliefs and sayings inside world prose remain content.
+
+**Tier 0 has a separate allowlist:** `core/STATION.md`, then `core/TIME.md`, whole and verbatim.
+`core/COMMISSION.md` and any other files in `core/` are excluded. Adding a file never silently
+enlarges the station's instructions. Cast cards and programme register rules have their own
+explicit selection (ARCHITECTURE §5); none of these is a retrieved canon fact.
 
 ## 2. The seventeen domains — a closed list
-
-`domain:` must be one of:
 
 > `politics` · `finance` · `sport` · `conflict` · `crime` · `technology` · `health` · `art` ·
 > `culture` · `history` · `religion` · `celebrity` · `fashion` · `music` · `logistics` ·
 > `geography` · `peoples`
 
-**Nothing may invent an eighteenth** (`PROGRAMMING.md` §3). Four separate mechanisms key off this
-list: `facts.domain`, the `domain_floor`, the 12-facts-per-domain diversity cap in retrieval, and
-the Tier 1 always-shipped domain summaries. A new domain is not an authoring decision.
+Use one per file. `PROGRAMMING.md` §3 defines their editorial uses. The planned domain summaries
+and retrieval diversity cap use this same list; adding a domain is a product decision.
 
-What each domain covers in-world, and the trap in each, is `PROGRAMMING.md` §3. If a new file
-doesn't obviously fit one, that is the signal to fold it into the nearest domain — not to add one.
+## 3. Fact identity and subject identity
 
-## 3. What a fact is, and how it keeps its name
+A fact is one independently usable assertion, usually 1–3 sentences. Keep the qualifications
+needed to understand it. Split unrelated claims; do not split an assertion from its attribution.
 
-A **fact** is one atomic assertion, typically 1–3 sentences — not a paragraph, not a file. Too
-coarse and retrieval returns junk bundled with the good; too fine and the assertion loses the
-context that makes it mean anything.
-
-Identity and version are **two separate things**:
-
-| | What it is | When it changes |
+| Identity | Source syntax | Purpose |
 |---|---|---|
-| `fact_key` | the fact's **name** | **never** — assigned once, on first sight |
-| `text_hash` | the fact's **version** | on every edit; drives re-embedding |
+| File ID | `id: economy` in frontmatter | Stable document identity |
+| Subject anchor | `### The Frontier League {#faction:frontier-league}` | An entity or topic described in prose |
+| Fact key | `{#fact:polities-022}` at the end of a numbered assertion | Permanent identity of one assertion |
+| Text hash | Computed SHA-256 of the assertion with whitespace normalised | Detect a wording change; never used as identity |
 
-`fact_key` comes from an explicit anchor you write, or is slugified from the fact's subject if you
-don't. **Write the anchor on anything the world will refer back to** — a faction, a ship, a named
-observance, a figure:
+**Every fact has an explicit key.** The parser never invents one from the subject, heading,
+filename, list number or text. Existing numeric suffixes were assigned once during migration;
+they are now opaque names. Reordering or inserting facts changes display numbers, never keys.
+Preserve keys through edits, moves and a rebuild from Markdown alone. New descriptive keys such
+as `fact:port-claim-restitution` are welcome. Never reuse a retired key for a different assertion.
+
+Subject anchors and fact keys start with a lowercase letter and use lowercase letters, digits,
+hyphens and colons as separators. `fact:` is reserved for assertions. `faction:` and `ship:`
+identify those subjects; existing plain subject anchors remain valid. All subject anchors and
+fact keys must be unique across the corpus. A heading anchor is **not** an assertion.
+
+An optional, three-space-indented JSON comment attaches structured metadata to a fact:
 
 ```markdown
-### The Ashfall Minute {#the-ashfall-minute}
+22. **The Pairing Ledger publishes linked bargains among the Frontier League, Core Consolidationists,
+    and Betweeners' Rights, so a settlement can see what tariff, appointment, standards concession,
+    or relay repair was traded for its caucus's support.** {#fact:polities-022}
+    <!-- canon: {"refs": ["the-pairing-ledger", "faction:frontier-league", "faction:core-consolidationists", "faction:betweeners-rights"]} -->
 ```
 
-**Why this matters more than it looks.** If identity were the hash of the text, fixing a typo would
-create a "new" fact, retire the old one, and orphan every `coverage` and `quotes` row pointing at
-it — silently breaking continuity for material that has **already aired**. With the split, an edit
-is a version change and history survives. Where a fact is genuinely *replaced* rather than edited,
-`supersedes` records it.
+`refs` names explicitly declared **subject anchors** anywhere in the corpus. One subject can have
+many facts, and one fact can refer to several subjects. There is no inheritance from the nearest
+heading: the list is at the end of the file. Write the subject's name in the assertion too, so it
+makes sense when retrieved alone. Metadata is removed from the assertion text before hashing or
+embedding. Links support integrity and later joins; they do not consume retrieval seats.
 
-**So: editing a fact is always safe. Renaming a file or an anchor is not.**
+The only metadata fields are `refs`, `supersedes` (lists, default empty) and `status` (`active` or
+`retired`, default inherited from the file). A retired file retires all its facts regardless of
+their local status. Use valid JSON on one line, with no duplicate fields. Continuation lines
+require at least three spaces. Number the list consecutively from 1, including retired entries.
 
-## 4. Prose and facts do different jobs
+**Current migration limits:** all existing assertions have keys; existing subject anchors are
+preserved. Explicit links are curated, not inferred from every capitalised name. A missing link
+does not mean the assertion has no subject. `canon-lint` checks declared links, not every name in
+natural language; settlement, music and figure database joins remain future ingestion work.
 
-The two halves of a file go to two different places, and it matters that you know which is which:
+## 4. Versions, replacement and historical evidence
 
-| What you write | Where it goes | Reaches a script? |
+An edit to the same assertion keeps its key and changes its text hash. A genuinely different
+assertion gets a new key. To replace one, retain the old assertion with `"status": "retired"`
+and put its key in the new fact's `"supersedes"` list. Targets must exist, be retired and differ
+from the replacement; cycles and duplicate targets fail. File replacement uses the analogous
+frontmatter fields, but targets file IDs. Retired blocks or retired files stay in source so a
+clean rebuild can recover their identities and links.
+
+Update active world prose when retiring or replacing an assertion: it remains an independent
+summary input. Retiring a fact does not automatically remove the same claim from a prose paragraph.
+
+A stable key alone does **not** preserve old wording. The planned sync must retain immutable
+fact versions, source snapshots and the exact assembled context used for a broadcast. Historical
+coverage uses that saved version or the actual recorded quote. Following a supersession chain to
+today's text would rewrite what the station once knew; it is never historical rendering.
+
+The parser reports each file's SHA-256 over its original bytes, as well as each fact's text hash.
+A source snapshot must identify the files actually used, including local uncommitted edits;
+a Git commit alone is insufficient. Snapshot storage, version persistence and broadcast linkage
+are not implemented by the source checker.
+
+## 5. Prose, facts and attribution
+
+| Source | Planned use | Consequence |
 |---|---|---|
-| `## `/`### ` **prose** | **Tier 1** — a generated 150–200 word domain summary, regenerated when the domain changes, **shipped on every call** | only through the summary |
-| the `## Canon facts` list | **Tier 2** — retrieved by hybrid search (BM25 for names + embeddings for meaning), reranked, capped at 12 per domain | **yes, individually** |
+| Active world prose | Tier 1: a reviewed summary for each domain, shipped on every call | Shapes both claims and tone on air |
+| Active numbered assertions | Tier 2: hybrid search, reranking, at most 12 facts per domain | Specific details can be retrieved individually |
+| Guides and authoring prefaces | Writer instructions only | Never summarised, embedded or sent as world knowledge |
+| Retired content | Historical evidence only | Never current context |
 
-**The fact list is the only way a specific detail ever gets said on air.** Pass 1 parses that
-numbered list; it does not atomise your prose — it is one of the deterministic passes that runs
-without a model (§7 §"Where it runs"), which a model-free pass could not do to free-flowing text.
-So a lovely detail buried in a paragraph will shape the *summary* and never be quoted. **If it
-should reach the microphone, make it a fact.**
+Both prose and facts can influence what is said. A detail buried in prose has no reliable
+individual retrieval path and may be lost in compression; it is not protected from being spoken.
+Promote important particulars to the fact list, and review summaries for lost constraints,
+attribution and voice. Repetition between a prose explanation and its fact is useful; competing
+facts that merely restate each other waste retrieval capacity.
 
-This is why restating a prose point in the fact list is correct rather than redundant: the prose
-explains, the list declares what is searchable.
+**Attribution travels with the assertion.** Write “the Children of the Signal hold that…” or
+“the surviving logs credit…” when reporting belief, legend or disputed memory. State who claims
+what, what the evidence permits and what remains unknown. A legal classification does not settle
+consciousness; a legend is not confirmed history. Neither a heading, a contextual prefix nor
+nearby prose may supply the only qualifier. Preserve qualifiers during summaries and generation;
+do not reward their removal as a reduction in hedging.
 
-Two consequences for how you write. **Proper nouns earn their keep** — BM25 is what makes "Cold
-Harbor" or a figure's name findable, so name things and name them consistently. And **the domain
-summary is generated from your prose**, so a domain written vaguely produces a vague summary that
-ships on *every prompt in the station*.
+**Future facts are facts within the fiction.** The setting is real time plus six centuries.
+Established capabilities can exceed contemporary engineering and biology. State what the
+fictional civilisation can do, alongside the costs or boundaries needed to understand it.
+Do not attach a present-day feasibility disclaimer to an established capability or infer a
+prohibition from what today's science has not demonstrated. Distinguish chosen setting limits
+from scientific uncertainty within the story; new persistent capabilities still follow §6's
+authoring authority.
 
-There are no tags. Narrowing by topic is `domain` plus retrieval; a tag list in the source would
-land in the embedding as noise.
+When correcting an overrestrictive assertion, repair its active prose as well as its fact.
+Retain the prior wording in history, and use explicit retirement/replacement when the claim is
+replaced. Review parsed active facts for positive future capability, not just a list of things
+that cannot happen. Source checks do not measure that editorial balance.
 
-## 5. What does **not** go in canon
+Plain, concrete facts support distinct daytime, news and night registers. Rich prose and mature
+wonder still belong here. The source checker does not judge literary quality or prove a summary
+preserves the product's DNA; those require reading and, when available, listening.
 
-Canon is the **static substrate** — it changes only when you change it. The moving present is
-database state you never hand-edit (ARCHITECTURE §6):
+## 6. Who may establish what
 
-| Not canon | What it actually is |
+| Material | Authority and boundary |
 |---|---|
-| Dated events, "the vote is on Thursday" | **beats**, written by the nightly tick |
-| Ongoing storylines | **threads** |
-| One-liner texture, a late ferry, a rota swap | **items**, 36-hour read window |
-| **The station's own identity, the premise, the clock** | **`core/`** — Tier 0, loaded whole and verbatim on every call |
-| DJ cards, speech profiles | **`cast/`** — item C2, Tier 0, never retrieved |
-| Chart positions, airplay | derived from `music/` and playout |
+| Lasting geography, institutions, recurring customs, historical figures | Operator-authored canon; proposed persistent additions return to source review |
+| Station identity and clock | The two allowed core files; the year offset remains `real year + 600` |
+| Presenter identity and speech | Approved cast cards; no independent biography invented by a script |
+| Artists, bands, repertoire, dates, playability | Existing music wiki and derived catalogue identities; canon supplies cultural context and reuses those identities |
+| Living public figures, current offices, dated occurrences | Planned world-state records, reusing known identities; the tick may evolve events within canon's limits |
+| Transitions, jokes and incidental colour | A script may phrase and connect supported material; it may not invent a persistent institution, technical capability, biography, result or historical claim |
 
-**The `core/` line is the one that catches people out.** "Humanity lives across many settlements"
-and "settlement time is the shared clock" are not facts to be *found* — the station needs them in
-front of it every time it speaks, so they live in `core/` and ship on every call. Canon is what gets
-**searched**; `core/` is what is always **there**. If a statement would be embarrassing for the
-station not to know, it belongs in `core/`, and `core/` is deliberately tiny (D-030).
+An annual observance is canon; this year's occurrence is a beat. Living artists already established
+in the music wiki are not replaced by newly invented tick figures. Factions and ships have subject
+anchors and associated facts, not one fact standing in for a whole entity. Settlements and figures
+will also have database rows where joins require them; source-to-row mapping must be explicit.
 
-The line: a **recurring observance** is canon (the Lumen Festival, what it means, what people do); a
-**dated instance** of it is a beat. Write the institution, never the date — and never a fixed year,
-since the in-world year is always `real year + 600`, computed at generation time.
+When evidence is absent, say it is unknown, preserve an attributed disagreement or choose another
+supported angle. Retrieval silence is not permission to invent a fact. Current world records must
+distinguish when something happened from when the station could know it. A late-arriving report
+cannot support an earlier broadcast merely because a nightly batch already generated its text.
 
-**Named entities split two ways** (this is what §7 pass 4 validates): **settlements are database
-rows** because five tables join to them. **Factions and named ships are canon facts** with
-`fact_key`s of the form `faction:*` and `ship:*`, because they carry no per-day state. Anything that
-needs a foreign key is a row; anything that is only ever named is a fact.
+## 7. Checks available now and checks still planned
 
-## 6. Validation — what will be checked
+`make canon-lint` is read-only and model-free. It checks the two core inputs, explicit guide
+exclusion, frontmatter, fact sections and numbering, ID syntax and uniqueness, explicit subject
+references, retirement and supersession integrity. It reports file/line diagnostics and exits
+nonzero on any issue. `make canon-lint JSON=1` emits the parsed sources and diagnostics as JSON.
 
-`canon-check` runs seven passes and costs nothing (local model). Four are deterministic and run on
-pre-commit; three need a loaded writer and run on pre-push.
+`make check` covers code formatting, lint, typing, module sizes and unit tests, including parser
+regressions. It does not certify that the current canon is complete. These are separate checks:
+an existing content gap may keep `canon-lint` red while the checker itself passes its tests.
 
-| Pass | Checks | Authoring consequence |
-|---|---|---|
-| 1 | parse & atomise | one assertion per fact |
-| 2 | **contradiction** — the 8 most similar existing facts, then asked whether they clash | keep new facts consistent; the check names both `fact_key`s |
-| 3 | **domain summaries pinned** | a changed summary **blocks the push** until reviewed — highest blast radius in the system |
-| 4 | **link integrity** — every settlement, figure, faction, ship, year resolves | declare a new entity in the same commit or the reference fails |
-| 5 | **IP screen** — `config/banned-entities.yaml` plus a model pass | see [`SPIRIT.md`](SPIRIT.md) §0. Flags for adjudication, never auto-rejects |
-| 6 | **register** — epigram density, banned abstractions, hedge rate | canon is what the world tick imitates; see `SPIRIT.md` §5a |
-| 7 | **timeline sanity** | no fact after in-world now; no birth after death |
+The full seven-pass `canon-check` remains planned (ARCHITECTURE §7): source parsing, contradiction
+review, summary review, wider entity resolution, originality screening, register diagnostics and
+timeline review. No model pass, Git hook, database sync, embedding, summary generation, retrieval
+score or broadcast-quality verdict is supplied by `canon-lint`. Do not label a source-coverage
+comparison Recall@10 or Recall@40; those need the running retriever and fixed relevance judgements.
 
-Output is `canon-report.md`, a derived artifact. `error` blocks, `warn` prints. Resolution per
-conflict: **keep both**, **supersede**, or **edit**.
+## 8. Current coverage and writer's checklist
 
-> **Neither command is built yet** — `canon-check` and `canon-sync` are build steps 3 and 4
-> (ARCHITECTURE §35). Canon is authored *before* them on purpose: it gates phase C, and it is the
-> largest thing only the operator can do. Write to this contract now and it will load when they
-> land.
+| File | Domain | File | Domain |
+|---|---|---|---|
+| `05-worlds.md` | geography | `50-daily-life.md` | culture |
+| `06-gazetteer.md` | geography | `51-observances.md` | culture |
+| `10-history.md` | history | `52-sports.md` | sport |
+| `11-earth.md` | history | `54-health.md` | health |
+| `12-crossings.md` | history | `55-language.md` | culture |
+| `15-figures.md` | history | `56-style.md` | fashion |
+| `20-peoples.md` | peoples | `58-knowledge.md` | culture |
+| `25-other-minds.md` | technology | `60-faith.md` | religion |
+| `30-polities.md` | politics | `65-arts.md` | art |
+| `35-economy.md` | finance | `70-music.md` | music |
+| `36-logistics.md` | logistics | `72-celebrity.md` | celebrity |
+| `40-law.md` | crime | `75-technology.md` | technology |
+| `41-crime.md` | crime | `78-communication.md` | logistics |
+| `45-conflict.md` | conflict | `80-cosmos.md` | geography |
 
-## 7. Where the current files sit
+All seventeen domains have content across 28 world files. The current corpus has 429 numbered
+entries: 421 active and eight retained as retired history. The original identity migration's 381
+keys remain. The foundation revision and its future-capability correction added 25 entries; the
+institutions revision adds 23 and retires six duplicates, production-only instructions or replaced
+claims. Earlier assertion identities and retired wording remain available as historical evidence.
+`51-observances.md` still lacks its fact list and therefore fails `canon-lint` until the observance
+revision. A domain count or a twelve-fact retrieval cap does not prove coverage or variety: check
+the questions a programme needs to answer and the distinct particulars available to it.
 
-| File | Domain | | File | Domain |
-|---|---|---|---|---|
-| `05-worlds.md` | `geography` | | `50-daily-life.md` | `culture` |
-| `06-gazetteer.md` | `geography` | | `51-observances.md` | `culture` |
-| `10-history.md` | `history` | | `52-sports.md` | `sport` |
-| `11-earth.md` | `history` | | `54-health.md` | `health` |
-| `12-crossings.md` | `history` | | `55-language.md` | `culture` |
-| `15-figures.md` | `history` | | `56-style.md` | `fashion` |
-| `20-peoples.md` | `peoples` | | `58-knowledge.md` | `culture` |
-| `25-other-minds.md` | `technology` | | `60-faith.md` | `religion` |
-| `30-polities.md` | `politics` | | `65-arts.md` | `art` |
-| `35-economy.md` | `finance` | | `70-music.md` | `music` |
-| `36-logistics.md` | `logistics` | | `72-celebrity.md` | `celebrity` |
-| `40-law.md` | `crime` | | `75-technology.md` | `technology` |
-| `41-crime.md` | `crime` | | `78-communication.md` | `logistics` |
-| `45-conflict.md` | `conflict` | | `80-cosmos.md` | `geography` |
-
-**All seventeen domains now carry canon** (28 files, 370 facts) — `celebrity` was the last empty one
-and closed with `72-celebrity.md`. Two domains are deliberately split across a principle file and a
-practice file: `40-law.md` / `41-crime.md` (rights, then cases), and `78-communication.md` /
-`36-logistics.md` (how word travels, then how mass does).
-
-What remains is depth, not coverage. **Every domain is now at or above the 12-fact retrieval cap**, the number the station can draw
-on for a single programme — so no domain is forced to recycle the same handful of facts on air.
-`COMMISSION.md` holds the brief for commissioning further canon. What remains is depth, not coverage: `COMMISSION.md` §1 holds the
-open list, and `DECISIONS.md` D-028 explains which domains are thinner than their airtime deserves.
-
-## 8. Checklist
-
-- Frontmatter on every content file; `domain` from the seventeen.
-- One atomic assertion per fact. Name things; name them the same way twice.
-- `{#anchor}` on anything the world will refer back to.
-- Never a fixed year, never a date — the observance, not the instance.
-- Editing a fact is safe; renaming a file or an anchor is not.
-- Read [`SPIRIT.md`](SPIRIT.md) before writing, not after.
-- Don't fabricate a world in one sitting. Grow the cornerstones, keep them consistent.
+- Keep frontmatter, subject anchors and permanent fact keys intact.
+- Keep authoring instructions outside world prose and active assertions.
+- Give important detail a searchable fact, with its subject and qualifications included.
+- Declare explicit links where needed; read neighbouring files and reuse established identities.
+- Run `make canon-lint` and resolve or explicitly record every remaining issue.
+- Review the substance against `SPIRIT.md`: humane SF, material constraints, difference, uncertainty
+  and earned hope, expressed through original people, places and things.

@@ -55,15 +55,15 @@ The result is a language at once unified and various. Speakers across the settle
 
 ## Canon facts
 
-1. **A common tongue carries across the worlds, but centuries and the lag of distance drift it apart, so neighbours can share a word and not quite a meaning.**
-2. **The worlds are full of fossil-words like "settlement" — terms that outlived their meanings and survive as small acts of memory.**
-3. **The relays slow the drift of speech apart: a civilisation that keeps hearing the same broadcasts keeps, roughly, the same tongue.**
-4. **Standard is preserved in the core through education and broadcast; Frontier Common is simplified, heavy with loan-words; Station Dialects emerge in isolation with their own grammatical inventions.**
-5. **Some words have drifted to mean opposite things: "settlement" suggests permanence in the core, impermanence on some frontier stations.**
-6. **Ship names range from utilitarian to poetic; personal names reveal origins through compound descriptive forms or short functional ones; place names describe conditions, functions, or memorials.**
-7. **Each world grows vocabulary for its own conditions — high-gravity exhaustion, enclosed-space psychology, frontier survival — words that spread slowly like sediment.**
-8. **Some concepts resist translation: a word for the between-state of death stretched to cover the long crossings, a word for duty and cosmic order stretched to cover the obligations of settlement, and technical terms used with theological precision by the Children of the Signal.**
-9. **The station introduces new vocabulary that spreads by broadcast: genre names, names for emotional states, cultural concepts that become part of the common tongue.**
-10. **The Common Speech is at once unified and diverse — a family of dialects that share enough to communicate but differ enough to mark a speaker's origin and experience.**
-11. **Fossil-words carry ghost-meanings: "ship" without water, "crew" without the sea, "station" for habitats that never stop moving.**
-12. **The Betweeners have words for the psychology of perpetual motion — "arrival-sickness," "the staying," "ground-need" — understood by others but fully resonant only to those who have lived them.**
+1. **A common tongue carries across the worlds, but centuries and the lag of distance drift it apart, so neighbours can share a word and not quite a meaning.** {#fact:language-001}
+2. **The worlds are full of fossil-words like "settlement" — terms that outlived their meanings and survive as small acts of memory.** {#fact:language-002}
+3. **The relays slow the drift of speech apart: a civilisation that keeps hearing the same broadcasts keeps, roughly, the same tongue.** {#fact:language-003}
+4. **Standard is preserved in the core through education and broadcast; Frontier Common is simplified, heavy with loan-words; Station Dialects emerge in isolation with their own grammatical inventions.** {#fact:language-004}
+5. **Some words have drifted to mean opposite things: "settlement" suggests permanence in the core, impermanence on some frontier stations.** {#fact:language-005}
+6. **Ship names range from utilitarian to poetic; personal names reveal origins through compound descriptive forms or short functional ones; place names describe conditions, functions, or memorials.** {#fact:language-006}
+7. **Each world grows vocabulary for its own conditions — high-gravity exhaustion, enclosed-space psychology, frontier survival — words that spread slowly like sediment.** {#fact:language-007}
+8. **Some concepts resist translation: a word for the between-state of death stretched to cover the long crossings, a word for duty and cosmic order stretched to cover the obligations of settlement, and technical terms used with theological precision by the Children of the Signal.** {#fact:language-008}
+9. **The station introduces new vocabulary that spreads by broadcast: genre names, names for emotional states, cultural concepts that become part of the common tongue.** {#fact:language-009}
+10. **The Common Speech is at once unified and diverse — a family of dialects that share enough to communicate but differ enough to mark a speaker's origin and experience.** {#fact:language-010}
+11. **Fossil-words carry ghost-meanings: "ship" without water, "crew" without the sea, "station" for habitats that never stop moving.** {#fact:language-011}
+12. **The Betweeners have words for the psychology of perpetual motion — "arrival-sickness," "the staying," "ground-need" — understood by others but fully resonant only to those who have lived them.** {#fact:language-012}

@@ -11,6 +11,11 @@ Every world also lives by local light and weather. Dawn, working hours, planting
 cycles differ from place to place, so local calendars continue beside Settlement Time. The two
 reckonings serve different purposes and are used together without being treated as rivals.
 
+A shared count does not make a signal arrive everywhere at once. Clocks keep the common time
+locally; comparisons and corrections account for the known signal delay and the clocks' motion.
+Records distinguish an event's source time from its receipt time. The hour announced on the radio
+is the station's time when that programme was sent, already past when a distant listener hears it.
+
 ## Standing facts
 
 1. Settlement Time shows the same weekday and clock reading everywhere. It has no time zones, so

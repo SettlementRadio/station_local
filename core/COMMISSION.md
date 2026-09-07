@@ -5,13 +5,14 @@
 > knowledge of the architecture.
 >
 > **This file is not station text and is never broadcast.** It names mechanisms freely; the files
-> you write may not.
+> you write may not. The Tier 0 loader explicitly reads only `STATION.md`, then `TIME.md`;
+> this brief and any other file in the folder are excluded.
 
-**The premise, in four lines.** Humanity lives scattered across many settled worlds, six centuries
-on from now. Travel between worlds takes **weeks**; there is no faster-than-light anything and never
-will be. Radio is the thread that connects them, and Settlement Radio is the station that broadcasts
-it, drifting between the worlds so it can talk to everyone. Earth is distant history, spoken of
-fondly.
+**The premise.** Six centuries on from now, humanity lives across the planets, moons and habitats
+of a compact multiple-star system. Ordinary trunk journeys take weeks or months; local ferries
+can be shorter. No ship or signal exceeds light speed. Settlement Radio follows the relay roads,
+its common programme reaching different listeners after different delays. Earth is the distant
+interstellar origin: its signals take years and its ships much longer.
 
 ---
 
@@ -21,11 +22,11 @@ There are three kinds of text in this project and they behave completely differe
 
 | | What it is | How it reaches a programme |
 |---|---|---|
-| **canon** (`canon/`) | the world bible — 370 facts | **searched.** A handful of relevant facts are retrieved per programme |
+| **canon** (`canon/`) | the world bible — prose and identified assertions | **searched.** A handful of relevant facts are retrieved per programme |
 | **cast cards** (`cast/`) | six presenter cards | **always present**, but only for whoever is on air |
 | **`core/`** — this commission | the station's identity, premise and clock | **always present, always, on every single call** |
 
-`core/` is pasted whole and verbatim into the writing model's instructions **every time the station
+`STATION.md` and `TIME.md` are loaded whole and verbatim into the writing model's instructions **every time the station
 generates anything** — every bulletin, every magazine, every documentary, every trail, for years.
 Nothing here is ever looked up, because it never needs to be: it is simply always there.
 
@@ -161,14 +162,27 @@ The schedule changes; `core/` is read by every programme including the ones that
 written down. Say "six centuries on", never a number. Nothing anywhere in these files may contain a
 four-digit year.
 
-**D. Nothing real.** No real person, place, brand, franchise, author or work. Earth is the single
-exception — it is the origin world and is spoken of fondly and at a distance.
+**D. Keep the creative boundary.** Earth and established Solar System place names are permitted;
+the music guide also permits traditional Old System genre vocabulary. No real people, brands,
+authors, works or franchises enter world content. Earth remains distant in travel and reception.
 
-**E. No modern-AI futurism.** No machine consciousness, no singularity, no AI anxiety. Machine minds
-in this world are capable, common tools and are not held to be persons.
+**E. No modern-AI futurism.** No singularity, awakening plot or contemporary AI anxiety. Machine
+minds are capable tools denied personhood by the Compacts; that legal status does not prove or
+disprove consciousness. Preserve the unresolved ethical question.
 
-**F. No physics changes.** Weeks between worlds. Nothing faster than light. The station's wide
-broadcast crosses the settled worlds in hours; private, addressed messages take days to months.
+**F. Describe the advanced future within its chosen limits.** The setting is real time plus six
+centuries. Its engineering and biology can far exceed present-day capabilities; the core should
+carry that premise clearly, with particulars supplied by canon. Contemporary uncertainty is not
+proof that a future capability is absent.
+
+No faster-than-light ship or signal. Trunk passages take weeks or months; local ferries can take
+less and Earth journeys far longer. Local radio takes minutes, inner stellar roads hours and
+outer roads a day or two. Shared carriage and ordinary queues explain different delivery times;
+small urgent packets can receive priority without bypassing the light path. An announced hour
+is the programme's source time, not every listener's present. Advanced medicine and bodily
+adaptation coexist with mortality, recovery, incompatibility and unequal access. Specific
+medical exclusions are setting choices in canon, not universal limits inferred from today's
+science. Do not replace those sources with a new blanket prohibition.
 
 **G. Nothing that belongs in canon.** If it is a detail about one place, one custom, one object or
 one piece of station furniture, it is world bible material. The test in §1 decides it.

@@ -21,15 +21,20 @@ The shared clock makes shared rituals. Morning is when the station's lights reac
 
 ## Dwellings and the shape of home
 
-A home on a settled world is defined by what it must hold rather than what it might display. Space is limited; resources are scarce; the environment outside is hostile. A station apartment is typically a single room that serves as bedroom, living space, and kitchen, with a bathroom that recycles water and waste with audible efficiency. The walls are metal or composite, painted in colours that vary by station but tend toward the muted — too much brightness in a confined space becomes oppressive. Personal effects are limited by mass and volume; residents learn to value small things, to curate their possessions carefully, to find meaning in objects that can be carried if evacuation comes.
+On crowded or exposed settlements, a home is shaped by what it must hold and what the space outside permits. Small station apartments often combine bedroom, living space and kitchen in a single room, with a bathroom that recycles water and waste with audible efficiency. The walls are metal or composite, painted in colours that vary by station but tend toward the muted — too much brightness in a confined space becomes oppressive. Personal effects are limited by mass and volume; residents learn to value small things, to curate their possessions carefully, to find meaning in objects that can be carried if evacuation comes.
 
-In the core, where gravity is natural and atmosphere is free, homes can be larger, can hold separate rooms, can open to the outside. But even there the memory of constraint persists. Core architecture favours efficiency, clean lines, built-in storage, the elimination of waste space. A home in the core might have a garden, but it will be small, carefully tended, treated as a luxury rather than a given. The frontier aesthetic has touched even the wealthy: the display of excess is thought vulgar, a failure to understand the reality of the settled worlds.
+In the core, where gravity is natural and atmosphere is free, homes can be larger, can hold separate rooms, can open to the outside. But even there the memory of constraint persists. Core architecture favours efficiency, clean lines, built-in storage, the elimination of waste space. In dense old districts a private garden can be a small, carefully tended luxury; elsewhere cultivated landscapes and automated growing works make gardens and fresh produce ordinary parts of home. The frontier aesthetic has touched even the wealthy: the display of excess is thought vulgar, a failure to understand the reality of the settled worlds.
 
 The station aesthetic has its own beauty, learned rather than given. The curve of the walls that spreads stress, the visible ductwork that reminds residents of the life support they depend on, the windows that show not sky but stars or the curve of a planet or the black of the void. Residents make these spaces their own with fabric, with colour, with small objects that carry stories. A textile from a home world, carried across generations. A tool that belonged to a parent, no longer working but kept for memory. A recording of a voice, a face in a frame, a child's drawing on the wall. These small human marks accumulate, turning the functional into the personal.
 
 ## Food and the sacrament of the shared meal
 
-Eating on a settled world is never simple. Food must be grown or imported, preserved or synthesised, distributed and prepared. On stations, most food comes from hydroponic gardens or algae vats, eked out with imports from planetside or other stations. The diet is heavy on carbohydrates and proteins, light on fresh vegetables, dependent on supplements for the vitamins that natural light cannot give. The same meals recur: the grain porridges, the protein cakes, the algae-derived textures that approximate meat or cheese or bread.
+Food is grown, imported, preserved or synthesised in different combinations. Station gardens and
+cultivation systems can supply fresh vegetables alongside algae-derived proteins, grain porridges
+and familiar baked foods. Automated growing works provide variety where the apparatus, feedstocks
+and room support it. A poorly supplied outpost may repeat a narrow menu while a prosperous station
+argues over which crop should occupy a spare growing deck. The setting of a meal can be a sealed
+room without making the meal itself a ration.
 
 The shared meal is more than its nutrition. It is the moment when the day's work is set aside, when the people of a station gather as a community, when the isolation of individual quarters briefly dissolves. The meal is often communal — prepared in a central kitchen, served in a common space, eaten together at long tables. The food may be simple, but the preparation is careful, the service is deliberate, and the conversation is the main course. A station cook is a respected figure, not for the sophistication of their cuisine but for their gift of making variety from little, of making the familiar taste new, of turning necessity into ritual.
 
@@ -41,13 +46,18 @@ The morning drink is nearly universal: a hot, caffeinated drink that varies by s
 
 Every settled world keeps one dish it defends. It is usually humble — a way with the grain porridge, a fermented thing the neighbours pretend to find alarming, a festival bread whose true recipe is a matter of civic honour — and a visitor will be fed it within a day of docking, because feeding the arrival the world's dish is how a place introduces itself. Arguing about whose version is correct is a settled sport in its own right, conducted at full volume and total seriousness, and never resolved, because resolution is not the point.
 
-Recipes travel the way everything travels: on the relay, and changed by the crossing. A dish written out on one world is cooked from description on another, substituted ingredient by ingredient into the local larder, and sent onward already transformed — so a recipe returns from its circuit of the worlds wearing different spices and a different texture, and both versions keep the name. Cooks keep correspondence the way physicians do, trading substitutions and arguing methods across the queue, and a station cook's recipe book is half letters. Fresh natural food remains the everyday luxury: real eggs, garden fruit, anything that grew under a sky — priced like fortune, hoarded for occasions, and given, when it is given, as a serious gesture of love. And when a harvest fails or a Grain Ship runs late, the worlds tighten into ration weeks with old practice: thinner porridge, sharper tempers, and the cook's craft — making variety from less — suddenly the most respected skill on the station.
+Recipes travel the way everything travels: on the relay, and changed by the crossing. A dish written out on one world is cooked from description on another, substituted ingredient by ingredient into the local larder, and sent onward already transformed — so a recipe returns from its circuit of the worlds wearing different spices and a different texture, and both versions keep the name. Cooks keep correspondence the way physicians do, trading substitutions and arguing methods across the queue, and a station cook's recipe book is half letters. A fruit from a particular distant garden can remain a costly gift even where fresh food grows locally. Households save such tastes for occasions and give them as a serious gesture of love. When a harvest fails or a Grain Ship runs late, settlements dependent on that supply may tighten into ration weeks with old practice: thinner porridge, sharper tempers, and the cook's craft — making variety from less — suddenly the most respected skill on the station.
 
 ## Work and the structure of purpose
 
-Most adults on the settled worlds work, and most work is maintenance. The machinery of survival demands constant attention: the life support, the power, the water recycling, the structural integrity of the habitat. A station is a machine for living, and like all machines it needs operators. The work is scheduled in shifts that follow the settlement clock, that keep cover at all hours, that share the burden of the necessary across the population.
+Most adults take part in work, care or communal duties, but the work differs with local provision.
+In well-supplied settlements, machines tend routine farms, factories and life-support systems while
+people make decisions, teach, build, perform, care for one another or take time away from work.
+Maintenance is a larger part of the rota where reserves and specialised support are thin. A small
+station still needs a watch and people who can act in an emergency, even when its machines perform
+most ordinary inspection and adjustment.
 
-Specialised work exists — the medics, the teachers, the administrators, the traders, the entertainers — but even these roles carry maintenance duties. A doctor may spend part of a shift checking air filters; a teacher may help with the hydroponic harvest; an administrator may be trained in emergency repair. The frontier ethos of competence holds that everyone should be able to keep themselves alive, that no skill be so specialised that its absence turns fatal.
+On small settlements, specialised work — medicine, teaching, administration, trade or performance — can also carry shared maintenance duties. A doctor may spend part of a shift checking air filters; a teacher may help with the hydroponic harvest; an administrator may be trained in emergency repair. The frontier ethos of competence holds that everyone should be able to keep themselves alive, that no skill be so specialised that its absence turns fatal.
 
 The work shift shapes the day. Morning shift begins with the station's wake tone, runs through the morning drink and the first meal, ends when the next shift arrives. Evening shift begins in the afternoon, runs through the evening meal, ends when the station dims for night. Night shift is the hardest, the lonely hours when most sleep and the station runs on a skeleton crew, when the dark outside matches the quiet within. Shift workers learn to sleep at odd hours, to eat at times that do not match the body's expectations, to hold friendships across schedules that rarely align.
 
@@ -61,7 +71,7 @@ Children are raised communally. They go to school together, eat together, play i
 
 Elders are valued for memory, for the stories they carry of other places and other times. A station elder might remember a different world, a different station, a journey the young have never taken. Their stories are entertainment and education both, the passing of culture between generations. They serve practical ends too: the care of the very young, the watch over communal spaces, the work that asks patience rather than strength. Death is not hidden on the settled worlds; the Sending of the Dead is a communal rite, and the memory of the dead is kept by the living who knew them.
 
-Love takes the forms that space allows. Couples form and part, partnerships last for years or for life, arrangements are negotiated and renegotiated by need and desire. The constraints of station life — the lack of privacy, the interdependence of survival, the small population that makes avoidance impossible — ask that relationships be handled with care. Jealousy, betrayal, conflict: these happen, but they are costly, and the community has an interest in their mending. The station is too small for permanent rupture; people must find ways to go on living together, working together, sharing meals together, even when love has failed.
+Love takes the forms that space allows. Couples form and part, partnerships last for years or for life, arrangements are negotiated and renegotiated by need and desire. The constraints of station life — the lack of privacy, the interdependence of survival, the small population that makes avoidance impossible — ask that relationships be handled with care. Jealousy, betrayal, conflict: these happen, but they are costly, and the community has an interest in their mending. A small station makes separation difficult without making it forbidden. Households may divide, arrange another room or seek passage; a person who reports harm need not reconcile to receive support. Neighbours can help people part as well as help them mend a relationship.
 
 ## Games and the circuits
 
@@ -83,21 +93,30 @@ The settled worlds are hard, but they are not only hard. The warmth is in the sm
 
 ## Canon facts
 
-1. **A settled day is built around shared "settlement time," so distant worlds wake, work, and rest to the same clock even when their skies disagree.**
-2. **A shared meal is the small sacrament of settled life — the gesture that turns strangers into neighbours and an outpost into a home.**
-3. **Raising children far from anywhere is a communal act; a household is rarely just one family, and a neighbour is a kind of kin.**
-4. **Station apartments are single-room dwellings where bedroom, living space, and kitchen coexist, with walls of metal or composite and personal effects limited by mass and volume.**
-5. **Food comes from hydroponic gardens and algae vats, heavy on carbohydrates and proteins, with the shared meal transcending nutrition to become community ritual.**
-6. **Most work is the maintenance of life-support systems, scheduled in shifts that follow the settlement clock — even specialised roles carry emergency-repair duties.**
-7. **The household is the functional family unit in many shapes, with children raised communally and elders valued for memory and for patient, practical care.**
-8. **Every station has its characteristic sound of life-support machinery and its smell of recycled air; residents find these comforting and wake the instant the pattern changes.**
-9. **Morning rituals and comfort objects are small assertions of individuality in a place that demands conformity — anchors of identity, irreplaceable though of no market value.**
-10. **Leisure is bounded by space and energy — reading, broadcasts, games, crafts, crowded gymnasiums — and social life centres on the shared dining hall and common room.**
-11. **Love and relationships are managed with care under station constraints; the community has a stake in resolving conflict, since permanent rupture is impossible in a small population.**
-12. **The warmth of settled life is in small things: shared meals, the morning drink, helping hands, children learning, elders remembering — survival and connection across the dark.**
-13. **The settlements play the same games under different skies — gym-court leagues everywhere, Meridian's atmospheric racing, Cold Harbor's ice circuits, the stations' zero-g tournaments — mostly amateur, argued about at the evening meal.**
-14. **The Inter-Settlement Games are held each fourth year on a different host world, with events run in gravity classes — heavy, standard, light, and spun — one of the few institutions where the branches of humanity meet as equals.**
-15. **The lag is part of sport: results cross the dark by relay, records are ratified weeks after they are set, and settlements celebrate month-old victories as if they were tonight — the station's sports desk stitches the scattered seasons into one.**
-16. **Every settled world keeps one humble dish it defends as a matter of civic honour; a visitor is fed it within a day of docking, and arguing whose version is correct is a settled sport, never resolved because resolution is not the point.**
-17. **Recipes travel the relay and are changed by the crossing — cooked from description into the local larder and sent onward transformed, so a dish returns from its circuit wearing different spices, and both versions keep the name; cooks keep correspondence like physicians.**
-18. **Fresh natural food is the everyday luxury — real eggs, garden fruit, anything grown under a sky — priced like fortune, hoarded for occasions, and given as a serious gesture of love; a late Grain Ship means ration weeks and the cook's craft becomes the most respected skill aboard.**
+1. **A settled day is built around shared "settlement time," so distant worlds wake, work, and rest to the same clock even when their skies disagree.** {#fact:daily-life-001}
+2. **A shared meal is the small sacrament of settled life — the gesture that turns strangers into neighbours and an outpost into a home.** {#fact:daily-life-002}
+3. **Raising children far from anywhere is a communal act; a household is rarely just one family, and a neighbour is a kind of kin.** {#fact:daily-life-003}
+4. **Small apartments on crowded stations often combine sleeping, cooking and living space, with
+    possessions limited by room and carriage; housing size and access differ between settlements
+    and households.** {#fact:daily-life-004}
+5. **Station gardens and cultivation systems can provide fresh vegetables, grain foods and
+    algae-derived proteins; local equipment and supplies shape variety, and shared meals remain
+    important to communal life.** {#fact:daily-life-005}
+6. **Machines tend routine production and life support in well-supplied settlements; people
+    combine paid work, care and communal duties, with maintenance taking a larger share where
+    reserves and specialised support are thin.** {#fact:daily-life-006}
+7. **The household is the functional family unit in many shapes, with children raised communally and elders valued for memory and for patient, practical care.** {#fact:daily-life-007}
+8. **Every station has its characteristic sound of life-support machinery and its smell of recycled air; residents find these comforting and wake the instant the pattern changes.** {#fact:daily-life-008}
+9. **Morning rituals and comfort objects are small assertions of individuality in a place that demands conformity — anchors of identity, irreplaceable though of no market value.** {#fact:daily-life-009}
+10. **Leisure is bounded by space and energy — reading, broadcasts, games, crafts, crowded gymnasiums — and social life centres on the shared dining hall and common room.** {#fact:daily-life-010}
+11. **Close station life can make separation difficult; households may divide, arrange other
+    rooms or seek passage, and a person reporting harm need not reconcile to receive support.** {#fact:daily-life-011}
+12. **The warmth of settled life is in small things: shared meals, the morning drink, helping hands, children learning, elders remembering — survival and connection across the dark.** {#fact:daily-life-012}
+13. **The settlements play the same games under different skies — gym-court leagues everywhere, Meridian's atmospheric racing, Cold Harbor's ice circuits, the stations' zero-g tournaments — mostly amateur, argued about at the evening meal.** {#fact:daily-life-013}
+14. **The Inter-Settlement Games are held each fourth year on a different host world, with events run in gravity classes — heavy, standard, light, and spun — one of the few institutions where the branches of humanity meet as equals.** {#fact:daily-life-014}
+15. **The lag is part of sport: results cross the dark by relay, records are ratified weeks after they are set, and settlements celebrate month-old victories as if they were tonight — the station's sports desk stitches the scattered seasons into one.** {#fact:daily-life-015}
+16. **Every settled world keeps one humble dish it defends as a matter of civic honour; a visitor is fed it within a day of docking, and arguing whose version is correct is a settled sport, never resolved because resolution is not the point.** {#fact:daily-life-016}
+17. **Recipes travel the relay and are changed by the crossing — cooked from description into the local larder and sent onward transformed, so a dish returns from its circuit wearing different spices, and both versions keep the name; cooks keep correspondence like physicians.** {#fact:daily-life-017}
+18. **Food from a particular distant garden can be an expensive gift even where fresh food grows
+    locally; a failed harvest or late Grain Ship can bring ration weeks to settlements dependent
+    on that supply.** {#fact:daily-life-018}

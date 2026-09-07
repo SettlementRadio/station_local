@@ -13,47 +13,148 @@ supersedes: []
 
 ## The relay network
 
-The relays are not machines anyone built all at once. They grew like barnacles on the routes ships first traced, each one a consensus of need and available parts, maintained by whoever happened to be passing with the right skills and a willingness to climb out into the dark. The Relay Authority keeps the standards that make one node able to speak to the next, coordinates the yearly maintenance window, and trains the keepers — but it owns none of the relays, because no one does; its writ is technical, and the mending still falls to whoever is closest with parts. A relay is a tin can full of amplifiers and memory, solar panels fraying at the edges, spinning just enough to keep its antennae pointed. Some have been running for centuries. Some failed decades ago and nobody has gotten close enough to fix them yet.
+The relays grew along the routes ships first traced. A node may belong to a port, a cooperative,
+a settlement or the organisation that paid to replace it. No one owns the network whole. The
+Relay Authority keeps the standards, coordinates the yearly maintenance window and trains the
+keepers; it does not own the relays. Local crews do the mending, helped by passing ships with
+the right parts. A housing may have served for centuries while its working equipment has been
+replaced many times. Some failed nodes have waited decades for a repair voyage.
 
-A signal leaves a world and hops from relay to relay, each handoff taking minutes or hours depending on alignment and traffic. The network has no centre. It has no map that is ever fully current. A message finds its way by the logic of proximity and luck, sometimes routing through a dozen relays, sometimes cutting across a shorter path that only exists because someone repaired a dead node years ago and forgot to log it.
+Signals travel at light speed along each working link. Across a planetary neighbourhood that
+means minutes; between the inner stellar branches, hours; around the outer roads, a day or two.
+Routing and storage add to the light path. Nodes hold packets until the next usable connection,
+and exchange notices about what they can reach. The network has no single centre. Its maps are
+dated reports: a repair can restore a route before news of the repair has reached every sender,
+and a failed link can still look healthy on a distant desk.
 
 ## Broadcast and the private voice
 
-The station rides the network like everything else, but it broadcasts wide — a signal anyone can catch. That is the romance of Settlement Radio: not a whisper between two people, but a voice that speaks to everyone at once, so no one has to listen alone.
+Settlement Radio uses a reserved common carriage: one continuous programme stream carried along
+the backbone, copied where the roads branch and rebroadcast for local receivers. The long links
+usually use focused beams; a port can then spread the programme across its own listening area.
+Calling it a wide broadcast describes who may hear it, not a beam that travels farther by being
+wider. One shared stream can serve thousands of listeners without sending each a separate copy.
+Keeping that stream available is a standing network obligation, maintained and argued over like
+any other public service.
 
-Personal messages travel differently. They compress into tight bursts, addressed, encrypted, queued. A letter to a lover might share a relay with a shipping manifest and a weather report from a mining station, all bundled and hurled across the dark together. Within the queue the relays do not distinguish between urgent and ordinary. Everything waits its turn.
+Addressed traffic draws on separate, limited allocations. A letter may wait behind an origin's
+earlier packets, for a scheduled connection to a quiet port, or for space after a bulk transfer
+has been divided among many windows. Encryption protects its contents; it does not make the
+light travel slowly. Short text is cheap enough to arrive quickly on a healthy, well-connected
+route. A household's voice recordings, pictures and accumulated correspondence can wait much
+longer, especially when several settlements share one intermittent outward link. Public carriage
+is reserved even when that stream is lightly used; most of it cannot be reclaimed by one sender
+merely because their letter is waiting.
 
-This is the network's two speeds, and every settled child knows the difference. The broadcast — wide, unaddressed, repeated by every node as a matter of course — crosses the settled worlds at something close to the raw speed of signal: hours to the core, a day or two to the far frontier, faint but direct into the dark zones. An addressed message rides the queue: it waits at every node for a routing window, for bandwidth, for its turn behind the manifests — days inside the core, weeks to the frontier, months into the dark zones. The physics is the same; the patience is not. That is why a listener can hear the station tell them the hour while holding a letter their sister sent six weeks ago.
+The relays distinguish authenticated safety and urgent medical packets from ordinary traffic.
+Those small packets can take priority, subject to limits on size and available capacity. Weather,
+navigation and checked public notices have their own allocations. Priority cannot shorten the
+light path, repair an antenna or carry a full diagnostic archive through a narrow window. A
+family appeal may be read on the common programme, but airtime is finite and an open appeal is
+not a private delivery service for every household.
 
-There is something intimate about the delay. A conversation by relay is not a conversation at all. It is correspondence. You write knowing the other person will read it weeks from now, will be a slightly different person in slightly different circumstances. You answer questions they have already forgotten asking. You speculate about futures that have already arrived or never did.
+People still speak of the network's two speeds. On a working road the common programme reaches
+the inner worlds in hours and the outer roads in a day or two. Ordinary addressed correspondence
+often takes days inside the core, weeks toward the frontier and months through poorly served
+outposts. These are lived expectations, not physical minimums or a rule that every message must
+wait equally. A listener can hear a recent station programme while holding a recording their
+sister sent six weeks ago. Earth is outside these local roads: even an uninterrupted signal from
+the Old System takes years.
+
+There is something intimate about the delay. A conversation by relay is not a conversation at all.
+It is correspondence. You write knowing the other person may read it weeks from now, will be a
+slightly different person in slightly different circumstances. You answer questions they have
+already forgotten asking. You speculate about futures that have already arrived or never did.
 
 ## The lag and how people live with it
 
-The dense core is thick with relays. A queued message between neighbours might take a day. But the frontier is sparse, and the dark zones beyond it are sparser still. Out there, word travels in months. Birth announcements arrive after the child has learned to walk. Condolences cross paths with wedding invitations. People keep multiple conversations going simultaneously, threads of connection stretched so thin they are more like memory than dialogue.
+The dense core is thick with relays. A queued message between neighbours might take a day, or a
+short note much less. The frontier has fewer connections and the dark zones fewer still. Long
+outages can hold a birth announcement until the child has learned to walk. Condolences cross
+paths with wedding invitations. People keep several conversations going simultaneously, threads
+of connection stretched so thin they are more like memory than dialogue.
 
-Some people treat the lag as a feature. They compose carefully, revise, send only their best selves across the dark. Others fire off raw transmissions, trusting the distance to forgive the rough edges. There are protocols, etiquettes, whole subcultures around how to manage a correspondence measured in seasons. The station's DJs read letters that arrived weeks ago and answer them live, bridging the gap with their own present-tense voice, pretending the lag does not exist for the length of a song.
+Some people treat the lag as a feature. They compose carefully, revise, send only their best
+selves across the dark. Others fire off raw transmissions, trusting the distance to forgive the
+rough edges. There are protocols, etiquettes, whole subcultures around correspondence measured
+in seasons. The station's DJs read letters that arrived weeks ago and answer them in the live
+programme at the station. For the length of a song, the address feels immediate. The listener
+still hears that answer after the outward delay and cannot reply inside the same distant live
+exchange.
+
+Dispatches carry their source time as well as their receipt time. A bulletin can report only
+what has reached the station by its own broadcast time; a later event at the source cannot be
+folded into it by calling the bulletin live. A follow-up question is possible, but its earliest
+answer must make the outward and return light journey, then any waiting at either end. Local
+guests can speak in the studio; distant contributors send recordings and correspondence.
 
 ## The station's place in the network
 
-Settlement Radio does not originate from any single relay. The station drifts in its slow, calculated halo along the relay routes, always moving, always between, and its signal is handed from node to node as it goes. This is why it can speak to everyone: it is never too far from anyone. It is also why it sometimes fades, cuts out, reappears on a different frequency. The station is a guest in the network, not its master. It relies on the same fragile infrastructure as everyone else.
+Settlement Radio originates aboard the station, whose slow, calculated route keeps working
+connections to the relay roads. Its orbit does not put it physically near every listener. The
+network carries its voice outward through many nodes, with planned handovers as the station
+moves. A missed handover or a failed link can make it fade, cut out and reappear on a different
+frequency. It is a guest in the network, dependent on the same equipment and keepers as everyone
+else.
 
-The station's signal is unencrypted, unaddressed, open. In a universe of private messages and long delays, it is the one thing that happens in something like real time, shared across all the scattered settlements at once. It is not the fastest signal. It is not the most reliable. But it is the one that says: you are not alone out there. Someone is talking. Someone is listening.
+The programme is open to anyone with a receiver. People under different suns hear the same
+sequence at different times, and a listener in an outage may hear a stored repeat. The hour the
+DJ announces is the hour of origin, not a command to set a distant clock to the old reading.
+The shared thing is a continuing programme and the knowledge that other households will hear it
+too. Someone is talking. Someone is listening.
 
 ## Failures, dark zones, and the silence
 
-Relays fail. Solar panels degrade. Antennae misalign. Memory fills up and nobody clears it. A dark zone is not empty space. It is space where the network has gaps, where a signal must route around dead nodes or leap farther than the relays can manage. Some dark zones are temporary, awaiting repair. Some are permanent, the relays there long dead, their locations forgotten or too dangerous to reach.
+Relays fail. Collectors degrade, antennae misalign, storage fills and a replacement waits for a
+ship. A dark zone is a gap in service, not necessarily empty space. Some gaps close after a
+repair; others persist because no crew, funding or safe approach is available. The maintained
+edge can move when people build and support another road.
 
-The station's signal reaches into some of these zones, faint, carrying farther than personal messages because it is broadcast wide and repeated. For the settlements at the edge, the ones the relays barely touch, Settlement Radio is often the only voice they hear that is not their own. They listen to music from worlds they will never visit, news that is already old, letters from strangers who do not know they have an audience. The station is a thin thread. It is enough.
+A settlement may receive the common programme while lacking a working return link. A large
+relay can transmit a robust, low-rate stream that a small receiver catches, while the settlement
+cannot supply enough transmitter power, pointing accuracy or access time to send its own traffic
+back. Repetition helps recover a damaged message; widening a beam does not confer extra range.
+Other gaps block the broadcast as well. No voice is guaranteed to reach every inhabited room.
+
+For some settlements at the edge, Settlement Radio is the only outside voice they regularly
+hear. It brings music from worlds they will never visit, news that is already old, letters from
+strangers who do not know they have an audience. The station is a thin thread. People mend it
+because they have learned what its absence costs.
 
 ## Canon facts
 
-1. **The relay network grew organically over centuries, each node maintained by whoever passes with the skills and parts; no one owns it whole — the Relay Authority keeps its standards and coordinates the yearly repairs, but the mending is everyone's — and no map is ever fully current.**
-2. **Signals hop from relay to relay, each handoff taking minutes or hours depending on alignment and traffic; a message might route through a dozen nodes or find a shortcut through recent repairs no one logged.**
-3. **Personal messages compress into encrypted bursts that queue with shipping manifests and weather reports; within the queue the relays do not prioritise, and everything waits its turn.**
-4. **The network has two speeds: the wide broadcast, repeated by every node, crosses the worlds in hours (a day or two to the far frontier), while addressed messages ride the queue — days in the core, weeks to the frontier, months into the dark zones — conversations stretched across seasons into something more like memory than dialogue.**
-5. **People keep several correspondences going at once, answering questions the sender has forgotten and speculating about futures already arrived; etiquettes and whole subcultures have grown around managing a conversation measured in seasons.**
-6. **Settlement Radio drifts in a slow, calculated halo along the relay routes, never fixed, always between, its signal handed from node to node; the mobility lets it reach everyone but makes it occasionally fade, cut out, and reappear elsewhere.**
-7. **The station's signal is unencrypted and broadcast wide — the one thing that happens in something like shared real time across all the settlements at once, even where it arrives faint.**
-8. **Dark zones are gaps in the network — dead relays, misalignment, distance — some temporary and awaiting repair, some permanent; the station's wide, repeated broadcast reaches into them farther than any personal message can.**
-9. **For settlements at the settled edge, the station is often the only outside voice they hear — a thin thread of music, old news, and strangers' letters, precious precisely because it is faint.**
-10. **DJs read listener letters that arrived weeks ago and answer them live, bridging the gap with their present-tense voice — pretending, for the length of a song, that the lag does not exist.**
+1. **The relay network grew along ship routes and has many local owners; no one owns it whole. The
+    Relay Authority keeps standards, coordinates maintenance and trains keepers without owning the
+    nodes; distant route maps can lag behind repairs and failures.** {#fact:communication-001}
+2. **Signals cross each working link at light speed: minutes within a planetary neighbourhood,
+    hours between inner stellar branches, and a day or two around the outer roads. Storage,
+    routing windows and outages add delay.** {#fact:communication-002}
+3. **Addressed messages use limited allocations and can wait for capacity or a connection;
+    encryption protects the content without slowing propagation, and authenticated urgent traffic
+    can take priority over ordinary packets.** {#fact:communication-003}
+4. **Reserved common carriage carries one programme stream in hours across the inner worlds and a
+    day or two around the outer roads; ordinary correspondence often takes days in the core, weeks
+    toward the frontier and months on poorly served routes, while short messages on healthy links
+    can arrive sooner.** {#fact:communication-004}
+5. **People keep several correspondences going at once, answering questions the sender has forgotten and speculating about futures already arrived; etiquettes and whole subcultures have grown around managing a conversation measured in seasons.** {#fact:communication-005}
+6. **Settlement Radio follows a slow route with planned relay handovers; the network gives it
+    distant reach, while movement and link failures can interrupt reception. The station is not
+    physically close to every listener.** {#fact:communication-006}
+7. **The programme is open to every receiver and uses shared carriage with local rebroadcast;
+    listeners hear the same sequence after different light delays, rather than hearing one
+    simultaneous event across the worlds.** {#fact:communication-007}
+8. **Dark zones are gaps in service that may persist for years; some settlements can receive a
+    robust common stream without a working return link, but a wide beam has no special range
+    advantage and some gaps block the programme too.** {#fact:communication-008}
+9. **For settlements at the settled edge, the station is often the only outside voice they hear — a thin thread of music, old news, and strangers' letters, precious precisely because it is faint.** {#fact:communication-009}
+10. **DJs answer received letters in the live programme at the station; distant listeners hear
+    those answers after the outward delay and cannot hold an immediate exchange with the studio.** {#fact:communication-010}
+11. **Authenticated safety and urgent medical packets have limited priority carriage; priority
+    cannot beat the light path, restore a broken link or deliver a full archive through a narrow
+    connection.** {#fact:communication-urgent-packets}
+12. **A dispatch's source time, receipt time and broadcast time are distinct; a bulletin knows
+    only what has reached its studio, and a follow-up answer must complete the outward and return
+    journey.** {#fact:communication-source-and-receipt}
+13. **The shared programme uses reserved backbone capacity, usually focused long links and local
+    rebroadcast; one copy serves many listeners, while open airtime cannot replace private
+    delivery for every household.** {#fact:communication-common-carriage}

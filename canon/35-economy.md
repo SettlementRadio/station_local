@@ -11,64 +11,190 @@ supersedes: []
 > **Cornerstone file — how the worlds sustain themselves and trade across distance.** See
 > `README.md` for the authoring conventions.
 
-## The physics of scarcity
+## Distance and productive abundance
 
-In the settled worlds, economics begins with mass and distance. Every gram that moves between worlds must be accelerated for the crossing, decelerated on arrival, shielded from the radiation of the between, sustained through weeks of transit. The cost of transport is not merely fuel but time, life support, the opportunity cost of cargo space that could have carried something else. This physics sets the fundamental hierarchy of value: information is cheap, mass is expensive, and the ratio between them shapes every transaction.
+Moving mass between worlds takes propulsion, ship capacity and passage. Information can arrive far
+sooner, although checking it, obtaining permission to use it and making something from it can cost
+more than its transmission. A design for a drive is not a drive at the dock. A household recipe sent
+across the relays may, on the other hand, become supper without anything being put aboard a ship.
 
-Air, water, and food are the base of the economic pyramid. Worlds that can produce these in surplus trade them for what they cannot make. The core, with natural gravity and free atmosphere, exports food to the stations that must grow theirs in hydroponic vats and algae tanks. The stations, in turn, export manufactured goods, refined materials, specialised knowledge. The frontier worlds, poor in both natural resources and infrastructure, import almost everything at prices that keep them permanently indebted, trading future obligations for present survival.
+The settled worlds make a great deal locally. Automated farms, recycling works and factories supply
+ordinary food, furnishings and replacement parts with little routine human tending. Planetary
+greening has opened agricultural land that once required enclosure; stations cultivate their own
+food as well as importing it. Mature settlements can offer plentiful everyday goods while a
+particular tissue medium, sensor or drive assembly remains expensive and far away. An empty shelf
+can mean a missing feedstock or a withheld production pattern, not an inability to manufacture.
 
-Movement is the blood of the economy, and movement is dear. Fuel itself is cheap — fusion runs on hydrogen, and hydrogen is everywhere, scattered through gas giants and ice and the thin dark. What is dear is the machinery that burns it: the fusion reactors and the drives, delicate things built and serviced in only a few places, dependent on rare parts and rarer skill. This trade is held by powers in their own right: the Drive Cartels of the core, the Reactor Syndicates of the industrial stations, the Independent Fitters of the frontier who keep old engines alive with borrowed equipment and desperate courage. Control of the drives is control of movement, and movement is life.
+The core's agricultural surpluses, large works and frequent sailings give it bargaining power.
+Frontier worlds differ: some are rich in minerals or energy, some export specialised work, and
+others depend heavily on imported essentials. A world can own abundant raw material and still lack
+the capacity to process a needed component. Freehold tools bought in the core are part of the same
+economy as a frontier clinic waiting for an industrial culture vessel.
+
+Fusion draws on abundant hydrogen-bearing feedstock. Extraction, preparation and delivery still
+cost something, but major refits and access to particular machinery often matter more to a ship's
+accounts. The Drive Cartels control much of the core's drive manufacture and supply agreements; the
+Reactor Syndicates operate major industrial works and service capacity. Both sell useful reliability
+and have reasons to keep customers tied to their parts and terms. Independent Fitters use advanced
+local fabrication and substitutions to keep ships working outside those contracts. They can repair
+much; they cannot make every specialised assembly or promise every port will accept a substitution.
 
 ## Currency and debt across the void
 
-The settled worlds do not share a single currency. Each world, each station, each major trading house issues notes, tokens, electronic entries that stand for value within its sphere. The Standard Credit of the core is the closest to universal, backed by the economic weight of the central worlds, accepted at most ports. But on the frontier, Standard Credits are scarce, and other currencies circulate: station scrip, corporate chits, barter obligations, the informal accounting of favours and threats that stands in for money where formal institutions are weak.
+The settled worlds share no single currency. The core's Standard Credit is accepted at most ports,
+while local notes, station scrip, corporate chits and favour-ledgers serve different economies.
+A local wage can buy meals and room yet buy little passage if the next carrier requires a currency
+the station is short of. Exchange charges matter most to people who cannot wait for a better route
+or accumulate enough credit to choose another House.
 
-Debt is the glue that binds the economy across distance. A frontier station orders equipment from a manufacturer in the core, paying with promises that will mature when the goods arrive, when they are installed, when they generate revenue. The manufacturer extends credit because they must, because the alternative is no market, because the station's survival is in their interest. The debt grows, compounds, becomes the subject of negotiation, of restructuring, of political pressure. The frontier lives on borrowed time, borrowed money, borrowed hope.
+Exchange Houses convert currencies and underwrite interworld obligations. They compare acknowledged
+records, keep reserves and charge for accepting the risk of accounts they cannot settle immediately.
+A relay reply can confirm a promise; it cannot make that promise solvent. A House may demand collateral,
+reduce the credit it extends or charge more while a distant account remains uncertain. Those decisions
+can postpone a cooperative's order even when its machines and workers are ready.
 
-The Exchange Houses mediate between currencies, between debts, between the present and the future. They are trusted because they must be, because trade requires it, because their collapse would be catastrophic. They charge for the service, and their fees are another tax on distance, another cost added to every transaction. The largest Exchange Houses are institutions older than many worlds, their records the closest thing to a shared memory of obligation across the settled worlds.
+Their reputations are valuable, not infallible. In the Halcyon Double Claim, the House that certified
+competing claims had to provide the first restitution and pursue the seller separately. The rule gives
+its customers a claim against someone nearer and better resourced; it does not make every House able
+to repay every loss at once. A small buyer can be right and still struggle through the wait.
 
-## The trade in essentials and luxuries
+A frontier settlement may finance equipment against future production or port receipts. Refinancing
+can buy the time to become independent; it can also surrender a share of those receipts or bind the
+settlement to a supplier. Creditors may prefer a lower return to losing a functioning customer. Their
+clerks and the local treasurer can agree on the arithmetic and disagree about whose children should
+inherit the obligation. Founding debt belongs to the settlement's accounts, not automatically to each
+child as a personal loan.
 
-The bulk of interworld trade is in necessities: food, fuel, parts, medicine. These move in scheduled convoys, in ships that carry nothing else, in quantities reckoned to meet predictable need. The Grain Ships from the agricultural worlds, the Fuel Tankers from the refineries, the Medical Transports with their refrigerated holds of vaccines and surgical supplies. These are the arteries of the economy, and their interruption is crisis.
+## Work, ownership and a room to live in
 
-But trade is not only survival. Luxuries move too, in smaller quantities, at higher prices, for those who can afford them. Fresh fruit from natural gardens, carried in stasis at ruinous cost. Textiles from particular worlds, prized for their tie to place, to history, to the aesthetic of the authentic. Art, music, literature — the products of human creativity that cannot be duplicated by local effort, that carry the specific flavour of their origin. The wealthy of the core consume these as markers of status; the wealthy of the frontier consume them as connection to the wider world, as proof that they have not been abandoned.
+Automation changes the argument over work. At a cooperative factory, members share authority over
+production and distribute a surplus among income, common services and reserves. A privately owned
+plant may use similar machinery while wages go to its staff and the residual income goes to owners,
+some of whom live elsewhere. Machines maintaining the works do not decide who receives the gain.
+People dispute shorter rosters, new projects, cheaper goods and larger distributions because all
+are possible uses of the same productive capacity.
 
-Knowledge is the most valuable trade good and the hardest to price. Technical specifications, scientific discoveries, cultural innovations — these can be sent by radio, but their value depends on verification, on the reputation of the source, on the relationship that vouches for quality. The Knowledge Brokers of the major stations trade in information, in introductions, in the social capital that makes transactions possible. Their fees are paid in favours, in access, in the currency of influence that runs alongside the formal economy.
+Pay follows local agreements. Dock workers may receive a regular wage or paid shifts around arrivals;
+merchant crews often receive voyage shares. A crew share is calculated after the expenses named in
+its agreement, so an owner charging an unexpected refit to the voyage can reduce the crew's payment
+without reducing the cargo sold. A cooperative member's distribution, a freight hand's wage and a
+keeper's gift-tithe are different arrangements, not three names for the Standard Credit.
 
-## The economics of the between
+Homes can be privately owned, rented, allocated through a cooperative or tied to a service post.
+On corporate stations, employer control of both wages and accommodation can make losing a job a
+threat to an entire household. A cooperative housing share can provide lasting occupancy without
+a flat that can be sold freely to the highest bidder. Neither arrangement guarantees that a newcomer
+gets a room promptly. On Concordance, old urban locations close to work and kin remain sought after
+even where machines can build more housing elsewhere.
 
-The ships that carry trade are themselves economic actors, weighing routes, cargoes, risks, returns. A merchant vessel is a mobile investment, its operation financed by owners who may never see it, its crew working for shares of the profit, its captain making decisions that bear on the return on capital deployed years ago. The ship must pay for its maintenance, its fuel, its crew, its financing, and still throw off surplus for the owners, for the next voyage, for the reserves against disaster.
+The Right to Breathe protects basic sustenance independently of employment. It does not guarantee
+the same room, a preferred district or a private workshop. Local housing rules determine notice,
+reassignment and who must supply temporary accommodation. A person may owe rent while contesting an
+employer's wage account; combining those claims can give the employer considerable pressure. Mutual
+Aid Societies help with a bed or a claim, but their common stores have other claimants too.
 
-Salvage is the dark twin of trade, the recovery of value from failure. Abandoned ships, derelict stations, the debris of collision and catastrophe — these are the raw material of the salvage economy. Salvage operators work on speculation, investing in equipment and expertise, hoping for the find that will repay the risk. The Law of Salvage governs their claims, but enforcement is local, variable, subject to the power of those who arrive first with the means to hold what they have found.
+## Essentials, pleasures and the carrying trade
 
-Piracy is the shadow economy, the taking of value without exchange. Raiders seize cargo, ships, sometimes crew for ransom or labour. Their economics are brutal: the cost of a fast ship, the risk of death or capture, the need for markets where stolen goods can be sold. Piracy pays for few who attempt it; the survivors are those who have learned to calculate risk, to choose their targets, to vanish before any response can arrive. The worlds suppress piracy not because it is immoral but because it threatens the trust on which trade depends, the predictability that makes investment possible.
+Food, fuel, specialised parts and medicine fill much of the freight road. Grain Ships, Fuel Tankers
+and Medical Transports carry bulk and carefully maintained cargo that local production does not
+replace. Clinics fabricate many medicines themselves and import others. Keeping a route open can
+mean a broader range of care, more choice at the table or a new workshop, as well as avoiding shortage.
 
-## Core and frontier: the geometry of power
+Pleasure has an economy of its own. Locally made music instruments, garden meals, performances and
+well-fitted clothes are ordinary purchases in prosperous communities. A particular fruit kept in
+stasis for a long crossing, an original textile or a signed instrument carries the cost of its
+journey and provenance. A digital score or novel can be copied after receipt; an original object,
+a performance in the room and the work of its makers are different things to buy. The wealthy may
+pay to have the thing from its place of origin when a locally made version works just as well.
 
-The economic map of the settled worlds is a hierarchy of dependence. The core produces food, fuel, manufactured goods, knowledge. It controls the financial institutions, the Exchange Houses, the major shipping lines. It sets the terms of trade, the standards of quality, the currencies in which debts are denominated. Its prosperity is the prosperity of the system, and its crises become everyone's crises.
+Knowledge Brokers trade verified specifications, introductions and access to skilled collaborators.
+Many useful patterns and discoveries circulate freely; others come with fees or agreements over use.
+A pattern may travel quickly but require a rare feedstock. A workshop may possess the equipment but
+lack permission to use a supplier's design. Those are different obstacles, and a local substitute
+can change both a household's choice and a distant firm's income.
 
-The frontier is the periphery — dependent, indebted, resentful. Frontier worlds import necessities at prices set by distant markets, export raw materials at prices squeezed by distant buyers, and accumulate debt that binds them to the core. Their development is financed by core capital, on terms that ensure the profits flow outward. Their bids for independence — economic, political, military — are constrained by this dependence, by the need for imports only the core can supply.
+A merchant vessel must cover its crew, upkeep, supplies and financing over journeys whose next
+profitable cargo is uncertain. Salvage recovers useful material and vessels, subject to rescue,
+ownership and crew claims. Piracy takes cargo and sometimes captives; crews fear it, ports suppress
+it, and buyers of stolen goods make it profitable. Protecting people and preserving trade are both
+reasons to oppose it. Neither requires treating every indebted crew as a potential raider.
 
-The stations occupy the middle ground, more developed than the frontier, less independent than the core. They are the nodes of trade, the refineries of fuel, the makers of specialised goods. They are also where core and frontier meet, where the tensions of the system are most visible. Station populations are mixed: core administrators, frontier labourers, the Betweeners who belong nowhere and make everything run. The stations are where the economic order is maintained, and where it is most open to challenge.
+## Core and frontier: dependence and alternatives
+
+Core institutions can set terms through credit, shipping frequency, certification and access to
+specialised works. They do not own every useful resource or face a frontier with one interest.
+Industrial stations can rival planetary economies; a remote exporter may bargain strongly over one
+material while depending on a single ship for another. Betweeners include owners, salaried crew,
+cooperative members and people owed shares from an unprofitable voyage. A route joins different
+interests as surely as it joins docks.
 
 The Children of the Signal live alongside this economy rather than inside it — by choice, not exclusion. They take no wage for keeping the relays; they are sustained by the gift-tithes of the stations and worlds whose lifeline they maintain, an arrangement older than the Standard Credit and honoured because everyone understands what fails if it lapses. Other marginal groups live further out still, scavenging and bartering in goods the formal economy excludes. Together they are the reminder that the order is not total — that there are ways of surviving that do not depend on the Exchange Houses and the Standard Credit, that the settled worlds hold possibilities the core has not captured.
 
-Nor is the hierarchy a life sentence. The frontier's story is dependence, but it is not only dependence. The Embargo of the Freeholds left the outer worlds with rough industries of their own, and some Freehold workshops now export tools the core buys for their plain reliability — a small trade, growing, worn with enormous pride. Beneath the formal economy runs a second, quieter one: the Mutual Aid Societies and station cooperatives with their shared stores, favour-ledgers, and no-interest lending — smaller than the Exchange Houses, older in spirit, and on the frontier often the thing that actually keeps people alive. And now and then a world pays out. When a frontier settlement clears its founding debt it holds a Clearing Day: the old ledgers are read aloud one last time and struck through, and congratulations arrive down the relays for weeks. It happens rarely. It is remembered for generations, and every indebted world knows the name of the last one that managed it.
+The Embargo of the Freeholds left the outer worlds with industries of their own, and some Freehold
+workshops now export tools the core buys for their reliability. Mutual Aid Societies and station
+cooperatives maintain shared stores, favour-ledgers and no-interest lending. They can spread a loss,
+finance a departure or help a workshop escape a supply contract; they also argue over reserves and
+whether a new member should receive support before an older obligation is met.
+
+When a frontier settlement clears its founding debt it holds a Clearing Day: the old ledgers are
+read aloud one last time and struck through, and congratulations arrive down the relays for weeks.
+It happens rarely. It is remembered for generations, and every indebted world knows the name of the
+last one that managed it.
 
 ## Canon facts
 
-1. **Mass is expensive, information is cheap; the settled worlds run on trade, but that trade is slow, costly, and shaped by the physics of distance.**
-2. **The core has; the frontier needs; the stations mediate, and the Betweeners move in the gaps.**
-3. **Debt is the currency of the frontier — promises made across the void, compounding in the silence between worlds.**
-4. **Every gram that moves between worlds must be accelerated, decelerated, shielded, and sustained, creating a hierarchy of value where information is cheap and mass is expensive.**
-5. **Air, water, and food form the base of the economy: the core exports food to the stations, the stations export manufactured goods, and the frontier imports almost everything at prices that keep it indebted.**
-6. **Fusion fuel is cheap and abundant, but the reactors and drives that move a ship are scarce — held by Drive Cartels, Reactor Syndicates, and Independent Fitters — so control of the machines is control of movement and life.**
-7. **The settled worlds lack a single currency; the core's Standard Credit is closest to universal, while the frontier runs on station scrip, corporate chits, barter, and informal accounting.**
-8. **Debt binds the economy across distance: frontier stations pay core manufacturers with promises that mature when goods arrive, breeding negotiation, restructuring, and political pressure.**
-9. **Exchange Houses mediate between currencies and debts, charging fees that are another tax on distance, the largest of them a shared memory of obligation across the worlds.**
-10. **Interworld trade is mostly necessities moving in scheduled convoys, with luxuries and knowledge commanding premium prices for their authenticity and verification.**
-11. **Merchant vessels operate as mobile investments with crews on profit shares, while salvage and piracy are the speculative and extractive shadows of legitimate trade.**
-12. **The economic map is a hierarchy of dependence: the core controls institutions and sets terms, the frontier stays indebted and resentful, and the stations mediate the tensions where populations mix.**
-13. **The Children of the Signal take no wage for keeping the relays; they are sustained by gift-tithes from the stations and worlds whose lifeline they maintain — an arrangement older than the Standard Credit, honoured because everyone knows what fails if it lapses.**
-14. **A second, quieter economy runs beneath the formal one — Mutual Aid Societies and station cooperatives with shared stores, favour-ledgers, and no-interest lending; smaller than the Exchange Houses, older in spirit, and on the frontier often what actually keeps people alive.**
-15. **When a frontier world clears its founding debt it holds a Clearing Day — the ledgers read aloud one last time and struck through, congratulations arriving down the relays for weeks; it happens rarely and is remembered for generations.**
+1. **Interworld freight costs propulsion, ship capacity and passage time; information can travel
+    much faster, but verification, rights to use a design and the means to manufacture from it
+    can remain costly.** {#fact:economy-001}
+    <!-- canon: {"supersedes": ["fact:economy-004"]} -->
+2. **Core finance, frequent shipping and specialised works give central institutions bargaining
+    power; frontier worlds vary in resources, production and debt, and some industrial stations
+    rival planetary economies.** {#fact:economy-002}
+    <!-- canon: {"supersedes": ["fact:economy-012"]} -->
+3. **Debt is the currency of the frontier — promises made across the void, compounding in the silence between worlds.** {#fact:economy-003}
+    <!-- canon: {"status": "retired"} -->
+4. **Every gram that moves between worlds must be accelerated, decelerated, shielded, and sustained, creating a hierarchy of value where information is cheap and mass is expensive.** {#fact:economy-004}
+    <!-- canon: {"status": "retired"} -->
+5. **Automated farms, recycling works and factories supply much ordinary consumption locally;
+    stations grow food as well as importing it, while demand for specialised goods and
+    agricultural surpluses sustains interworld trade.** {#fact:economy-005}
+6. **Fusion feedstock is abundant, but useful power and passage require prepared fuel, machinery
+    and service capacity; Drive Cartels and Reactor Syndicates control major supply
+    arrangements, while Independent Fitters use advanced fabrication and substitutions outside
+    them.** {#fact:economy-006}
+7. **The settled worlds have no universal currency; Standard Credits are accepted at most ports,
+    while local notes, station scrip, corporate chits and informal obligations have different
+    reach and exchange costs.** {#fact:economy-007}
+8. **Frontier settlements can finance equipment against future production or port receipts;
+    refinancing may extend repayment while conceding income or supplier choice, and settlement
+    founding debt is not automatically a personal loan owed by each child.** {#fact:economy-008}
+    <!-- canon: {"supersedes": ["fact:economy-003"]} -->
+9. **Exchange Houses convert currencies and underwrite distant obligations using acknowledged
+    records, reserves and collateral; fees and restricted credit reflect delayed settlement and
+    insolvency risk, and a valid restitution claim does not guarantee immediate repayment.** {#fact:economy-009}
+10. **Necessities fill much interworld freight; imported fruit, original textiles and
+    instruments also carry transport and provenance premiums, while received scores or texts can
+    be copied and performed locally.** {#fact:economy-010}
+11. **Merchant crews often receive voyage shares calculated after agreed expenses; disputed
+    charges for a refit can reduce their payment even when the carried cargo sells.** {#fact:economy-011}
+12. **The economic map is a hierarchy of dependence: the core controls institutions and sets terms, the frontier stays indebted and resentful, and the stations mediate the tensions where populations mix.** {#fact:economy-012}
+    <!-- canon: {"status": "retired"} -->
+13. **The Children of the Signal take no wage for keeping the relays; they are sustained by gift-tithes from the stations and worlds whose lifeline they maintain — an arrangement older than the Standard Credit, honoured because everyone knows what fails if it lapses.** {#fact:economy-013}
+14. **Mutual Aid Societies and station cooperatives provide shared stores, favour-ledgers and
+    no-interest lending; members dispute how much to hold in reserve and how to divide support
+    among competing needs.** {#fact:economy-014}
+15. **When a frontier world clears its founding debt it holds a Clearing Day — the ledgers read aloud one last time and struck through, congratulations arriving down the relays for weeks; it happens rarely and is remembered for generations.** {#fact:economy-015}
+16. **Automated production can support shorter rosters, common services, cheaper goods or
+    distributions to owners; cooperative members and private owners hold different powers to
+    choose where its surplus goes.** {#fact:economy-automation-ownership}
+17. **Dock employment can pay regular wages or shifts around arrivals; cooperative distributions
+    and merchant voyage shares follow their own agreements rather than a universal pay scale.** {#fact:economy-pay-arrangements}
+18. **Homes may be owned, rented, allocated by a cooperative or tied to a service post; a
+    corporate employer controlling wages and accommodation can put a household under pressure
+    when employment or rent is disputed.** {#fact:economy-housing-tenure}
+19. **The Right to Breathe protects basic sustenance independently of employment, while local
+    rules determine housing notice, reassignment and temporary accommodation; it does not
+    guarantee a particular room or district.** {#fact:economy-housing-and-rights}
+20. **Many production patterns circulate freely and others require fees or permission; receiving
+    a design does not supply a rare feedstock, specialised apparatus or the right to use a
+    licensed pattern.** {#fact:economy-patterns-and-production}

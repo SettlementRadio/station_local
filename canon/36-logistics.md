@@ -23,6 +23,12 @@ the whole journey. The route is held together by marks, manifests and handovers:
 say where the box came from, where it is meant to go and who accepted responsibility at the last
 port.
 
+Much of the handling is automated. Port machines read seals, sort compatible loads and move them
+through controlled stores; ship systems track restraints and cargo conditions during passage.
+People supervise responsibility, resolve disputed contents and manage loads or failures outside the
+available equipment's range. Small ports use capable lifting and sorting machines too, though a
+single unavailable fixture or an unusual load may call in most of the settlement.
+
 Freight therefore moves in pulses. A port can be quiet enough for children to play beside the
 sealed freight hall, then suddenly short of berths, lifting gear and rested workers when a route
 opens and several ships arrive together. Local shops adjust their work around those pulses.
@@ -106,9 +112,10 @@ erase payment. It only means an essential crate is not left behind a hall of fur
 or private orders while people wait for it.
 
 On a small station the First Lift draws workers from outside the dock roster. Teachers, cooks and
-off-shift technicians move sealed loads under the loadmaster's direction, then return to their own
-work. The arriving crew is fed before the ordinary unloading begins. Ports disagree about almost
-everything else, but making a tired carrier argue for a meal is considered evidence of bad management.
+off-shift technicians check and direct sealed loads with the port's handling machines, then return
+to their own work. The arriving crew is fed before the ordinary unloading begins. Ports disagree
+about almost everything else, but making a tired carrier argue for a meal is considered evidence of
+bad management.
 
 ### The Last Tonne Board {#last-tonne-board}
 
@@ -117,6 +124,13 @@ exceeds the ship's safe load. It is a public port meeting, usually brief and occ
 A replacement pump may be weighed against school materials, a cooperative's tools against a trader's
 paid booking, a passenger's household goods against stock for a repair bay. The Board cannot make
 the capacity larger. Its job is to state whose plan must wait and why.
+
+A recorded reason does not repay the person displaced. A small workshop can miss the sale that
+would have covered its wages while a larger supplier can wait for another sailing. A clinic may
+need the same temperature-controlled space as a grower's perishable crop. Local booking terms decide
+whether a displaced customer gets a refund, compensation or a place in a later queue; there is no
+common promise that the next ship will have room. A board member with an interest in a cargo can
+be challenged, but on a small port an experienced replacement may have interests of their own.
 
 Every port develops complaints about its Board. Concordance is accused of producing more paper than
 cargo. Forge is accused of favouring anything made of metal. Far Reach is accused of putting relay
@@ -165,11 +179,12 @@ through the closed season; some cargo is already late by every promise attached 
 workers mark the last cleared load by knocking ice from their boots against the freight-hall door.
 The door is dented, replacing it is always proposed, and the proposal never survives the next thaw.
 
-At Far Reach, a supply arrival recruits almost the whole station. There are too few permanent dock
-hands to unload quickly otherwise, and every incoming ship also carries outgoing recyclables,
-repairs and people whose next journey begins there. The canteen serves continuously until the hold
-is cleared. Children are kept behind the marked line and given the job of counting containers,
-which produces several totals and no figure the loadmaster is willing to sign.
+At Far Reach, a supply arrival recruits almost the whole station to work with its handling machines.
+There are too few permanent dock hands to check handovers and manage an arrival quickly otherwise,
+and every incoming ship also carries outgoing recyclables, repairs and people whose next journey
+begins there. The canteen serves continuously until the hold is cleared. Children are kept behind
+the marked line and given the job of counting containers, which produces several totals and no
+figure the loadmaster is willing to sign.
 
 The arrival matters even when nothing goes wrong. A new mug in the galley, a replacement boot in
 the right size, a message carried physically because it mattered enough to put in a Home Crate:
@@ -179,26 +194,33 @@ waiting turns inconvenience into harm.
 ## Canon facts
 
 1. **Most interworld freight changes ships at hub ports, following orbital route windows rather
-   than a direct line from origin to destination.**
+   than a direct line from origin to destination.** {#fact:logistics-001}
 2. **The Forward Manifest is sent by relay ahead of a ship so the receiving port can reserve a
-   berth, crew and storage, but the loadmaster checks every version against what crosses the hatch.**
+   berth, crew and storage, but the loadmaster checks every version against what crosses the hatch.** {#fact:logistics-002}
 3. **A missed freight connection delays more than one crate: later ships lose cargo, repair crews
-   wait for parts, dock shifts change and ration plans tighten.**
+   wait for parts, dock shifts change and ration plans tighten.** {#fact:logistics-003}
 4. **Convoys gather unlike ships around the same route window and share navigation reports, repair
-   skill and mutual assistance for the duration of the crossing.**
+   skill and mutual assistance for the duration of the crossing.** {#fact:logistics-004}
 5. **The Common Hold is cargo capacity reserved across a convoy for shared spares, rescue supplies
-   and loads displaced from a vessel that can no longer carry them safely.**
+   and loads displaced from a vessel that can no longer carry them safely.** {#fact:logistics-005}
 6. **Burn day is the turnover point of a long crossing; freight crews inspect the load around the
-   burn, then eat together and sing lane-rock once the ship is steady.**
+   burn, then eat together and sing lane-rock once the ship is steady.** {#fact:logistics-006}
 7. **The First Lift unloads survival-critical cargo before an arrival's ordinary freight, and the
-   arriving crew is fed before routine unloading begins.**
+   arriving crew is fed before routine unloading begins.** {#fact:logistics-007}
 8. **The Last Tonne Board is a public port meeting that assigns the final contested outbound
-   capacity and records whose cargo must wait and why.**
+   capacity and records whose cargo must wait and why.** {#fact:logistics-008}
 9. **The Home Crate is each working crew member's small personal freight allowance for gifts,
-   repairs, durable food and physical letters; crews trade its limited space among themselves.**
+   repairs, durable food and physical letters; crews trade its limited space among themselves.** {#fact:logistics-009}
 10. **Forge-bound crews call their loads of worn machinery, recoverable alloy and failed tools
-    return iron; Forge sorts it for repair, study, salvage or remelting.**
+    return iron; Forge sorts it for repair, study, salvage or remelting.** {#fact:logistics-010}
 11. **The Cold Harbor Thaw Turn moves cargo stored through the long night to the orbital port when
-    the sea opens, bringing outward loads, waiting passengers and disputed manifests together.**
+    the sea opens, bringing outward loads, waiting passengers and disputed manifests together.** {#fact:logistics-011}
 12. **A supply arrival at Far Reach recruits most of the station to unload, with the canteen kept
-    open and children counting containers from behind the marked line.**
+    open and children counting containers from behind the marked line.** {#fact:logistics-012}
+13. **Port machines sort and move compatible cargo while ship systems monitor restraints and
+    storage conditions; people handle disputed responsibility, unusual loads and work beyond the
+    available apparatus.** {#fact:logistics-automated-handling}
+14. **A Last Tonne Board decision can displace a paid booking; local terms determine refunds,
+    compensation or later priority, and neither the decision nor a recorded reason guarantees
+    room on the next ship.** {#fact:logistics-displaced-bookings}
+    <!-- canon: {"refs": ["last-tonne-board"]} -->

@@ -155,38 +155,38 @@ missed the point.
 
 1. **All settled dress descends from workwear — clothes are equipment first — and a world's look is
    readable from its work and weather; you can place a stranger to within a few worlds by their
-   boots.**
+   boots.** {#fact:style-001}
 2. **With display of excess held vulgar, distinction lives in detail — collars, closures,
-   stitching, the provenance of a patch — a quiet language fluent everywhere and showy nowhere.**
+   stitching, the provenance of a patch — a quiet language fluent everywhere and showy nowhere.** {#fact:style-002}
 3. **Cloth is dear, so garments serve for decades and mending is done openly — contrast thread,
    deliberate patches, repairs displayed rather than hidden — and "worn well" is a real
-   compliment.**
+   compliment.** {#fact:style-003}
 4. **Every world's cloth names its origin — fibre from what it can grow or culture, dye from local
-   chemistry, a palette that is nearly geology — so a trained eye reads a bolt like a manifest.**
+   chemistry, a palette that is nearly geology — so a trained eye reads a bolt like a manifest.** {#fact:style-004}
 5. **A length of home-world textile is the classic settled heirloom — re-cut and re-sewn across
-   generations, never discarded — standing in for a world the family may no longer remember.**
+   generations, never discarded — standing in for a world the family may no longer remember.** {#fact:style-005}
 6. **Fashion arrives everywhere twice — first as news on the broadcast tier, then as freight months
    later — and by then local tailors have built their own version from the description; both keep
-   the name, and who wore it first is argued with pleasure.**
+   the name, and who wore it first is argued with pleasure.** {#fact:style-006}
 7. **Nearly everyone keeps one good garment — the arrival coat — worn for arrivals, departures,
    weddings, and the Sending of the Dead: the settled worlds dress up exactly when someone crosses
-   a threshold.**
+   a threshold.** {#fact:style-007}
 8. **Festival dress is light-work: Lumen garments carry lamplight thread and polished closures,
-   made to be seen by lamplight in the year's warmest dark.**
+   made to be seen by lamplight in the year's warmest dark.** {#fact:style-008}
 9. **At an Unpicking Table, a garment beyond repair is dismantled into patch cloth, binding,
    stuffing, rags, closures, cord, labels, and reusable thread; bent fasteners go into a jar because
-   someone always insists they can be straightened.**
+   someone always insists they can be straightened.** {#fact:style-009}
 10. **A witness seam is a short run of old stitching kept when cloth moves to a new garment; a
-    tailor asks before removing one because it may preserve a previous wearer's repair.**
+    tailor asks before removing one because it may preserve a previous wearer's repair.** {#fact:style-010}
 11. **A Growing Rail passes children's clothes between households, using deep hems and replaceable
     panels to extend their service; each wearer adds a name or household mark inside the collar and
-    leaves the earlier marks in place.**
+    leaves the earlier marks in place.** {#fact:style-011}
 12. **A station work uniform's outer shell belongs to the post and is refitted for each wearer;
     replaceable tabs show the current role, while an inside strip records earlier wearers and major
-    repairs.**
+    repairs.** {#fact:style-012}
 13. **A Dye Ladder stretches one shared dye bath from pale cloth to progressively darker loads;
     households book a rung rather than an exact shade, and the sample strip is not a colour
-    guarantee.**
+    guarantee.** {#fact:style-013}
 14. **The Two-World Sleeve rebuilds one damaged sleeve from contrasting strips. Forge puts the
     piecing on the tool arm, Halcyon puts it on the bracing arm, and both say the other settlement
-    misunderstood the original relay description.**
+    misunderstood the original relay description.** {#fact:style-014}

@@ -39,6 +39,23 @@ appear in both under the same name, every reference has to resolve, and a track 
 whole take or none of one. Red here almost always means one thing: the wiki changed and
 `make music-catalogue` was not re-run. No audio is read, so this works on a fresh clone and in CI.
 
+### `make canon-lint`
+
+Reads the canon without modifying it. Checks the two allowed core inputs, exclusion of authoring
+guides, frontmatter, numbered fact sections, permanent fact IDs, separate subject anchors,
+explicit references and retirement/supersession links. Reports file and line diagnostics and
+exits nonzero if any issue remains. `JSON=1` emits the parsed sources and diagnostics as JSON.
+
+Needs no `.env`, external volume, model or database. `make check` tests the checker; this command
+checks the actual content. An existing content gap can therefore keep this command red while
+`make check` passes. At the initial identity migration, `51-observances.md` still lacks its fact
+list; it is reported until the observance revision supplies it.
+
+This is a bounded source check, not the planned seven-pass `canon-check`: it does not detect
+natural-language contradictions, resolve every name against music/world records, judge writing,
+screen originality, check the timeline, create summaries, retrieve facts or sync a database.
+`canon/README.md` specifies the authoring format and the remaining runtime requirements.
+
 ### `make doctor`
 
 Says whether this machine can run the station: configuration loaded, the external volume mounted,

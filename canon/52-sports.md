@@ -58,18 +58,18 @@ The Games are held each fourth year, hosted by a different world in turn, and ho
 
 ## Canon facts
 
-1. **Hollowball is the stations' own sport — five a side in the weightless hollow of a rotation hub, every station's court a different shape, so the home advantage is architectural.**
-2. **The racing circuits come in three kinds: atmospheric racing through real weather (Meridian's league is the famous one), ice racing on Cold Harbor's frozen sea, and orbital sprints between stations.**
-3. **Racing pilots take call-names in the frontier manner — short, functional, earned — and a pilot's call-name outlives their career.**
-4. **A season is a ledger, not a calendar: fixtures agreed by relay months ahead, played under local skies, results crossing on the broadcast tier while records stay provisional until ratified weeks later by the standing records committee.**
-5. **Teams carry their settlement's name and a working emblem — a tool, a weather, a trade — so a fixture list reads like a map of who the worlds are.**
-6. **Most sport is amateur — shift leagues, children's leagues, the crowded gymnasium after work — and the wagering is small, constant, and run on honour ledgers no settlement dares welch on.**
-7. **Hosting the Inter-Settlement Games rotates world to world and is an honour a world prepares a decade for; athletes travel months to compete, honoured for the crossing as much as the winning.**
-8. **The Games open with the Reading of the Absent — the names of the settlements too far, too poor, or too newly founded to send anyone, read aloud so the Games begin by remembering who is missing.**
-9. **The station's sports desk stitches the scattered fixtures into one running season, naming the lag with pride rather than apology — a race call is a retelling, and the desk says so.**
-10. **Hollowball clubs compete in Route Leagues defined by viable transport loops; every club meets the others on its loop at home and away when berth windows permit, and membership changes only after a route proves dependable.**
-11. **A visiting club plays a Port Series — a block of fixtures against the host and any route rivals whose passages can meet — while the squad sleeps in borrowed rooms and is served first at the host canteen.**
-12. **The Filter Cup is the standing rivalry between the Far Reach Beacons and the Breathe Easy Scrubbers, played whenever they meet; its welded air-filter trophy changes hands on that match even when the fixture also counts in a league.**
-13. **Every official league table is a Split Table with reported and ratified tallies side by side; revisions remain visible, and the sports desk explains any movement between the columns.**
-14. **Racing keeps pilot standings and a Bay Table for registered maintenance crews; the same finishes feed both, but crew points stay with the bay when a pilot transfers.**
-15. **Each established settlement's Shift Shield is an open local tournament entered by work rota rather than club, with the trophy kept at the winning workplace until the next tournament.**
+1. **Hollowball is the stations' own sport — five a side in the weightless hollow of a rotation hub, every station's court a different shape, so the home advantage is architectural.** {#fact:sports-001}
+2. **The racing circuits come in three kinds: atmospheric racing through real weather (Meridian's league is the famous one), ice racing on Cold Harbor's frozen sea, and orbital sprints between stations.** {#fact:sports-002}
+3. **Racing pilots take call-names in the frontier manner — short, functional, earned — and a pilot's call-name outlives their career.** {#fact:sports-003}
+4. **A season is a ledger, not a calendar: fixtures agreed by relay months ahead, played under local skies, results crossing on the broadcast tier while records stay provisional until ratified weeks later by the standing records committee.** {#fact:sports-004}
+5. **Teams carry their settlement's name and a working emblem — a tool, a weather, a trade — so a fixture list reads like a map of who the worlds are.** {#fact:sports-005}
+6. **Most sport is amateur — shift leagues, children's leagues, the crowded gymnasium after work — and the wagering is small, constant, and run on honour ledgers no settlement dares welch on.** {#fact:sports-006}
+7. **Hosting the Inter-Settlement Games rotates world to world and is an honour a world prepares a decade for; athletes travel months to compete, honoured for the crossing as much as the winning.** {#fact:sports-007}
+8. **The Games open with the Reading of the Absent — the names of the settlements too far, too poor, or too newly founded to send anyone, read aloud so the Games begin by remembering who is missing.** {#fact:sports-008}
+9. **The station's sports desk stitches the scattered fixtures into one running season, naming the lag with pride rather than apology — a race call is a retelling, and the desk says so.** {#fact:sports-009}
+10. **Hollowball clubs compete in Route Leagues defined by viable transport loops; every club meets the others on its loop at home and away when berth windows permit, and membership changes only after a route proves dependable.** {#fact:sports-010}
+11. **A visiting club plays a Port Series — a block of fixtures against the host and any route rivals whose passages can meet — while the squad sleeps in borrowed rooms and is served first at the host canteen.** {#fact:sports-011}
+12. **The Filter Cup is the standing rivalry between the Far Reach Beacons and the Breathe Easy Scrubbers, played whenever they meet; its welded air-filter trophy changes hands on that match even when the fixture also counts in a league.** {#fact:sports-012}
+13. **Every official league table is a Split Table with reported and ratified tallies side by side; revisions remain visible, and the sports desk explains any movement between the columns.** {#fact:sports-013}
+14. **Racing keeps pilot standings and a Bay Table for registered maintenance crews; the same finishes feed both, but crew points stay with the bay when a pilot transfers.** {#fact:sports-014}
+15. **Each established settlement's Shift Shield is an open local tournament entered by work rota rather than club, with the trophy kept at the winning workplace until the next tournament.** {#fact:sports-015}

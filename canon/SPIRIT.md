@@ -6,7 +6,7 @@
 > page you write. Read it alongside [`README.md`](README.md) — the *format* rules.
 >
 > **This file is an internal brief — it is NOT world content.** It carries **no YAML frontmatter**
-> on purpose, so `canon-check` skips it (ARCHITECTURE §7); nothing here ever reaches the DJs. That's
+> on purpose and is explicitly excluded by name (README §1); nothing here is world knowledge. That's
 > what lets it name real authors freely — see §0.
 
 ---
@@ -55,9 +55,11 @@ The house tone (from `../core/STATION.md`): **cozy, intelligent, a little wry. N
 
 ## 2. "Good old sci-fi" — and explicitly NOT modern-AI futurism
 
-The setting is **classic starfaring SF**: a humanity scattered across many worlds, travel that takes
-weeks, radio as the thread across the dark, frontier-grown societies, deep time, and the sublime
-cosmos. It is the *future*, but imagined with a **golden-age / new-wave** sensibility.
+The setting is **classic starfaring SF**: humanity across the planets, moons and habitats of a
+compact stellar family, with weeks and months of ordinary passage and radio across the dark.
+Earth lies beyond those local roads. Human settlement has roughly six centuries of history;
+the deep time belongs to the cosmos around it. Mature cities, frontier societies and unfamiliar
+bodies share that setting. It is the future imagined with a **golden-age / new-wave** sensibility.
 
 **Keep the fiction free of contemporary AI anxiety.** Avoid:
 
@@ -68,8 +70,35 @@ cosmos. It is the *future*, but imagined with a **golden-age / new-wave** sensib
 
 If thinking machines appear at all, treat them the **mid-century way** — capable *tools* and the
 *ethics puzzles* they raise — not as the story's destiny. (This is already fixed in
-`25-other-minds.md`: machine minds are tools, not persons; humanity is, so far as it knows, alone.)
+`25-other-minds.md`: machine minds lack legal personhood; their consciousness remains an open
+question. No independent extraterrestrial civilisation has been confirmed.)
 The wonder here is **human** — distances, letters, lamps, the radio, the night sky.
+
+---
+
+## 2a. Six centuries of advancement
+
+The future must be visible in what people can do and in the lives they have made with it.
+The twentieth-century tradition supplies wonder, humane questions and bold extrapolation;
+it does not require engineering to remain at the level of any twentieth- or twenty-first-century
+laboratory. Planetary landscapes can be made, human lineages can become unfamiliar, and capable
+machines can free a household from work its ancestors could not escape.
+
+Write those achievements as ordinary to their inhabitants. A child's schoolyard can have an old
+airlock standing in open air; a traveller's clothes can assume a body the listener has never
+seen; a factory can mend itself while its workers are at a concert. Particulars make advancement
+felt without an exposition about how futuristic the world is.
+
+Keep the chosen distance premise and the consequences of living together. Advanced technology
+can create new choices, pleasures, dependencies and injustices. A limit needs a reason within
+this fictional world. Present-day feasibility research may suggest questions, but it cannot
+veto an established future capability. Equally, six centuries of discovery is not permission
+to dissolve the premise with a convenient answer to every problem.
+
+Authoring reviews should check both directions: contradictions and arbitrary restrictions;
+careless fantasy and an overcautious future that has lost its possibilities. Scientific
+uncertainty inside the story stays attributed. Uncertainty about whether contemporary engineers
+could build the setting stays in working notes.
 
 ---
 
@@ -77,7 +106,7 @@ The wonder here is **human** — distances, letters, lamps, the radio, the night
 
 Our palette of influences. For each: **TAKE** (the transferable spirit) and **AVOID** (the concrete IP
 to never touch). Some of these authors are recent or living — cite them here as *influences only*;
-**none of their creations may appear in canon**, regardless.
+**none of their creations may appear in world content**, regardless.
 
 ### Golden age — rational wonder, big ideas, optimism
 
@@ -181,13 +210,12 @@ facts, cast sample lines, and anything that steers generation directly** in the 
 should carry: concrete, everyday, specific. When you write a card's sample lines, you are writing
 the show.
 
-**Why this is a canon rule and not a script rule.** Canon is what the world tick imitates, so a
-register fixed at the source is a register fixed everywhere; fixed downstream it has to be fixed
-again in every programme. That is why `canon-check` **pass 6** measures epigram density, banned
-abstractions and hedge rate **on canon itself**, and why a canon edit that pushes a domain's
-aphorism density above the ceiling blocks the push (ARCHITECTURE §7). The full register spec — the
-station bounds, the per-presenter speech profile, and the separate news register — is
-ARCHITECTURE §11a.
+**Why this is a canon rule and a generation rule.** Facts and summaries can influence both
+claims and style; rich cornerstone prose must not make every programme sound alike. Future
+register diagnostics should identify passages for review, preserving attributed uncertainty and
+the difference between prose and assertions. The current `make canon-lint` checks structure only;
+it neither grades writing nor certifies the station's voice. The full register design is
+ARCHITECTURE §11a. Quality remains a reading and listening judgement.
 
 ---
 
@@ -211,17 +239,23 @@ Notice what's gone: no "Three Laws", no "ansible", no named work — only the id
 **Do**
 - Channel a *strain*, then invent original names, terms, and details.
 - Keep **distance** and **connection** central; aim for **mature wonder**.
+- Give the six-century future concrete capabilities and substantial differences. Check that a
+  consistency repair has not removed advancement or strangeness without a creative reason.
 - Stay consistent with what's already fixed (`../core/STATION.md`, `../core/TIME.md`, and the canon files).
 - Follow the format ([`README.md`](README.md)) — frontmatter, one atomic fact per assertion,
-  a stable `#anchor` on anything the world will refer back to.
+  a permanent `{#fact:...}` on each assertion, with separate subject anchors and explicit links.
+- Preserve attribution in each retrievable assertion: belief, disputed memory and scientific
+  uncertainty do not become settled truth when separated from a heading or compressed.
 
 **Don't**
-- Name a real author, work, character, place, species, ship, institution, coined term, or quotable
-  line — *anywhere* in canon.
+- Borrow an author's names, creations, coined terms or quotable lines in world content. Earth,
+  established Solar System places and the music guide's Old System vocabulary are permitted;
+  these exceptions do not import real performers, works or franchises.
 - Reach for modern-AI tropes (§2), dystopia, or camp.
 - Hardcode a fixed year (the in-world year is always real year + 600).
 - Contradict the established premise.
 
 **Workflow:** read this brief → [`README.md`](README.md) (format) → write your prose and facts in
-the cornerstone files → run `make canon-check` (contradictions, link integrity, IP screen, register,
-timeline) → fix what it reports → `make canon-sync`.
+the cornerstone files → run `make canon-lint` → review the content and any remaining issues.
+The full `canon-check`, domain summaries, retrieval and `canon-sync` remain planned. A structural
+pass does not establish that the writing carries the tradition or the product's DNA.

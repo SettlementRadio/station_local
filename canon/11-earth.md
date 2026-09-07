@@ -11,8 +11,8 @@ supersedes: []
 > **Cornerstone file — Earth as record, inheritance and founding myth.** `10-history.md` holds the
 > long diaspora and `06-gazetteer.md` holds the inhabited Old System; this file covers what the
 > settlements remember of Earth, what the departure ships carried, what was lost, and how a living
-> world became an ancestral idea. Earth is the sole real-world exception allowed by the authoring
-> contract; no real nation, city, person, institution or work is named here. See `README.md` for
+> world became an ancestral idea. Earth and established Solar System geography are allowed by
+> the authoring contract; no real nation, city, person, institution or work is named here. See `README.md` for
 > the authoring conventions.
 
 ## The home that became a story
@@ -20,7 +20,8 @@ supersedes: []
 Earth is not lost. It remains inhabited in the Old System, governed by people who regard their
 world as a place to live rather than a shrine. Its weather still inconveniences commuters. Its
 buildings need repair. Its public arguments are current at home and old by the time they travel the
-long relay road to the settlements. The distance is so great, however, that ordinary continued life
+interstellar road to the settlements. Even a direct signal is years old when received, while
+ships and their physical archives take much longer. Ordinary continued life
 does little to weaken the ancestral Earth carried in settlement culture.
 
 For most people in the settled worlds, Earth is a set of first facts: the world where humanity
@@ -159,10 +160,15 @@ Archivist's Conclave corrects claims when evidence matters and leaves harmless f
 Not every inherited error needs a tribunal.
 
 New material still comes from the Old System. Music, reports, scholarship and personal messages
-arrive seasons late, proof that Earth and its neighbouring habitats did not freeze when the ships
-left. The old-system sessions are loved partly because their subjects are so
-familiar: work, rent, weather, relatives, somebody far away. A new recording can sound ancient in
-the settled worlds and entirely ordinary to the people who made it.
+arrive years after transmission, or after the much longer passage of a ship carrying them. A
+local import can be newly released here while describing a home-system season long past. The
+old-system sessions are loved partly because their subjects are familiar: work, rent, weather,
+relatives, somebody far away. A new recording can sound ancient in the settled worlds and have
+been entirely ordinary to the people who made it.
+
+Receivers distinguish the date a message describes, the date it was sent and the date it reached
+them. A ceremonial address from Earth is news of what Earth's people said then. It cannot be
+used as a reply to a question asked here last week.
 
 Travellers who have visited Earth are asked to adjudicate impossible questions. Is the sky really
 that wide? Does the sea have a smell? Which settlement keeps the truest old recipe? Most answer
@@ -173,27 +179,28 @@ scholarship.
 ## Canon facts
 
 1. **Earth remains inhabited and ordinary within the Old System; it is not counted among the
-   settled worlds and holds no ancestral authority over them.**
+   settled worlds and holds no ancestral authority over them.** {#fact:earth-001}
 2. **What settled children learn of Earth is half record and half founding myth: the physical blue
-   world is well documented, while memory turns it into an easier home than it ever was.**
+   world is well documented, while memory turns it into an easier home than it ever was.** {#fact:earth-002}
 3. **The Blue Lesson teaches Earth's physical facts in the Common Lessons and separates what records
-   establish, what a settlement believes and what no surviving source can answer.**
+   establish, what a settlement believes and what no surviving source can answer.** {#fact:earth-003}
 4. **The Carrying Lists are the incomplete surviving manifests of the departure ships, used to
-   trace tools, crops and cultural material without pretending there was one master cargo.**
+   trace tools, crops and cultural material without pretending there was one master cargo.** {#fact:earth-004}
 5. **Most settlement crops, working animals, garden plants and microbial cultures descend from
-   Earth stock adapted for other worlds, while native life is kept distinct by compact.**
+   Earth stock adapted for other worlds, while native life is kept distinct by compact.** {#fact:earth-005}
 6. **Earthwood is authenticated or traditionally held timber from Earth or the departure ships,
-   repeatedly recut into smaller objects; museums distinguish proven origin from family tradition.**
+   repeatedly recut into smaller objects; museums distinguish proven origin from family tradition.** {#fact:earth-006}
 7. **The Ordinary Box in the Concordance archives preserves household objects, schoolwork and
    domestic recordings with no famous owner; its best-known recording is an argument with a drawer
-   that will not close.**
+   that will not close.** {#fact:earth-007}
 8. **The Earth Weather Set in Settlement Radio's deep archive preserves rain, leaves, waves, insects
-   and a storm, but the locations and recordists were lost from the catalogue.**
+   and a storm, but the locations and recordists were lost from the catalogue.** {#fact:earth-008}
 9. **The Lost Index records Earth works and family histories known to have existed but no longer
-   preserved; later reconstructions remain labelled as new works.**
+   preserved; later reconstructions remain labelled as new works.** {#fact:earth-009}
 10. **Earth-derived customs include the shared day and year count, fossil words, old faiths and
-    recipes, but the settlements treat honest descent rather than unchanged form as authenticity.**
-11. **New music, reports and messages still arrive from the Old System, usually old by reception,
-    and remind the settlements that Earth continued after the diaspora.**
+    recipes, but the settlements treat honest descent rather than unchanged form as authenticity.** {#fact:earth-010}
+11. **New music, reports and messages continue to arrive from the Old System, but even direct
+    signals take years; the local reception or import-release date is distinct from when the
+    material was created at home.** {#fact:earth-011}
 12. **Travellers returning from Earth are commonly asked about oceans, weather and old customs, but
-    one visit gives them no special authority over a world that large and varied.**
+    one visit gives them no special authority over a world that large and varied.** {#fact:earth-012}

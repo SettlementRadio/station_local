@@ -107,31 +107,31 @@ The playlist is also an argument. By choosing certain songs and not others, the 
 
 ## Canon facts
 
-1. **Music in the settled worlds is cultural memory — each era and scene "sounds like" its time, shaped by the particular worlds that birthed it.**
-2. **Scenes diverge when worlds cannot hear each other in time: a song can begin under one sky and become beloved under another a season later, changed in the crossing.**
-3. **The station's playlist is a thread of shared listening across the dark — the same songs reaching scattered worlds within the lag, holding together an audience that may never meet.**
-4. **The Void Ballads of the outer stations are slow and spare, built around single voices and the drone of life-support machinery.**
-5. **The Core Harmonies of the dense core are layered and orchestral, the product of abundance and of musicians who can rehearse together without the lag.**
-6. **The Frontier Reels are fast, rhythmic, and danceable — music for hard work and harder celebration, playable on salvaged and improvised instruments.**
-7. **Instruments are shaped by what can be carried, made, and repaired: real wood and animal-derived materials are luxuries of the core, while the frontier works with engineered composites and substitutes.**
-8. **Forge is known for its resonance pipes — long alloy tubes that produce deep, organ-like tones, first built as signalling devices and later adapted for music.**
-9. **Some celebrated works were composed by collectives whose members never met in person, collaborating entirely by relay across the dark.**
-10. **Movements rise and fall: the Purists held that only acoustic instruments were legitimate, the Synthesists embraced electronic sound, and the Localists argued each world should grow its own musical language.**
-11. **Scenes preserved in isolation are sometimes "rediscovered" by the core generations later and celebrated as new — the Outer Revival was exactly this, a frontier style the core had simply never heard.**
-12. **The station's playlist is never random but curated — a claim about what matters and what the settled worlds should sound like, as much argument as entertainment.**
-13. **Lane-rock is the driving music of the freight crews — engine-rhythm anthems sung by whole crews, with "burn day" (the halfway turnover burn) as its great occasion.**
-14. **Pulse-dance grew from the Synthesist tradition on Meridian's storm coast — four-on-the-floor music for dancing indoors through the sealed storm season, joy made exactly where the world withholds it.**
-15. **The void-lounge is the core's late-club standard — slow, smoky songs for the deep hours after the last ferry, carried by relay to every night shift in the settled worlds.**
-16. **Relay-pop is the young bright form — harmony songs about love across the lag, sweethearts keeping a standing hour on the thread across weeks of distance.**
-17. **The old-system sessions are the records that arrive down the longest relay road, from Earth's home system where blues, rock, and the folk rounds never died — seasons late, old news at home and brand new on the settled worlds' air, the living kin of the Earth-roots tradition.**
-18. **Most listening is to current popular music — short, loud, cheerful records people put on to work, drink and dance to — and not to heritage.**
-19. **Lane-rock, Frontier Reels and old-system sessions carry more listening than any other forms, because they are short, direct and about ordinary things.**
-20. **Songs are about someone far off, money, weather, a shift that won't end, a fight or a night out; the distances of the settled worlds are the setting and never the subject.**
-21. **The Exodus is one of the great subjects for drama and is not a song subject — the settled worlds do not dance to their own founding.**
-22. **Recordings from beyond living memory do not survive; the deep past reaches listeners as repertoire — old tunes still sung and re-cut by whoever is working now — rather than as playable records.**
-23. **The Divergence, the consolidation era's flowering of a thousand isolated local scenes, is the era the settled worlds are still living in.**
-24. **Heritage listening is a real but minority taste; the arguments about lineage and legacy belong to enthusiasts, the late shows, and the listeners who write in.**
-25. **Requests reach the station by relay, days or weeks after the show that prompted them — no listener has ever spoken to the station live.**
-26. **Deck-talk is rhythmic spoken verse over salvage percussion — born on the station decks and in the Freehold workshops from drums built of tanks and stripped wire and from the habit of reading a ledger aloud so a whole room can hear it.**
-27. **Deck-talk is competitive: crews answer one another's verses, and the skill admired is carrying a long list furthest without dropping the beat.**
-28. **Deck-talk is the cheapest music to make — one voice and something to hit — competitive, admired and specific to the deck or workshop that made it; the core called it not-music for a generation and now signs the best local acts.**
+1. **Music in the settled worlds is cultural memory — each era and scene "sounds like" its time, shaped by the particular worlds that birthed it.** {#fact:music-001}
+2. **Scenes diverge when worlds cannot hear each other in time: a song can begin under one sky and become beloved under another a season later, changed in the crossing.** {#fact:music-002}
+3. **The station's playlist is a thread of shared listening across the dark — the same songs reaching scattered worlds within the lag, holding together an audience that may never meet.** {#fact:music-003}
+4. **The Void Ballads of the outer stations are slow and spare, built around single voices and the drone of life-support machinery.** {#fact:music-004}
+5. **The Core Harmonies of the dense core are layered and orchestral, the product of abundance and of musicians who can rehearse together without the lag.** {#fact:music-005}
+6. **The Frontier Reels are fast, rhythmic, and danceable — music for hard work and harder celebration, playable on salvaged and improvised instruments.** {#fact:music-006}
+7. **Instruments are shaped by what can be carried, made, and repaired: real wood and animal-derived materials are luxuries of the core, while the frontier works with engineered composites and substitutes.** {#fact:music-007}
+8. **Forge is known for its resonance pipes — long alloy tubes that produce deep, organ-like tones, first built as signalling devices and later adapted for music.** {#fact:music-008}
+9. **Some celebrated works were composed by collectives whose members never met in person, collaborating entirely by relay across the dark.** {#fact:music-009}
+10. **Movements rise and fall: the Purists held that only acoustic instruments were legitimate, the Synthesists embraced electronic sound, and the Localists argued each world should grow its own musical language.** {#fact:music-010}
+11. **Scenes preserved in isolation are sometimes "rediscovered" by the core generations later and celebrated as new — the Outer Revival was exactly this, a frontier style the core had simply never heard.** {#fact:music-011}
+12. **The station's playlist is never random but curated — a claim about what matters and what the settled worlds should sound like, as much argument as entertainment.** {#fact:music-012}
+13. **Lane-rock is the driving music of the freight crews — engine-rhythm anthems sung by whole crews, with "burn day" (the halfway turnover burn) as its great occasion.** {#fact:music-013}
+14. **Pulse-dance grew from the Synthesist tradition on Meridian's storm coast — four-on-the-floor music for dancing indoors through the sealed storm season, joy made exactly where the world withholds it.** {#fact:music-014}
+15. **The void-lounge is the core's late-club standard — slow, smoky songs for the deep hours after the last ferry, carried by relay to every night shift in the settled worlds.** {#fact:music-015}
+16. **Relay-pop is the young bright form — harmony songs about love across the lag, sweethearts keeping a standing hour on the thread across weeks of distance.** {#fact:music-016}
+17. **The old-system sessions are the records that arrive down the longest relay road, from Earth's home system where blues, rock, and the folk rounds never died — seasons late, old news at home and brand new on the settled worlds' air, the living kin of the Earth-roots tradition.** {#fact:music-017}
+18. **Most listening is to current popular music — short, loud, cheerful records people put on to work, drink and dance to — and not to heritage.** {#fact:music-018}
+19. **Lane-rock, Frontier Reels and old-system sessions carry more listening than any other forms, because they are short, direct and about ordinary things.** {#fact:music-019}
+20. **Songs are about someone far off, money, weather, a shift that won't end, a fight or a night out; the distances of the settled worlds are the setting and never the subject.** {#fact:music-020}
+21. **The Exodus is one of the great subjects for drama and is not a song subject — the settled worlds do not dance to their own founding.** {#fact:music-021}
+22. **Recordings from beyond living memory do not survive; the deep past reaches listeners as repertoire — old tunes still sung and re-cut by whoever is working now — rather than as playable records.** {#fact:music-022}
+23. **The Divergence, the consolidation era's flowering of a thousand isolated local scenes, is the era the settled worlds are still living in.** {#fact:music-023}
+24. **Heritage listening is a real but minority taste; the arguments about lineage and legacy belong to enthusiasts, the late shows, and the listeners who write in.** {#fact:music-024}
+25. **Requests reach the station by relay, days or weeks after the show that prompted them — no listener has ever spoken to the station live.** {#fact:music-025}
+26. **Deck-talk is rhythmic spoken verse over salvage percussion — born on the station decks and in the Freehold workshops from drums built of tanks and stripped wire and from the habit of reading a ledger aloud so a whole room can hear it.** {#fact:music-026}
+27. **Deck-talk is competitive: crews answer one another's verses, and the skill admired is carrying a long list furthest without dropping the beat.** {#fact:music-027}
+28. **Deck-talk is the cheapest music to make — one voice and something to hit — competitive, admired and specific to the deck or workshop that made it; the core called it not-music for a generation and now signs the best local acts.** {#fact:music-028}

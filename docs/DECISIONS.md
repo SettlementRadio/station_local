@@ -3372,3 +3372,129 @@ so at old-system's rate they come back near **4:29**, and at 1.00 seconds a word
 is no shorter lyric available: 288 is a hard floor and going under it is red. **The only lever left is
 §12 rule 10's number itself, and that is the operator's to move, not a card's.** Stated rather than
 compensated for, on D-096's precedent; M-36 and M-39 settle it.
+
+
+### D-107 · Canon foundations selected for the revision — 2026-09-06
+
+Pavel approved both recommended choices in CR-02 before source editing began. The connected
+settled worlds occupy a compact multiple-star system; Earth is an external interstellar origin.
+Local radio delays of hours/a day and passages of weeks/months remain, while Earth messages take
+years. The real-year-plus-600 offset remains; regional historical phases can overlap. Communication
+must distinguish propagation from capacity, priority and queues, preserving slow personal letters.
+
+The full New Year remembrance hour belongs to households/local observance. Settlement Radio keeps
+hourly news and its established programmes; the canon's one-hour station silence will be repaired.
+Earth and established Solar System place names are permitted, along with the music guide's Old
+System vocabulary. This does not admit real authors, performers, works or franchises to world
+content. Existing music identities and Hale's deliberate unplayability remain authoritative.
+These are accepted directions for CR-04/07, not claims that those world-text repairs are done.
+
+### D-108 · Explicit source identity before RAG ingestion — 2026-09-06
+
+CR-03 separates subject anchors from assertion keys. All 381 existing numbered entries receive
+explicit permanent `fact:` keys; the initial numeric suffix is an opaque name, never regenerated
+from a current list position. The 137 existing subject anchors remain. Optional JSON metadata
+links facts to subjects and records retirement/replacement. The Pairing Ledger's existing fact
+demonstrates several subject links. Unit fixtures cover one subject with several stable facts
+through edits, moves, reordering and rebuilding from source alone.
+
+The guides and architecture now agree on explicit content membership, attribution, invention
+authority, file versus fact supersession and the need for saved historical versions. Tier 0 reads
+only `core/STATION.md`, then `core/TIME.md`; commissioning briefs never enter world context. Prose
+can influence aired claims through summaries, so authoring text is removed from that input too.
+The founders' anonymity remains an active fact with its production clause removed. The entirely
+production-only celebrity entry is retained under its new key as retired: 381 entries, 380 active.
+
+`make canon-lint` is a new read-only deterministic source checker, separate from the full planned
+`canon-check`. It neither syncs nor performs model, database, summary, retrieval or broadcast
+validation, and adds no Git hooks. The existing missing observance fact list remains a visible
+source error pending CR-07. `make check` tests the checker; content completeness is a separate
+result. Twentieth-century SF remains the creative foundation, with rich prose, humane questions,
+material limits and original particulars; structural rules are not a prose-quality score.
+
+### D-109 · The connected worlds have one physical scale — 2026-09-06
+
+CR-04 implements D-107's compact stellar family. Concordance, Halcyon and Forge share one inner
+sun; Meridian and Ashfall's primary belong to the other; Cold Harbor lies around the more distant
+third. Ashfall remains a named inhabited world and is specified as a moon. Breathe Easy and Far
+Reach belong to the outward relay road. The arrangement fixes relative neighbourhoods and journey
+scales, not exact orbital elements or a validated habitable-zone simulation. Earth messages take
+years and voyages decades or more. Local phases overlap within the six-century setting; older
+Earth heritage and cosmic deep time are separate.
+
+Reserved common carriage explains the public programme, while capacity, connection windows and
+bounded urgent priority explain addressed traffic. Encryption is not a delay mechanism, nor
+beam width a range advantage. Source, receipt and broadcast times stay distinct. Medicine and
+research retain slow full exchanges while allowing small urgent requests and short corrections.
+Human variation combines inheritance, development and limited historical adaptations; routine
+adult redesign, universal healing and confirmed extraterrestrial contact remain absent. Legal
+non-personhood does not settle consciousness, and reputations do not assign whole populations
+one personality.
+
+The revision retains all prior fact keys and subject anchors, adds 21 facts, splits Meridian's
+eclipse detail into its own new assertion, and preserves the named customs and intentional
+mysteries. The full Second Address checkpoint excerpt changes only in its adjoining world-lost
+explanation: lower gravity no longer causes every heavy-worlder to fail. The custom itself stays.
+Authoring briefs retain the twentieth-century SF foundation and now state the same limits.
+
+These are source repairs. No runtime retrieval, knowledge-time filtering or summarisation is
+implemented here. The music catalogue's Old System delivery chronology and the observance fact
+list/schedule remain explicit CR-07 work; existing music identities, dates and audio are untouched.
+
+### D-110 · Six centuries of advancement remain available to canon — 2026-09-06
+
+Pavel clarified that the station's real-time-plus-six-centuries world must not be capped by
+present-day engineering, and authorised correcting CR-04's overrestriction. This supersedes
+D-109's narrow treatment of greening and adaptation, while retaining its geography, historical
+ordering and communication rules. Planetary greening can transform atmospheres and climates;
+engineered human variation is substantial and continues through inheritance and adult treatments;
+machines maintain other machines; responsive materials and patient-grown organs are established
+capabilities. Particular costs, compatibility, recovery and access preserve consequences.
+The inherited exclusions of regrown lost limbs, reversed ageing and copied minds remain explicit
+setting choices, not predictions derived from contemporary science.
+
+Prose, active assertions, the core and authoring guides now distinguish future capability from
+chosen limits and from uncertainty inside the fiction. Present-day feasibility is not an
+admission test for world facts. The old greening restriction is retained as a retired assertion
+and explicitly replaced; earlier snapshots remain historical evidence. Contemporary validation
+caveats stay in the review record, with the prior overcautious editorial conclusion corrected.
+This is a source correction; no runtime retrieval or generated-summary pass is claimed.
+
+### D-111 · Institutions, material life and the limits of protection — 2026-09-07
+
+Pavel authorised CR-05 under the corrected six-century premise. Seven primary world files now
+connect faction motives, automated production, wages, housing, debt, freight priority, local justice,
+conflict and care to concrete interests and consequences. Advanced local fabrication and medicine
+remain available; scarcity may arise from resources, access, ownership, contracts or passage rather
+than a present-day technology ceiling. Compacts are rights and obligations with uneven local
+enforcement. The Council acquires no police, taxation or direct enforcement power. The Right to
+Leave does not guarantee free passage or override a separately grounded, locally reviewable safety
+or criminal hold; exile must provide a safe destination and bodily support rather than abandonment.
+Care can miss isolated people without making that isolation their fault. A bounded alignment in
+`50-daily-life.md` removes conflicting universals about manual maintenance, food scarcity, housing
+and compulsory reconciliation; its broader cultural revision remains CR-06.
+
+The War of the Three Stations gains authored particulars about disputed transfer/refuelling access
+and the treaty's separation of civilian use from final ownership claims. The individual stations
+remain unnamed, with no invented calendar date or tactical account. Existing customs, case outcomes,
+legendary identities and intentional uncertainty remain. Faction goals and household arrangements
+now have standalone assertions. Three overlapping economy assertions and two production-only crime
+assertions are retired; the blanket claim blaming isolated patients is retired and explicitly
+replaced. All prior keys and subject anchors remain, with 23 new entries and 421 active facts.
+Current guide counts are refreshed. These are source edits and manual editorial reviews; no runtime
+ingestion, summary, retrieval or broadcast validation is claimed.
+
+### D-112 · Four architecture rulings reinstated after CR-03 — 2026-09-07
+
+The CR-03 rewrite of `ARCHITECTURE.md` §7 correctly separated the implemented `canon-lint` from the
+planned `canon-check`, but in doing so it softened or deleted four existing rulings that nobody had
+asked to change: the summary-change push gate (`error`, not `warn`, released by
+`make canon-sync ACCEPT_SUMMARIES=1`), the aphorism-density ceiling as a blocking condition, the
+register check's reason for existing — canon is what the world tick imitates — and the explanation
+of why `fact_key` is not a hash of the text. The first three are the defences against exactly the
+register drift the CR-04 correction and the CR-05 review later found by hand; the fourth is the
+reasoning that stops a later change from undoing a rule it does not understand. All four are
+restored verbatim, with one addition kept from CR-03: a gate lives with its review mechanism, and
+until that mechanism exists no command claims to have run it. A rewrite that re-scopes a section
+must not quietly downgrade the rulings inside it; a weakened rule is its own decision and needs its
+own entry here.
