@@ -3603,3 +3603,34 @@ inherits it rather than rediscovering it. `make check` does not enforce it — t
 rule, and the source checker reads structure, not meaning.
 
 With this, CR-07's last open item is closed. CR-08 and CR-09 remain.
+
+### D-116 · The canon revision closes; runtime RAG validation does not — 2026-09-08
+
+CR-08 compared all 107 frozen evidence items for the thirty questions against the final source and
+CR-09 validated the whole revision. Both are read-only; neither changed canon.
+
+Nothing was lost. All 381 original assertion keys and all 137 subject anchors survive seven editing
+tasks, and no fact supporting a frozen question was lost. The corpus went from 381 entries to 463 —
+450 active, 13 retired and retained as history, none deleted. Eight of the nine protected passages
+are byte-verbatim; the ninth is verbatim as a custom, its adjoining world-lost paragraph changed in
+CR-04 for the biological reason finding F05 identified. The frozen question set and preservation
+definitions keep their original hashes; neither was redefined after seeing results.
+
+A whole-corpus sweep of every settled rule — no FTL, no live interworld conversation, no sub-hour
+interworld arrival, no silent station at midnight, Hale unplayable, no confirmed extraterrestrial
+contact, no millennia of settlement, no exact founding year — is clean. All 31 audit findings have
+an evidenced disposition. Two, F06 and F07, are **rejected after verification**: the audit misread
+the scope of the lost-recording rule and of the Hale ruling, and changing either would have damaged
+the canon. All six future-capability probes are answered by active assertions, not only by prose.
+
+`make check` is green — 173 tests, no skips — and now runs `canon-lint`, which is clean.
+
+What this does not establish. Real ingestion, hybrid retrieval and Recall@10/40, the seventeen
+domain summaries and their compression check, database version history, runtime knowledge-time
+filtering, prompt assembly and end-to-end tick/audio smoke tests are all **not run — implementation
+absent**. They remain requirements before the RAG system can be called validated, and source
+coverage is not a substitute. The seven-pass `canon-check` also remains planned; `canon-lint` is
+its deterministic source subset and says so wherever it is described.
+
+Nor does this decision say the canon is good. No pass here grades prose. Quality is judged by ear,
+by the operator, on `make sample`, and this revision built nothing to substitute for that.
