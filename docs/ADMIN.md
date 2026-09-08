@@ -20,8 +20,9 @@ Run it after a fresh clone, and after any change to `pyproject.toml` or `uv.lock
 
 ### `make check`
 
-Formatting, lint, types, the module-size rule and the unit tests. Model-free and fast. This is the
-gate: it also runs automatically before every `git push`.
+Formatting, lint, types, the module-size rule and the unit tests, followed by `station canon-lint`
+against the current source corpus. Model-free and fast. This is the gate: it also runs
+automatically before every `git push`.
 
 **It also counts the music wiki.** Every written genre in `music/wiki/` is checked against
 `music/plan.yaml` and `music/CONSTANTS.md`, and the failure names the genre and both numbers: a
@@ -46,10 +47,10 @@ guides, frontmatter, numbered fact sections, permanent fact IDs, separate subjec
 explicit references and retirement/supersession links. Reports file and line diagnostics and
 exits nonzero if any issue remains. `JSON=1` emits the parsed sources and diagnostics as JSON.
 
-Needs no `.env`, external volume, model or database. `make check` tests the checker; this command
-checks the actual content. An existing content gap can therefore keep this command red while
-`make check` passes. At the initial identity migration, `51-observances.md` still lacks its fact
-list; it is reported until the observance revision supplies it.
+Needs no `.env`, external volume, model or database. `make check` runs this same source check
+as its last step, after testing the checker itself. Any source issue now fails both commands.
+The observance fact list supplied in CR-07 closed the initial migration's last structural gap;
+that clean result was confirmed before the source check was added to the gate.
 
 This is a bounded source check, not the planned seven-pass `canon-check`: it does not detect
 natural-language contradictions, resolve every name against music/world records, judge writing,

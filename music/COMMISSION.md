@@ -160,9 +160,22 @@ relay, burn day, the storm season, the last ferry — and never the subject.**
 > ones, it is right. If swapping them leaves nothing, the song was about the premise.
 
 The old-system sessions are the one place the past is genuinely present, and even there it is
-**current** — new records, made now, by people living now in Earth's home system, that took a season
-to arrive. Exciting because they are new and far away, not because they are old. **Never present
-them as archive.**
+**current** — records of the living music culture in Earth's home system, newly released here
+when their masters have crossed the interstellar signal road over years. Origin recording,
+transmission, receipt and local release are distinct dates. A season can describe a final local
+freight leg or local correspondence; it cannot describe the whole journey from Earth. Exciting
+because they are new and far away, not because they are old. **Never present them as archive.**
+
+The musical deep-past rule concerns the playable music library. It does not erase the Ordinary
+Box, Earth Weather Set or other established non-musical archives, and it does not set a technical
+ceiling on future data preservation. A composition, a surviving copy, a modern performance and
+an approved station holding remain separate. Preserve D-078's unplayable Hale and D-104's
+unplayable departure hymns. The first-generation wording on the held Earthlight recording is an
+unverified sleeve claim, not authenticated ancient audio. The following historical canon wording
+is retained here as the editorial rule it expresses: **The Exodus is one of the great subjects
+for drama and is not a song subject — the settled worlds do not dance to their own founding.**
+The existing “No song is about leaving Earth” rule above still governs authored song material;
+references to historical hymns do not open a playable-repertoire exception.
 
 ### Anchor years
 

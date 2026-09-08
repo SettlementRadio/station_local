@@ -50,7 +50,9 @@ Quiet one." Every region of the settled worlds is certain the relay was theirs.
 
 **Odessa Vail.** The composer of a single towering work — *Lanternlight*, the Core Harmony cycle written for the first Lumen Festival she lived to see — and, so far as the record shows, of almost nothing else. The mystery of the silence after is argued in every music programme: perfection reached, or nerve lost, or (the romantic version) a second cycle sent by relay toward a lover on the frontier and never received. When a work is finished and its maker stops, the worlds say the artist *went to the lanterns*.
 
-**Corin Hale, the Vigilkeeper.** A lifetime spent on one lonely relay outpost, emerging in old age with the *Station Cycles* — the void ballads that redefined what isolation could express, built around the actual drone of the outpost's life support, which Hale refused to have repaired because it had become the tonic note. Night-shift DJs across the settled worlds keep a Hale piece within reach the way other people keep a lamp.
+**Corin Hale, the Vigilkeeper.** A lifetime spent on one lonely relay outpost, emerging in old age with the *Station Cycles* — the void ballads that redefined what isolation could express, built around the actual drone of the outpost's life support, which Hale refused to have repaired because it had become the tonic note. Night-shift DJs across the settled worlds keep a personal Hale copy within reach the way other
+people keep a lamp. The Verrin Reach rota lets anybody copy the Cycles and nobody sell them.
+No station library holds them, and Settlement Radio cannot play them.
 
 **The Chorus of Nine.** The collective whose members never met — nine composers on nine worlds, collaborating entirely by relay across the dark, each movement crossing the lag to be answered a season later. Their names are known; the *order* of their contributions is not, and they refused to clarify it while they lived, saying the piece belonged to the distance. They are the standing proof that the lag can be a collaborator instead of an enemy.
 
@@ -82,7 +84,10 @@ Quiet one." Every region of the settled worlds is certain the relay was theirs.
     with almost no other surviving work. Stories of a second cycle sent to a frontier lover
     remain unverified; "went to the lanterns" describes an artist who finishes a work and
     stops.** {#fact:figures-009}
-10. **Corin Hale, the Vigilkeeper, spent a lifetime on one relay outpost and emerged with the Station Cycles — void ballads built around the outpost's life-support drone, which Hale refused to have repaired because it had become the tonic note.** {#fact:figures-010}
+10. **Corin Hale, the Vigilkeeper, spent a lifetime on one relay outpost and made the Station
+    Cycles around its life-support drone, which Hale refused to repair because it had become the
+    tonic note. The Cycles circulate as personal copies under a no-sale rule; no station library
+    holds them and Settlement Radio cannot play them.** {#fact:figures-010}
 11. **The Chorus of Nine collaborated by relay across nine worlds and never met. Their names are
     known, but the order of their contributions remains uncertain; they refused to settle that
     question while alive.** {#fact:figures-011}

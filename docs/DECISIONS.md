@@ -3528,3 +3528,50 @@ intact. These are authored source changes and manual reference-context reviews. 
 summaries, retrieval and broadcast generation remain unavailable for runtime validation. The
 observance fact list, Ashfall reception timing and music/sport interfaces remain CR-07; its
 canon-lint integration must wait until the content command is clean.
+
+## D-114 — CR-07 observances, sport and music boundaries; chronology review remains open
+
+2026-09-08. Agent-drafted within Pavel's closed CR-01–CR-09 authoring exception. Implements the
+accepted CR-07 handoff; D-107's midnight precedence and D-078's Hale ruling are unchanged.
+
+- All nine observances now have stable, explicitly linked facts. Ashfall is consistently a
+  volcanic moon; the station's memorial marks the reception hour of the final cut-off weather
+  report, hours after the eruption. Its minute of quiet is an item inside that hour's programme,
+  preserving hourly junctions. Founding Remembrance is local 00:00–01:00; the station carries its
+  00:00 bulletin, 00:04 Midnight Report, 00:32 Long Record and 01:00 summary. The Long Way Round
+  remains an associated composition without an automatic 01:00 playback promise. Advance Chorus
+  greetings and later-arriving midnight messages use the normal programme clock.
+- Hollowball has scoring, possession, match duration, tie and league points rules. Racing has
+  finishing, scoring and pilot/bay transfer rules. Reported and ratified results remain separate;
+  simultaneous distant fixtures are possible. The Filter Cup's rivalry and trophy are unchanged.
+  The Games' four traditional class names now identify venue classes whose records also require
+  measured conditions and permitted assistance. Body and equipment rules allow advanced prostheses
+  and distinct lineages; these are sporting choices, not a present-day engineering ceiling.
+- The overbroad claim that historical recordings cannot survive is narrowed to the station's
+  playable musical archive. The Ordinary Box and Earth Weather Set remain old non-musical
+  recordings. Personal Hale copies create no station holding. D-104's departure hymns remain
+  unplayable; the held Earthlight fragment's first-generation title remains an unverified claim.
+  `music-021` is retired unchanged as an authoring rule, with its full wording retained in
+  music/COMMISSION. The stronger existing prohibition on authored departure songs is untouched.
+- Old System masters sent by signal take years. A seasonal crate leg is local to the receiving
+  region. Imported `release_year` values mean local release; unimported layer-B titles retain
+  home-system publication years. No repertoire name, ID, release year, career date, lyric, take,
+  playability or audio changes. Verrin Reach and Ashlin Reach already agree with the music wiki.
+- **The individual Old System chronology is still unresolved.** Seven layer-A albums pair an
+  origin cut with local release in the next numbered year (al_098–al_104). Year-only labels do not
+  establish exact elapsed time and cannot certify a whole years-long route. al_098 also sings Nan
+  Sudell's 2622 departure and credits replacement drummer Orin Lask, who joined that year: moving
+  that recording earlier than 2622 would break both. Its 2624 local release leaves only a few years
+  for transmission even if its stated 2623 origin were moved. al_141's 2610 cut, new concertina
+  player that same spring and 2612 release similarly constrain a repair. al_140 and al_142 also
+  have two-year label gaps. al_102's 2622 request/2623 cut/2624 release needs both signal legs;
+  al_143's 2619 outward gift, 2621 cut, 2622 lost local crate and Earth replacement arriving by
+  2624 need a full ordering review. al_098's seasonal reply and al_142's one-year letter song
+  cannot be evidence of an interstellar round trip. CR-07 preserves these existing records while
+  surfacing the conflicts; it does not select a hidden Earth distance or bulk-redate them.
+  A specific authorial date/edition decision is still needed before these narratives can support
+  on-air chronology. The source check is not enforcement of this semantic restriction.
+- After the new facts made `make canon-lint` clean, its command was added as the last step of
+  `make check`. Existing pre-push `make check` now includes this deterministic source check.
+  Current command documentation is aligned. Every D-112 ruling and its reason remain unchanged;
+  the model-assisted review, summary gate and runtime RAG remain unimplemented.

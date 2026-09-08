@@ -2,10 +2,14 @@
 #
 # Two conventions this genre needs and no other genre has:
 #
-# 1. `release_year` is the year the importer put the record on sale in the settled worlds, never
-#    the year it was cut. Every record here was made in the home system and took a season to reach
-#    the road head, so the notes name the cut year as well. Both are facts a presenter can say, and
-#    the eight anchor years are issue years — which is what `make check` counts.
+# 1. For imported records, `release_year` is the local sale year, never the origin recording year.
+#    For layer-B records labelled `not imported`, it is the home-system publication year.
+#    Signal masters cross the interstellar road over years; physical interstellar freight takes
+#    much longer. A season may describe a final local freight leg. The eight anchors remain local
+#    issue years for layer A — which is what `make check` counts.
+#    CR-07/D-114 leaves specific origin-date and correspondence conflicts explicitly unresolved:
+#    do not use those narratives to infer a seasonal Earth journey or an exact Earth distance.
+#    Local releases, careers, lyrics and audio are preserved pending the individual date decisions.
 # 2. `session_players` is empty, and that is the finished state. CONSTANTS.md section 2's eight
 #    work in the settled worlds; every record in this file was cut on Mars, Titan, Europa or Earth
 #    by people who have never been out here (D-065). What carries the industry texture instead is
@@ -34,8 +38,10 @@ labels:
     founded_year: 2541
     genre: old-system-sessions
     note: >-
-      Two people and a rented press. The house licenses masters from home-system labels, waits a
-      season for the crate, and sells what it can out of one shipment a year. It has come close to
+      Two people and a rented press. The house licenses masters from home-system labels. Their
+      interstellar signal journey takes years; a further season can pass between road-head receipt
+      and the local crate reaching the press. The house sells what it can from one local shipment
+      a year. It has come close to
       closing twice, most recently in 2622 when a crate went astray between the road head and the
       press, and it survives on the strength of records it did not make.
 

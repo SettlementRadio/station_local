@@ -382,6 +382,21 @@ one: a talk archive hour costs ~42 speech-minutes to build, a music-led one ~6, 
 is the most expensive single thing the station has to make (§9, `DECISIONS.md` D-003).
 `music_sequence` is legal here and nowhere else.
 
+### Observances within the clock
+
+Founding Remembrance's full 00:00–01:00 hour belongs to households and local services (D-107).
+Settlement Radio keeps the 00:00 bulletin, 00:04 Midnight Report, 00:32 Long Record and 01:00
+summary on every day of the week. Remembrance items and the Relay Chorus use existing programmes;
+only greetings already received can enter a rundown. The Long Way Round is an associated
+composition, with no automatic 01:00 playback or approved asset implied by the custom.
+
+The Ashfall Minute marks the station's receipt of the final signal, hours after the eruption.
+Its minute of quiet and cut-off weather report form a planned item within a programme in the
+commemorated reception hour; they do not replace a junction. Other local silences and remote
+relay outages likewise do not suspend the originating station's clock. Eclipse feeds and
+observance reports retain their source and receipt times. Presenters do not choose an unscheduled
+substitution. Any future clock exception needs its own explicit scheduling decision.
+
 ### Weekend overrides
 
 Twelve slots differ. Everything not listed is identical to Monday–Friday.

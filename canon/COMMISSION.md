@@ -28,7 +28,7 @@ active facts and `45-conflict.md` has 25; `41-crime.md` has 18 numbered entries,
 `36-logistics.md` has 14 active facts. These are file counts, not domain totals. Further work should
 answer specific missing questions and supply distinct useful particulars; a fact count does not
 prove variety. The 12-per-domain retrieval cap limits a context, not the amount or quality a domain
-needs. `51-observances.md` has prose but still needs its fact list.
+needs. `51-observances.md` now has twelve facts covering its nine observances.
 
 **Format:** extend existing files where appropriate. Keep every existing fact key through edits
 and reordering; give each new assertion its own permanent key. Match the file's wrapping, roughly

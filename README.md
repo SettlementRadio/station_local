@@ -56,7 +56,7 @@ fine; `make doctor` says "absent" rather than failing.
 
 ```bash
 make help     # the targets that exist today
-make check    # ruff + mypy + module sizes + unit tests — the gate that must be green
+make check    # ruff + mypy + module sizes + unit tests + canon sources — the gate must be green
 make doctor   # configuration and system tools on this machine
 ```
 

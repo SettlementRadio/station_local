@@ -775,8 +775,9 @@ canon/70-music.md     ← cultural context; music/wiki and catalogue own reperto
 This read-only, deterministic command implements the source format and bounded link checks. It
 requires no model, database or runtime settings. `JSON=1` emits the parsed documents, core inputs,
 excluded paths and diagnostics. An issue gives a nonzero exit status; none are silently waived.
-It is separate from `make check`, whose unit tests exercise the parser and checker. No canon
-pre-commit/pre-push hook is installed by this task.
+`make check` runs it as its last step after the parser/checker unit tests. The existing pre-push
+hook therefore includes deterministic canon source validation. The separate pre-commit and
+model-assisted canon hooks described below remain planned.
 
 **Membership.** Exclude exactly the three canon guides by their root-relative names. They must
 omit frontmatter; every other Markdown file under `canon/` must have it. Missing headers fail.
@@ -2370,7 +2371,7 @@ reach for is speculation, and what you reach for in the first month *is* the bac
 
 ```
 make setup             install deps, hooks, check system tools
-make check             ruff + mypy + unit tests  (fast, model-free; the pre-push gate)
+make check             ruff + mypy + module sizes + unit tests + canon-lint (model-free; pre-push gate)
 make canon-lint         deterministic source structure and explicit links, no writes (available)
 make migrate           alembic upgrade head
 make canon-check       validation report, no writes
@@ -2945,7 +2946,7 @@ This kills more overnight jobs than any software bug.
 | Package manager | **uv** — `uv sync --frozen`, `uv.lock` committed |
 | Lint + format | **ruff** (both), configured in `pyproject.toml` |
 | Types | **mypy** — `strict` on `providers/`, `clock.py`, `*/store.py`, `retrieval/` |
-| Hooks | Current hooks: ruff, ruff-format, gitleaks, mypy-on-changed and the large-file guard on **pre-commit**; `make check` on **pre-push**. Canon hooks remain planned; `canon-lint` is manual (§7). **Never the test suite on commit** — slow hooks get bypassed |
+| Hooks | Current hooks: ruff, ruff-format, gitleaks, mypy-on-changed and the large-file guard on **pre-commit**; `make check` on **pre-push**. The last step of `make check` runs `canon-lint` (§7); the separate pre-commit/model-assisted canon hooks remain planned. **Never the test suite on commit** — slow hooks get bypassed |
 | System tools | Homebrew: `ffmpeg`, `liquidsoap`, `icecast`, `postgresql@16` — versions in README |
 | JS | **pnpm**, Node version in `.nvmrc` |
 | Migrations | **alembic**, forward-only |

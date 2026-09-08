@@ -28,7 +28,7 @@ setup:  ## install deps and hooks, check system tools
 		$(MAKE) --no-print-directory doctor; \
 	fi
 
-check:  ## ruff + mypy + module sizes + unit tests + the music wiki (fast, model-free; the pre-push gate)
+check:  ## ruff + mypy + module sizes + unit tests + music wiki + canon sources (fast, model-free; the pre-push gate)
 	uv run ruff format --check .
 	uv run ruff check .
 	uv run mypy
@@ -36,6 +36,7 @@ check:  ## ruff + mypy + module sizes + unit tests + the music wiki (fast, model
 		| awk '$$2 != "total" && $$1 > 400 {print "  " $$2 ": " $$1 " lines"}'); \
 	if [ -n "$$over" ]; then echo "§31: modules over 400 lines:"; echo "$$over"; exit 1; fi
 	uv run pytest tests/unit
+	uv run station canon-lint
 
 canon-lint:  ## check canon source identities, structure and explicit links (JSON=1 for parsed sources)
 	@uv run station canon-lint $(if $(filter 1,$(JSON)),--json,)

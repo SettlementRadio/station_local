@@ -77,9 +77,12 @@ spent extending the planting season. The grand view shown to visitors is one par
 
 ## Ashfall
 
-A volcanic world that wears its name honestly. Generations ago an eruption buried its largest settlement — the station had been broadcasting to them moments before, and the annual Ashfall Minute still marks the hour the signal died. Ashfall rebuilt smaller, further from the mountains, with districts linked by sheltered routes
-and separate refuges. The volcanic ground lies on a moon; its primary planet moves through the
-sky above the rebuilt town. Outsiders praise the residents' steadiness. Those who stayed include
+A volcanic moon that wears its name honestly. Generations ago an eruption buried its largest
+settlement. Its final weather report reached the station hours after the loss, cut off
+mid-sentence; the annual Ashfall Minute marks the hour that signal arrived and stopped at the
+station. Ashfall rebuilt smaller, further from the mountains, with districts linked by sheltered
+routes and separate refuges. Its primary planet moves through the sky above the rebuilt town.
+Outsiders praise the residents' steadiness. Those who stayed include
 people who love the place, people with obligations, and people who could not afford to leave.
 
 ## Far Reach and Breathe Easy
@@ -122,9 +125,9 @@ has heard. Neither outpost's exact distance or present crew can be inferred from
     settlements.** {#fact:gazetteer-003}
 4. **Forge is the industrial world — builder of hulls, reactors, and the settled worlds' heavy machinery, birthplace of the resonance pipes, watched by everyone because what Forge makes, everyone eventually depends on.** {#fact:gazetteer-004}
 5. **Halcyon is an old, comfortable, garden-rich core world, locally convinced it should have been the seat of the Council — a conviction the rest of the core finds endearing.** {#fact:gazetteer-005}
-6. **Ashfall is an inhabited volcanic moon in Meridian's stellar neighbourhood; it rebuilt smaller
-    after an eruption buried its largest settlement, and the Ashfall Minute marks the loss of its
-    signal.** {#fact:gazetteer-006}
+6. **Ashfall is an inhabited volcanic moon in Meridian's stellar neighbourhood. It rebuilt
+    smaller after an eruption buried its largest settlement; the Ashfall Minute marks the
+    station's reception hour of the final cut-off weather report, hours after the loss.** {#fact:gazetteer-006}
 7. **Far Reach is one of the last crewed stations before the dark zones; Breathe Easy is a frontier station named for a warning that became a joke that stuck — its air has been fine for generations.** {#fact:gazetteer-007}
 8. **ES-447 is an empty catalogued world at the far edge of the settled dark, known only because the instruments left there keep reporting — no settlement, no lights, only the listening equipment and the wind.** {#fact:gazetteer-008}
 9. **The inhabited Old System — Earth, Mars, Europa, Titan, the Belt and old Lagrange stations —

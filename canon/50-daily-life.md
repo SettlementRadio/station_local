@@ -150,7 +150,11 @@ Love takes the forms that space allows. Couples form and part, partnerships last
 
 The settled worlds play. Every station gymnasium doubles as a court, every rec hall has its leagues, and the games are old ones adapted to new physics — ball games reinvented for spun gravity, races run in whatever medium a world provides. Meridian keeps its atmospheric racing league, fliers threading the storm systems that make its coast famous. Cold Harbor races on ice through the long night, engines singing on the frozen sea. The stations hold zero-g tournaments in their hub spaces, a sport planet-dwellers find beautiful and unwatchable in equal measure. Most of it is amateur, played after shift, argued about at the evening meal; the professionals are few and beloved, and a settlement's team is part of its name.
 
-The great occasion is the Inter-Settlement Games, held each fourth year and hosted by a different world in turn. Because bodies differ, events run in gravity classes — heavy, standard, light, and spun — so a heavy-worlder lifter and a light-world flier can each be champion on their own terms; it is one of the few institutions where the branches of humanity meet as equals and enjoy it. The lag is part of the sport. Results cross the dark by relay, records are ratified weeks after they are set, and rival settlements celebrate victories that happened a month ago as if they were tonight. The station's sports desk stitches the scattered seasons into one: same rules, same finish line, different sky.
+The great occasion is the Inter-Settlement Games, held each fourth year and hosted by a different world in turn. Events use the traditional heavy, standard, light and spun venue classes, with records tied to
+measured conditions and permitted assistance. Entry divisions and adapted equipment let markedly
+different bodies compete; a heavy-world lifter and a light-world flier can each be champion on
+their own terms. Athletes meet across lineages, learn one another's movements and enjoy it,
+without every event being safe for every body. The lag is part of the sport. Results cross the dark by relay, records are ratified weeks after they are set, and rival settlements celebrate victories that happened a month ago as if they were tonight. The station's sports desk stitches the scattered seasons into one: same rules, same finish line, different sky.
 
 ## The small comforts
 
@@ -215,7 +219,9 @@ eating, sleeping, hoping, just like you.
 12. **Shared meals, familiar voices, helping hands and personal pleasures sustain ordinary
     social life across the settled worlds.** {#fact:daily-life-012}
 13. **The settlements play the same games under different skies — gym-court leagues everywhere, Meridian's atmospheric racing, Cold Harbor's ice circuits, the stations' zero-g tournaments — mostly amateur, argued about at the evening meal.** {#fact:daily-life-013}
-14. **The Inter-Settlement Games are held each fourth year on a different host world, with events run in gravity classes — heavy, standard, light, and spun — one of the few institutions where the branches of humanity meet as equals.** {#fact:daily-life-014}
+14. **The Inter-Settlement Games are held each fourth year on a different host world. Heavy,
+    standard, light and spun venue classes keep records by measured conditions and permitted
+    assistance; entry divisions and adapted equipment support athletes with different bodies.** {#fact:daily-life-014}
 15. **The lag is part of sport: results cross the dark by relay, records are ratified weeks after they are set, and settlements celebrate month-old victories as if they were tonight — the station's sports desk stitches the scattered seasons into one.** {#fact:daily-life-015}
 16. **Many settlements defend local dishes as part of civic identity, with competing versions
     inside the same world; visitors may be offered several rival introductions.** {#fact:daily-life-016}
