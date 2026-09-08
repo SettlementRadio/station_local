@@ -3529,10 +3529,10 @@ summaries, retrieval and broadcast generation remain unavailable for runtime val
 observance fact list, Ashfall reception timing and music/sport interfaces remain CR-07; its
 canon-lint integration must wait until the content command is clean.
 
-## D-114 — CR-07 observances, sport and music boundaries; chronology review remains open
+### D-114 · Observances, sport and music boundaries; chronology review remains open — 2026-09-08
 
-2026-09-08. Agent-drafted within Pavel's closed CR-01–CR-09 authoring exception. Implements the
-accepted CR-07 handoff; D-107's midnight precedence and D-078's Hale ruling are unchanged.
+Agent-drafted within Pavel's closed CR-01–CR-09 authoring exception. Implements the accepted CR-07
+handoff; D-107's midnight precedence and D-078's Hale ruling are unchanged.
 
 - All nine observances now have stable, explicitly linked facts. Ashfall is consistently a
   volcanic moon; the station's memorial marks the reception hour of the final cut-off weather
@@ -3575,3 +3575,31 @@ accepted CR-07 handoff; D-107's midnight precedence and D-078's Hale ruling are 
   `make check`. Existing pre-push `make check` now includes this deterministic source check.
   Current command documentation is aligned. Every D-112 ruling and its reason remain unchanged;
   the model-assisted review, summary gate and runtime RAG remain unimplemented.
+
+### D-115 · The Old System crossing has a two-year floor — 2026-09-08
+
+D-114 left the individual Old System chronology open because it needed an authorial choice, not a
+mechanical repair. Pavel chose to keep the Old System far and adjust the records rather than move
+the Old System closer or make its dates disputed in-world.
+
+The eight anchor years in `CONSTANTS.md` §1 are frozen, so no `release_year` could move; every
+repair is on the origin side. Four layer-A albums already crossed in two years (al_140–al_143);
+seven crossed in one (al_098–al_104) and now match them. The rule this settles: **a signal master
+takes at least two years to cross, an answered request needs that crossing twice, and physical
+freight takes longer again.** It is a floor, not a distance. The canon still fixes no Earth figure,
+and a later decision may put the road further out without contradicting anything written here.
+
+Three records needed more than a moved year. al_098's session moves to 2622, which keeps Nan
+Sudell's 2622 departure and Orin Lask's first record intact, and its framed reply now takes years
+each way rather than a season — the letter and the office wall survive, the season does not.
+al_102's request moves to 2618 so both legs fit before its locked 2624 issue. al_143's outward gift
+moves to 2616, and the Ninefoot Cut spend years rather than a season learning whose record they
+had. al_142 needed nothing: Aldis Merrow's arithmetic that a reply cannot reach the settled worlds
+in the same year as the letter it answers is more true under this floor, not less.
+
+No release year, anchor, album or song ID, band or member date, title, lyric, take, playability or
+audio file changed. The convention now lives in the genre file's own header so a later batch
+inherits it rather than rediscovering it. `make check` does not enforce it — this is an authoring
+rule, and the source checker reads structure, not meaning.
+
+With this, CR-07's last open item is closed. CR-08 and CR-09 remain.

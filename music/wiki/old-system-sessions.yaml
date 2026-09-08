@@ -7,9 +7,11 @@
 #    Signal masters cross the interstellar road over years; physical interstellar freight takes
 #    much longer. A season may describe a final local freight leg. The eight anchors remain local
 #    issue years for layer A — which is what `make check` counts.
-#    CR-07/D-114 leaves specific origin-date and correspondence conflicts explicitly unresolved:
-#    do not use those narratives to infer a seasonal Earth journey or an exact Earth distance.
-#    Local releases, careers, lyrics and audio are preserved pending the individual date decisions.
+#    A signal master takes at least two years to cross, so no imported record is issued locally
+#    less than two years after its origin cut, and a request answered from the home system needs
+#    that crossing twice. This is a floor, not a distance: the road is at least that long and the
+#    canon fixes no exact figure. No release year, anchor, ID, career, lyric, take or audio file
+#    changed to establish it; only origin cut years and three correspondence sentences moved (D-115).
 # 2. `session_players` is empty, and that is the finished state. CONSTANTS.md section 2's eight
 #    work in the settled worlds; every record in this file was cut on Mars, Titan, Europa or Earth
 #    by people who have never been out here (D-065). What carries the industry texture instead is
@@ -266,7 +268,7 @@ layer_a:
       genre: old-system-sessions
       cornerstone: true
       notes: >-
-        Cut over three nights in the tram works canteen on Mars in 2623 and issued at the road head
+        Cut over three nights in the tram works canteen on Mars in 2622 and issued at the road head
         in 2624. Relay Road Import had nearly closed in 2622, when a crate went astray, and it put
         the largest part of one crossing behind this record — everything else that came down that
         season had been bought and paid for before the crate was lost, which is a decision the house
@@ -275,8 +277,8 @@ layer_a:
         audible on four tracks. Orin Lask is on drums, his first record with the band; the song Nan
         Sudell left behind when she went in 2622 is on it too, and the band recorded it without her.
         Terrace Road Four did not know the record had been issued in the settled worlds until a
-        letter reached Mars a season later, and Wesla Tarn's reply asking who exactly had been
-        buying it is framed in the importer's office.
+        letter reached Mars years later, and Wesla Tarn's reply asking who exactly had been buying
+        it — which took as long again to come back — is framed in the importer's office.
       songs:
         - id: s_0796
           title: The Room at Terrace Road
@@ -392,7 +394,7 @@ layer_a:
       genre: old-system-sessions
       cornerstone: false
       notes: >-
-        The band's first record, cut in the canteen in 2618 for a Mars house that pressed four
+        The band's first record, cut in the canteen in 2617 for a Mars house that pressed four
         hundred copies and did nothing else with them. Relay Road Import bought the master unheard on
         the recommendation of a clerk at the road head who had a cousin on Mars, which is the whole
         of the house's acquisition process and the reason it has the band at all. Nan Sudell is on
@@ -501,7 +503,7 @@ layer_a:
       genre: old-system-sessions
       cornerstone: false
       notes: >-
-        Cut in a Titan lake yard's hall over two evenings in 2611 and issued at the road head in
+        Cut in a Titan lake yard's hall over two evenings in 2610 and issued at the road head in
         2612, the first Shore Rounds record to leave the home system. The edition the station holds
         is not the one Titan bought: the crate had room for eight songs and the importer dropped the
         ninth, told nobody, and the band learned of it in 2616 from a letter written by a listener
@@ -587,7 +589,7 @@ layer_a:
       genre: old-system-sessions
       cornerstone: false
       notes: >-
-        Made in 2618 in the lake yard's meeting room, which had a table, two lamps and one
+        Made in 2617 in the lake yard's meeting room, which had a table, two lamps and one
         microphone, and issued at the road head in 2619. The band had refused a studio in the
         settlement for the second time and the importer stopped offering. Saira Dunn, of Undershore
         Local, came from Europa for it and spent two days tuning the yard office piano, which had
@@ -663,9 +665,10 @@ layer_a:
       cornerstone: false
       notes: >-
         The first record anybody in the home system made because the settled worlds asked for one.
-        Relay Road Import wrote to the Shore Rounds in 2622 asking for more and, being an importer
+        Relay Road Import wrote to the Shore Rounds in 2618 asking for more and, being an importer
         rather than a label, specified the request in minutes of crate space rather than songs. The
-        band cut five in 2623 and the record runs to within a minute of the length the letter named.
+        letter reached Titan two years after it was sent; the band cut five in 2620 and the record
+        runs to within a minute of the length the letter named.
         Amon Furlow came from Mars to play piano on one track, invited by the same letter, and met
         the band on the morning of the session. It is the only Shore Rounds record made in a hired
         room, and Effa Lomm has said that agreeing to the length was the concession and the room was
@@ -721,8 +724,8 @@ layer_a:
       genre: old-system-sessions
       cornerstone: false
       notes: >-
-        Cut in 2599 in the canteens and galleries of the Europa under-ice works, where the band had
-        played for eleven years, and issued at the road head in 2600. The union local paid for the
+        Cut in 2598 in the canteens and galleries of the Europa under-ice works, where the band had
+        played for ten years, and issued at the road head in 2600. The union local paid for the
         recording out of its own funds after the works refused, which is why the sleeve of the Europa
         pressing carries a branch number instead of a producer's name. The cold defeated the piano —
         it could not be brought to pitch and Saira Dunn played it flat rather than move rooms — and
@@ -814,7 +817,7 @@ layer_a:
       genre: old-system-sessions
       cornerstone: false
       notes: >-
-        The band's second and last record, cut in 2606 across four nights in the same canteen and
+        The band's second and last record, cut in 2605 across four nights in the same canteen and
         issued at the road head in 2607. The works had gone to a rolling shift pattern that never put
         the four of them off duty together, and the sessions were arranged around the two nights a
         month it did — which is why it took four nights spread over a season to make a record of
@@ -1138,9 +1141,9 @@ layer_a:
         Cut in 2621 and issued at the road head in 2624, because the first copy was in the crate
         that went astray in 2622 and very nearly closed the house. Fenna Crole had kept the band's
         second copy on the lock house shelf and it went out on the first crossing after the loss was
-        worked out. The record exists at all because Relay Road Import had, in 2619, sent something
+        worked out. The record exists at all because Relay Road Import had, in 2616, sent something
         up the road for once — a Shore Rounds pressing with no letter and no name on the sleeve —
-        and the Ninefoot Cut spent a season finding out whose it was and then learned one of the
+        and the Ninefoot Cut spent years finding out whose it was and then learned one of the
         rounds off it. It is the only record in the house's list on which the road ran both ways,
         and Effa Lomm has written that she would like to hear it and has not been sent one.
       songs:
@@ -1150,7 +1153,7 @@ layer_a:
           genre: old-system-sessions
           mood_tags: [bright, warm, midtempo]
           playable: true
-          fact: The record the importer sent to the lock house in 2619 arrived with no letter and no name on the sleeve, and the band wrote to the road head and waited a season to find out whose it was.
+          fact: The record the importer sent to the lock house in 2616 arrived with no letter and no name on the sleeve, and the band wrote to the road head and waited years to find out whose it was.
           credits: {writers: [p_fenna_crole], players: [p_fenna_crole, p_aldis_merrow, p_torr_bexley, p_sim_pallow, p_wenna_ferrin], producer: p_torr_bexley}
         - id: s_1165
           title: Sing the One They Sent

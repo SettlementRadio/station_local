@@ -229,8 +229,8 @@ claims. The culture revision adds 14 entries and retires four production-only as
 editorial requirements remain in COMMISSION §4F. Earlier assertion identities and retired wording remain available as historical evidence.
 The observance/sport/music revision adds twenty entries and retires one song-authoring rule,
 whose full wording is retained in music/COMMISSION. All nine observances now have explicitly linked
-facts. Specific Old System recording and correspondence dates remain under review (D-114); a clean
-structural check does not resolve those chronology conflicts. A domain count or a twelve-fact retrieval cap does not prove coverage or variety: check
+facts. Old System origin dates now sit at least two years before local issue (D-115); a clean
+structural check does not verify that convention, which is an authoring rule. A domain count or a twelve-fact retrieval cap does not prove coverage or variety: check
 the questions a programme needs to answer and the distinct particulars available to it.
 
 - Keep frontmatter, subject anchors and permanent fact keys intact.
