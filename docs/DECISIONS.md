@@ -681,7 +681,7 @@ equivalent gate exists for cards. What does gate them is `grid-sync` validations
 for the register kind each role requires; the co-host separation rule), which catch a missing or
 undifferentiated profile but nothing about the writing. The register itself stays a judgement by ear.
 
-### D-034 · Canon links by naming the thing, never the filename — 2026-08-03
+### D-118 · Canon links by naming the thing, never the filename — 2026-08-03 · *was the second D-034*
 
 Twenty-two filename references had accumulated inside canon **prose** sections — `"The Carrying
 Lists in \`11-earth.md\` establish…"`, `"as \`55-language.md\` records"`, `"the Thaw Docket from
@@ -2744,7 +2744,7 @@ a file to be missing from, and I-06 is what builds one.
 
 ---
 
-### D-093 · The dispatch is a make target with D-091's proof inside it, and Suno rewrites the words — 2026-08-25
+### D-119 · The dispatch is a make target with D-091's proof inside it, and Suno rewrites the words — 2026-08-25 · *was the second D-093*
 
 **M-31 filed 110 lane-rock takes, and the check that M-30 did by hand is now `make music-dispatch`.**
 D-091 established the method — match a take to a song by the lyric the file carries in its own tags,
@@ -2809,7 +2809,7 @@ field says null and the operator can fill it in if they kept a count.
 
 ---
 
-### D-094 · The four cards for the two unpressed forms are deleted, and their numbers retire with them — 2026-08-25
+### D-120 · The four cards for the two unpressed forms are deleted, and their numbers retire with them — 2026-08-25 · *was the second D-094*
 
 **Operator decision.** `M-23` and `M-32` (deck-talk lyrics and audio) and `M-26` and `M-35`
 (pulse-dance lyrics and audio) are removed from `music/MUSIC_TASKS.md`. They asked for work that
@@ -2834,7 +2834,7 @@ position in a queue. So the two card headings that used to be written as the ran
 
 ---
 
-### D-095 · A style card can be dated, and a credit list outranks it — 2026-08-26
+### D-121 · A style card can be dated, and a credit list outranks it — 2026-08-26 · *was the second D-095*
 
 **Agent decision on M-24**, following D-092's precedent for lane-rock. Two of Frontier Reels' four
 style cards disagreed with the wiki, and both were resolved the wiki's way — but the two disagreements
@@ -2873,13 +2873,13 @@ short per word, the cause is the tempo and not the writing.**
 
 ### D-096 · A line-up that has not arrived yet, a break in a form nobody asks one of, and the floor plus eleven — 2026-08-29
 
-**Agent decisions on M-25**, four of them, all following D-092 and D-095's precedent: where a style
+**Agent decisions on M-25**, four of them, all following D-092 and D-121's precedent: where a style
 card and the wiki disagree, the wiki wins, and the card is never amended.
 
 **One card is dated and one record is before the date.** `b_063`'s card lists a concertina and two
 harmony voices, one male and one female. Wenna Ferrin joins The Ninefoot Cut in 2610 and `al_140`
 was cut in 2605, so that record has **no concertina anywhere and one harmony voice**, and every
-exclude line on it keeps both out by name. This is D-095's first shape exactly — a card describes a
+exclude line on it keeps both out by name. This is D-121's first shape exactly — a card describes a
 band's settled sound and a band's life has a shape — and the first concertina in this band's life is
 the first bar of `al_141`. Two more collisions were resolved the same way and neither is dated:
 `b_048`'s exclude line says `large hall reverb`, and `s_0847` was cut in a nine-hundred-foot gallery
@@ -2905,7 +2905,7 @@ here the wiki hands it over, on one track, by name, in the credits.
 sent out of the hall), `s_0829` (all four Shore Rounds take a verse each, in the order they joined)
 and `s_0853` (Tel Brask sings lead, and the guitar is absent because its player was on shift). Each
 names the exception in its own prompt and excludes the usual voice explicitly, and `b_048`'s card had
-already anticipated its one — *"on one song in the band's life he takes the lead."* As at D-095, §10
+already anticipated its one — *"on one song in the band's life he takes the lead."* As at D-121, §10
 forbids changing a band's lead voice *between albums* and a single credited track is not that.
 
 **The lyrics are shorter than the last three genres on purpose, and M-39 asked for it.** Relay-pop
@@ -2947,7 +2947,7 @@ second take of a song already filed at `lyric_match: 1.0000`. **`music/audio/RAW
 that two `make` targets treat as catalogue audio** — `music-analyse` measured the un-dispatched pile
 as 39 extra songs before it was filed — and that is a finding for the tooling, not for this card.
 
-**`s_0809`'s file was corrected to the take, and that is the opposite of D-093 for a reason.** The
+**`s_0809`'s file was corrected to the take, and that is the opposite of D-119 for a reason.** The
 dispatch flagged `809.mp3` at 21% against its written lyric. It is **not drift**: the take's own tags
 carry the pasted text with the six-space YAML indentation of a copy out of the lyrics file on every
 line but the first, the same section shape tag for tag, the same title hook, the same characters and
@@ -2956,7 +2956,7 @@ the same world nouns. It is a complete second hand-written draft — 304 sung wo
 reproduced on the sleeve) more squarely than the draft the file held. So the file never described
 this take, and `al_099.yaml`'s `s_0809` is now the text that was actually sung.
 
-**The rule this sets, and its boundary.** D-093 established that where **the vendor rewrites what it
+**The rule this sets, and its boundary.** D-119 established that where **the vendor rewrites what it
 was given**, the written lyric stays the record and the drift is a finding for the ear —
 `make check` counts the written lyric and stays green, and the station broadcasts the take. That is
 unchanged. This is the other case: where a take is provably generated from **a different
@@ -3330,7 +3330,7 @@ knowable.
 Old-system sessions measures **0.882 seconds per sung word** — against Frontier Reels' 0.698,
 lane-rock's 0.779 and relay-pop's 0.746 — so lyrics written for §7's 3:36 came back averaging
 **4:30**, and §12's 288-word floor lands at **4:13** in this genre. **An hour of it is twelve songs,
-not fourteen.** D-095 already said the rate moves with the form and that the fix is not to edit the
+not fourteen.** D-121 already said the rate moves with the form and that the fix is not to edit the
 lyrics; that still holds and nothing was regenerated. What is new is the direction: **the commissioned
 400 now average 3:56 against §7's 3:30**, the pilot is the only thing feeding the 2:00–3:00 band, and
 the three genres still to be written (M-27 · M-28 · M-29, 100 songs) are the last chance to pull the
@@ -3353,7 +3353,7 @@ memory**, six of eleven lines instead of eleven, and the third verse says out lo
 same song and why it has a different name. The fact is unchanged and the wiki was not edited.
 
 **Six collisions between the wiki and the style cards were resolved the wiki's way**, which is
-D-092's, D-095's and D-096's precedent applied a fourth time. Sel Ardin is a vocal arranger on
+D-092's, D-121's and D-096's precedent applied a fourth time. Sel Ardin is a vocal arranger on
 `s_1178`, `s_1180`, `s_1181`, `s_1194` and `s_1207` and three of those bands' cards say `backing:
 none`; b_064's card allows one voice on a last chorus and `s_1186`'s chorus is all five of the band
 because Nesta Vire would not sing it alone; b_065 excludes guitar and Talla Venn plays on `s_1192`
@@ -3679,3 +3679,30 @@ afterwards, and whether any had one before D-084's remux is not knowable from th
 under the March terms, which have no metadata clause. The plan's download allowance is now a
 generation budget: **5 downloads left in September** (operator, 2026-09-10) against 85 songs still
 owed, so the rest of M-36 … M-38 is paced by downloads, not by sittings.
+
+### D-122 · Four decision numbers that named two decisions each are renumbered — 2026-09-11
+
+**D-034, D-093, D-094 and D-095 each headed two different entries**, so any citation of them had to
+be read in context to know which was meant — and D-093 alone was cited from the architecture, the
+phases, the imaging cards and the music cards, about two unrelated decisions. **Operator's choices,
+2026-09-11: the earlier entry keeps its number, the later one takes a new one and stays where it is
+in the file**, so this log still reads in date order and its heading says what it used to be called.
+
+| Was | Now | Entry | Citations changed |
+|---|---|---|---|
+| the second D-034 | **D-118** | Canon links by naming the thing, never the filename — 2026-08-03 | none — it was never cited |
+| the second D-093 | **D-119** | The dispatch is a make target, and Suno rewrites the words — 2026-08-25 | 11 — six in `MUSIC_TASKS.md`, three in lyrics files, two in D-097 |
+| the second D-094 | **D-120** | The four cards for the two unpressed forms are deleted — 2026-08-25 | none — it was never cited |
+| the second D-095 | **D-121** | A style card can be dated, and a credit list outranks it — 2026-08-26 | 11 — four in `MUSIC_TASKS.md`, two in lyrics files, three in D-096, one each in D-105 and D-106 |
+
+**Every one of the 22 was read, not pattern-matched**, and each was unambiguous by subject and date:
+the music-side citations all meant the later entries, and every citation from `ARCHITECTURE.md`,
+`PHASES.md`, `ADMIN.md`, the imaging cards, `music/jingles/README.md`, the July licence note and the
+code meant the earlier imaging entries, which kept their numbers and were not touched. No commit
+message cites any of the four, so git history needs nothing.
+
+**The numbers are now out of sequence in four places, on purpose.** A number is an identity for the
+life of the project and is never reused (D-120's own rule for cards), and moving the entries to the
+end would have broken the date order that makes this file readable. **`make check` now fails on a
+heading number used twice** and names it (`tests/unit/test_decisions.py`), so the next collision is
+caught in the commit that makes it rather than a month later.

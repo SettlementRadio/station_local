@@ -1176,7 +1176,7 @@ which for `b_038` means the fiddle and the pipes trading it. Ramps: **73% declar
 because a reel sets its tune before anybody sings and Suno still comes in early. Outros: **29 cold /
 43 fade / 23 sustain**, which is 31/45/24 against §7's 30/45/25 — the closest any genre has come.
 Targets average 4:05 with nothing under 3:20.
-**The lyrics are the longest yet and the tempo is why** (D-095): 296 to 395 sung words, **mean 340**
+**The lyrics are the longest yet and the tempo is why** (D-121): 296 to 395 sung words, **mean 340**
 against M-22's 317 and M-21's 308, 32,290 words in all. §7's measured 0.746 seconds per word is
 relay-pop's rate at 110–130 BPM; this genre runs 118–184 and every band's card floor is above
 relay-pop's ceiling, so words go past faster and the floor has to be cleared by fifty rather than by
@@ -1189,7 +1189,7 @@ shape does not want to vary — the fix was turnarounds, called figures, pre-cho
 sections, not different songs. Rule 3 came free: **the echoed answer is on none of the 95**,
 because these four bands answer their leads with a second fiddle, a set of pipes, a hall or a caller
 — the answering voice is in the section tags and the prompts, which is where M-47 put it.
-**Two collisions between the wiki and the style cards were resolved the wiki's way** (D-095), and one
+**Two collisions between the wiki and the style cards were resolved the wiki's way** (D-121), and one
 of them is dated rather than permanent: `b_038`'s card says *amplified* resonance pipes and `al_081`
 is a Purist record from 2583, so nothing on it is amplified and the first amplifier in the band's life
 is the first sound on `al_082`; and `b_062`'s card says the caller is on every track, while the wiki's
@@ -1359,8 +1359,8 @@ Result (M-31): **lane-rock's 110 takes are generated, filed, tagged and in `musi
 `al_132…al_133/`, `label_5/al_037…al_039/` and `al_134…al_135/`. Suno Pro, model v5.5,
 `suno-pro-2026-08`, generated across six days from 2026-08-20 to 2026-08-25. **`attempts:` is null
 on all of them** — the takes carry a Suno id and a creation time and nothing about how many
-generations came before, and inventing a number is worse than an empty field (D-093).
-**The dispatch is a `make` target now** (D-093). `make music-dispatch` reads the lyric out of every
+generations came before, and inventing a number is worse than an empty field (D-119).
+**The dispatch is a `make` target now** (D-119). `make music-dispatch` reads the lyric out of every
 file's own tags, matches the whole pile, and refuses to move anything unless every take claims
 exactly one song and every waiting song is claimed — which is D-091's method with its two failure
 shapes under a unit test, instead of an agent doing it by hand once a genre.
@@ -1373,7 +1373,7 @@ evening and the replacement is 4:27. **It is a different generation, not the sam
 returns two takes per prompt — so `s_0340` is the one song here whose `attempts:` is knowable and it
 says 2. `make music-dispatch` now refuses anything under 2:00 (§7), so this cannot reach an album
 folder again, and filing the replacement on its own exposed a second flaw worth knowing about
-(D-093): the matcher compared a pile only to the songs still waiting, which for a one-song top-up is
+(D-119): the matcher compared a pile only to the songs still waiting, which for a one-song top-up is
 a pool of one and proves nothing. It now matches against every written lyric in the genre and files
 only into the gaps.
 **Suno does not sing what it is given, and this is the first genre to show it.** 93 of the 110 takes
@@ -1387,7 +1387,7 @@ Result (M-33): **Frontier Reels' 95 takes are generated, filed, tagged and in `m
 — `music/audio/label_2/al_078` … `al_080` and `al_138` … `al_139`, `label_4/al_081`, `al_082` and
 `al_136`, `label_5/al_083` … `al_085` and `al_137`. Suno Pro, `suno-pro-2026-08`, generated across two
 days, 2026-08-27 and 2026-08-28. `attempts:` is null on all 95, as on lane-rock and for the same
-reason (D-093): the takes carry a Suno id and a creation time and nothing about what came before.
+reason (D-119): the takes carry a Suno id and a creation time and nothing about what came before.
 **`model_version: v5.5` is read from 2026-08's own licence note rather than from the files**, which do
 not carry it — if a different model was used, that one field in twelve `generation:` blocks is the
 only thing to correct.
@@ -1397,7 +1397,7 @@ two that fell under §12 rule 5 on what was actually sung. Whatever changed betw
 this genre is broadcasting the words that are written down.
 **The word floor is working and is now over-buying by more than lane-rock's.** The 95 average **3:57**,
 nothing is under 2:00, the shortest is 2:44 and the longest 5:09, and the take comes in **8.1 seconds
-under the stated target** against the pilot's 61.7. **D-095's prediction was right about the rate and
+under the stated target** against the pilot's 61.7. **D-121's prediction was right about the rate and
 wrong about what to do with it**: this genre measures **0.698 seconds per sung word** against
 relay-pop's 0.746 and lane-rock's 0.779 — the fastest yet, exactly as the tempo argument said — but
 the lyrics were written thirty words longer to compensate for a rate that was already going the other
@@ -1427,7 +1427,7 @@ of the pair under it was refused, because a take of *Don't Wait Up for the Late 
 catalogue as a song whose one fact is a works bell it does not contain is the exact thing D-091
 exists to stop. And **`s_0809` was generated from a different hand-written draft than the file held**,
 caught at 21%; the file was corrected to the words actually sung rather than the take regenerated,
-which is the opposite of D-093's rule for vendor drift and for a stated reason.
+which is the opposite of D-119's rule for vendor drift and for a stated reason.
 **52 takes are owed and the operator will make them on a different generator.** Two things follow:
 `b_047` The Shore Rounds will be split across two vendors — `al_100` and `al_101` on Suno v5.5,
 `al_102` elsewhere — which is the stronger form of the risk COMMISSION §9's *"finish a band in one
@@ -1472,7 +1472,7 @@ looks for.
 **45 of the 46 match their lyric exactly.** `s_0844` *Ask Me When I'm Dry* came back at 92% because
 Suno sang the whole written lyric and then sang 51 words of it again — **nothing was dropped**, so
 unlike lane-rock's drift no song here loses a world noun and §12 rule 5 is untouched. It broadcasts
-as it is (D-093) and its `take:` block says why it runs 4:30.
+as it is (D-119) and its `take:` block says why it runs 4:30.
 **Two songs are the first in the catalogue chosen from a pair, and the dispatch is what forced the
 choice.** Tracks 1 and 2 of `al_104` both arrived as the two takes Suno returns from one prompt, and
 a pair claims one lyric twice — so the words that prove every other take in this project could not
@@ -1560,7 +1560,7 @@ Frontier Reels pass, 2026-08-28 — **the third genre through, all 95 songs meas
 Duration holds and the rate moved again: they average **3:57**, nothing is under 2:00, the shortest is
 2:44 and the longest 5:09, and the take comes back at **0.698 seconds per written sung word** against
 lane-rock's 0.779 and relay-pop's 0.746. **Three genres, three different rates, and the spread is now
-0.08 seconds a word — eleven per cent.** D-095 predicted this one would run fast because the form is
+0.08 seconds a word — eleven per cent.** D-121 predicted this one would run fast because the form is
 fast, and it does; what it could not predict is by how much, and the thirty extra words written to
 cover it were not needed. The lesson for M-25 is not a number of words, it is that **the rate is a
 property of the genre and only measurement gives it** — write at the floor plus a small margin and let

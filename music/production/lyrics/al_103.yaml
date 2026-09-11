@@ -26,7 +26,7 @@
 # 2026-09-02 on Suno v5.5 — **not on the second generator the card had planned for**, so nothing
 # here is split across vendors and no new evidence file was needed. Eight of the nine takes match
 # their lyric exactly; s_0844 sings the whole lyric and then repeats 51 words of it, which is
-# recorded in that song's `take:` block and drops nothing (D-093: the take broadcasts as it is).
+# recorded in that song's `take:` block and drops nothing (D-119: the take broadcasts as it is).
 # The whole record was cut in four minutes fifteen, which is the fastest sitting in the catalogue.
 
 album:
@@ -429,7 +429,7 @@ songs:
       suno_created: 2026-09-02T07:13:35Z
       # Suno sang the whole written lyric and then sang 51 words of it a second time —
       # nothing was dropped, so §12 rule 5 is unaffected and the take is 4:30 rather than
-      # the 4:05 the words bought. The lane-rock shape (s_1083), milder. D-093: the take
+      # the 4:05 the words bought. The lane-rock shape (s_1083), milder. D-119: the take
       # broadcasts as it is.
       lyric_match: 0.9228 # how much of the take is the written lyric (D-091)
       file: music/audio/label_7/al_103/05.mp3
