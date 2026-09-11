@@ -102,7 +102,9 @@ def analyse_summary(measured: list[Measurement], failed: list[str]) -> None:
 
 def tag_row(song: Song, result: Result) -> None:
     """One file: what it now says, and whether this pass had to write it."""
-    colour = {"failed": "red", "pending": "yellow", "written": "green"}.get(result.action)
+    colour = {"failed": "red", "pending": "yellow", "written": "green", "sealed": "cyan"}.get(
+        result.action
+    )
     values = song.provenance
     line = (
         f"{song.track_number:<7}{values.licence_period:<20}{values.model_version:<8}"
@@ -115,6 +117,7 @@ def tag_summary(summary: Summary, results: list[Result], whole: bool) -> None:
     """The counts, one file's tags in full, and a non-zero exit if anything is still uncovered."""
     typer.echo(
         f"\n{summary.written} written · {summary.unchanged} already correct · "
+        f"{summary.sealed} sealed by Suno, left untouched · "
         f"{summary.pending} waiting for audio · {summary.failed} failed"
     )
     for result in (r for r in results if r.action == "failed"):
@@ -132,6 +135,8 @@ def tag_summary(summary: Summary, results: list[Result], whole: bool) -> None:
     if not summary.complete:
         raise typer.Exit(code=1)
     covered = f"all {summary.carrying_tags} file(s) under music/audio carry the four tags"
+    if summary.sealed:
+        covered += f", and {summary.sealed} carry Suno's signed credential instead (D-117)"
     typer.secho(
         f"\n{covered}" if whole else f"\n{summary.carrying_tags} file(s) tagged", fg="green"
     )

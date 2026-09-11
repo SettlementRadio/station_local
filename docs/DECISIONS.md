@@ -3634,3 +3634,48 @@ its deterministic source subset and says so wherever it is described.
 
 Nor does this decision say the canon is good. No pass here grades prose. Quality is judged by ear,
 by the operator, on `make sample`, and this revision built nothing to substitute for that.
+
+### D-117 · A take Suno has signed is never written into, and September keeps one licence period — 2026-09-10
+
+**The trigger.** M-36's first pile — fifteen void-lounge takes, generated 2026-09-04, downloaded
+2026-09-10 — is the first in the catalogue made under Suno's **August 10, 2026 terms**, in force from
+2026-09-03 (`2026-09-suno-terms.pdf`). Every one of the fifteen carries something no earlier take
+did: a **C2PA content credential** in an ID3 `GEOB` frame, signed by *Suno Content Credentials* at
+the moment of download, declaring `c2pa.created` from `trainedAlgorithmicMedia`, the Suno id, the
+creation time and a Suno fingerprint. All fifteen validate.
+
+**What was measured, on scratch copies.** `make music-tag`'s ffmpeg remux (D-084) **removes the
+credential outright**, and with it Suno's `COMM`, `USLT` and `WOAS` frames (the lyric and the comment
+survive only as re-keyed `TXXX` copies). Writing the four values *in place* with a tag library
+instead, audio untouched, **keeps the frame but fails its signature** — `assertion.dataHash.mismatch`.
+The signature covers the file, so there is no way to add a tag and keep the credential.
+
+**Why the credential wins over COMMISSION §9's in-file tags.** The new terms make commercial use
+depend on *"a permitted download"* and reserve Suno's right to append metadata saying whether a
+download was one; they also forbid altering metadata Suno appends *to conceal or misrepresent*
+provenance or tier. Our purpose would not be that — but the signed credential is the best evidence
+this station will ever hold that a take was a permitted download, and it is a machine-readable AI
+marker made by the vendor, which §18 values more than a `TXXX` frame anyone can type. §9's reason
+for in-file tags is that a file separated from the wiki must still say what it is: a signed file
+says the vendor, the creation time and that it is machine-made, and the licence period follows from
+that date and `music/licence-evidence/`. **Operator's choice, 2026-09-10: leave these files exactly
+as downloaded.**
+
+**What changed.** `station/tagging.py` checks the ID3 tag for a C2PA manifest before anything else
+reads or writes the file, and reports it `sealed` — not written, not failed, counted apart. It runs
+for `make imaging-tag` too, because new imaging from Suno will carry the same credential. The first
+real pass read **0 written · 474 already correct · 15 sealed**, and all fifteen files were
+byte-identical and still valid afterwards. For a sealed take the four values live in its lyrics file
+and `music/catalogue.yaml`, where they already were. COMMISSION §9 and ADMIN say so.
+
+**September keeps one licence period.** Takes from 2026-09-01/02 were made under the March 26 terms
+and takes from 2026-09-03 under the August 10 terms, and both record `suno-pro-2026-09`. A second
+label would fail the `<vendor>-<tier>-<YYYY>-<MM>` shape D-098 fixed, and nothing is ambiguous:
+every take records its own `suno_created`, and the 2026-09 note says which document covers which
+dates. The simplest option that loses nothing.
+
+**What stays open.** The 474 files tagged before this carried no credential when checked
+afterwards, and whether any had one before D-084's remux is not knowable from them; they were made
+under the March terms, which have no metadata clause. The plan's download allowance is now a
+generation budget: **5 downloads left in September** (operator, 2026-09-10) against 85 songs still
+owed, so the rest of M-36 … M-38 is paced by downloads, not by sittings.

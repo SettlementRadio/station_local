@@ -205,10 +205,17 @@ can see what any of them now says. To read another file yourself:
 ffprobe -v error -show_entries format_tags -of default music/audio/label_1/al_001/01.mp3
 ```
 
-**Nothing already in the file is touched and the audio is never re-encoded.** Suno's own comment,
-with the generation id and timestamp, stays. Each file is copied with the audio passed through
-untouched, checked against the original, and only then moved over it — so an interrupted run leaves
-whole files behind, never a half-written one.
+**The audio is never re-encoded.** Suno's own comment, with the generation id and timestamp, stays
+readable. Each file is copied with the audio passed through untouched, checked against the
+original, and only then moved over it — so an interrupted run leaves whole files behind, never a
+half-written one.
+
+**A file Suno has signed is never written at all, and says `sealed`** (D-117). From September 2026
+every Suno download carries a signed content credential — the vendor's own proof that the take was
+a permitted download and is machine-made — and any write into the file breaks it. So a sealed file
+is left exactly as downloaded, its four values stay in its lyrics file and in
+`music/catalogue.yaml`, and it counts as covered rather than failed. `ffprobe` shows no four tags on
+it; that is correct.
 
 **Running it twice is safe and nearly instant** — a file already carrying the right four values is
 not rewritten at all. That is what lets it run after every genre rather than once at the end.
@@ -320,10 +327,14 @@ To read another file yourself:
 ffprobe -v error -show_entries format_tags -of default music/jingles/approved/time_sting.mp3
 ```
 
-**Nothing already in the file is touched and the audio is never re-encoded.** Suno's comment, with
-the generation id every one of these can be re-exported by, stays. Each file is copied with the
-audio passed through untouched, the copy checked against the original, and only then moved over it —
-so an interrupted run leaves whole files behind, never a half-written one.
+**The audio is never re-encoded.** Suno's comment, with the generation id every one of these can be
+re-exported by, stays. Each file is copied with the audio passed through untouched, the copy checked
+against the original, and only then moved over it — so an interrupted run leaves whole files
+behind, never a half-written one.
+
+**A piece Suno has signed is never written, and says `sealed`** — the same rule as
+`make music-tag` (D-117). None of the 56 carries a credential; new imaging downloaded from
+September 2026 will.
 
 **Running it twice is safe and nearly instant** — a file already carrying the right four values is
 not rewritten at all.

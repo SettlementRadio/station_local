@@ -15,7 +15,7 @@
 # chorus and nothing else; on this record it is used twice, on `s_1171` and `s_1176`, and the other
 # four are one voice alone.
 #
-# `generation:` and every `take:` are empty until M-36.
+# `generation:` and the takes filed so far were filled in by M-36 from the dispatch manifest.
 
 album:
   id: al_144
@@ -40,13 +40,22 @@ album:
     nothing else moving, which is what the band played the night the ferry board showed nothing.
 
 generation:
-  # Empty until M-36's Suno sitting. See al_001.yaml for what each field means.
-  model_version: null
-  licence_period: null
-  generated_on: null
-  sittings: []
-  ai_generated: true # never changes; written into every file's tags by M-05
-  notes: null
+  # Filled from the manifest by M-36. Suno Pro, remixing disabled, generated 2026-09-04 and
+  # downloaded 2026-09-10 with Suno's own download button, inside the plan's monthly download
+  # allowance (operator, 2026-09-10). These are the first takes in the catalogue made under Suno's
+  # August 10 2026 terms, in force from 2026-09-03 (2026-09-suno-licence-note.md), which make
+  # commercial use depend on a permitted download. Every file carries Suno's signed C2PA content
+  # credential and is left exactly as downloaded: no tag is written into it, because any write at
+  # all breaks the signature (D-117). Times are UTC, as the manifest records them.
+  model_version: v5.5
+  licence_period: suno-pro-2026-09
+  generated_on: 2026-09-04
+  sittings:
+    - {date: 2026-09-04, from: '15:23:35', to: '15:26:27', tracks: [1, 2, 3, 4, 5, 6]}
+  ai_generated: true # never changes; for these takes it is stated here and in Suno's credential (D-117)
+  notes: >-
+    Dispatched from music/RAW by `make music-dispatch`, which proved every take against the lyric
+    it carries in its own tags (D-091) — one pile of fifteen across al_144, al_145 and al_146.
 
 songs:
   - id: s_1171
@@ -119,7 +128,15 @@ songs:
       I have never once begrudged the crossing through.
 
       [Outro - piano and bass, fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: bf0ab476-49a4-450c-a489-050cac0169ec
+      suno_created: 2026-09-04T15:23:35Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_144/01.mp3
 
   - id: s_1172
     title: Coats on the Chair Backs
@@ -187,7 +204,15 @@ songs:
       and I do not say the thing I want to speak.
 
       [Outro - piano sustaining, brushes stopping first]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: e904470a-8d4c-4347-99e7-421adc21d8a0
+      suno_created: 2026-09-04T15:24:36Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_144/02.mp3
 
   - id: s_1173
     title: Same Round Again
@@ -257,7 +282,15 @@ songs:
       The room has never once believed me. Nor did I.
 
       [Outro - bass figure alone, fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 97b73c55-534c-4084-affb-5910b4454603
+      suno_created: 2026-09-04T15:25:09Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_144/03.mp3
 
   - id: s_1174
     title: Who Waits Up
@@ -325,7 +358,15 @@ songs:
       She knows. She always knew.
 
       [Outro - piano sustaining]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: d24b6cae-8505-4614-8005-a7025d7a72be
+      suno_created: 2026-09-04T15:25:34Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_144/04.mp3
 
   - id: s_1175
     title: Ferry Board Blank
@@ -395,7 +436,15 @@ songs:
       nineteen came and gave the whole long night a name.
 
       [Outro - cold stop]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 76c80ceb-f2e0-4d36-a49f-007f983080b1
+      suno_created: 2026-09-04T15:25:58Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_144/05.mp3
 
   - id: s_1176
     title: Turn the Lamps Down
@@ -466,4 +515,12 @@ songs:
 
       [Outro - piano fading, voice last]
       Turn the lamps down.
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: deca7e0a-04fb-415b-b0ed-54984f5e6912
+      suno_created: 2026-09-04T15:26:27Z
+      lyric_match: 0.9934 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_144/06.mp3

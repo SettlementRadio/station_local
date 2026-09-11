@@ -28,6 +28,7 @@ from station.music import analyse
 from station.tagging import (
     FAILED,
     PENDING,
+    SEALED,
     TAG_KEYS,
     UNCHANGED,
     WRITTEN,
@@ -77,7 +78,7 @@ class Result(BaseModel):
     song_id: str
     track_number: int
     path: str
-    action: str  # written | unchanged | pending | failed
+    action: str  # written | unchanged | sealed | pending | failed
     note: str = ""
 
 
@@ -86,6 +87,7 @@ class Summary(BaseModel):
 
     written: int
     unchanged: int
+    sealed: int
     pending: int
     failed: int
     unclaimed: list[str]
@@ -97,7 +99,11 @@ class Summary(BaseModel):
 
     @property
     def complete(self) -> bool:
-        """True when nothing under `music/audio/` is left without its four values."""
+        """True when nothing under `music/audio/` is left without its four values.
+
+        A sealed file counts as covered: its four values are in its lyrics file and its signed
+        credential names the vendor, the creation time and the AI marker (D-117).
+        """
         return not self.failed and not self.unclaimed
 
 
@@ -266,11 +272,12 @@ def summarise(results: list[Result], left_out: list[Path]) -> Summary:
     """What the pass did, counted."""
     counted = {
         action: sum(1 for r in results if r.action == action)
-        for action in (WRITTEN, UNCHANGED, PENDING, FAILED)
+        for action in (WRITTEN, UNCHANGED, SEALED, PENDING, FAILED)
     }
     return Summary(
         written=counted[WRITTEN],
         unchanged=counted[UNCHANGED],
+        sealed=counted[SEALED],
         pending=counted[PENDING],
         failed=counted[FAILED],
         unclaimed=[str(path) for path in left_out],

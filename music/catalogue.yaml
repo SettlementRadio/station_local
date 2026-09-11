@@ -2646,7 +2646,7 @@ albums:
   release_year: 2624
   kind: album
   cornerstone: true
-  notes: Cut over three nights in the tram works canteen on Mars in 2623 and issued at the road head in
+  notes: Cut over three nights in the tram works canteen on Mars in 2622 and issued at the road head in
     2624. Relay Road Import had nearly closed in 2622, when a crate went astray, and it put the largest
     part of one crossing behind this record — everything else that came down that season had been bought
     and paid for before the crate was lost, which is a decision the house has never had to defend because
@@ -2654,8 +2654,9 @@ albums:
     the sessions ran from the end of one and stopped at the start of the next, and the works bell is audible
     on four tracks. Orin Lask is on drums, his first record with the band; the song Nan Sudell left behind
     when she went in 2622 is on it too, and the band recorded it without her. Terrace Road Four did not
-    know the record had been issued in the settled worlds until a letter reached Mars a season later,
-    and Wesla Tarn's reply asking who exactly had been buying it is framed in the importer's office.
+    know the record had been issued in the settled worlds until a letter reached Mars years later, and
+    Wesla Tarn's reply asking who exactly had been buying it — which took as long again to come back —
+    is framed in the importer's office.
 - id: al_099
   artist: b_046
   label: label_7
@@ -2663,7 +2664,7 @@ albums:
   release_year: 2619
   kind: album
   cornerstone: false
-  notes: The band's first record, cut in the canteen in 2618 for a Mars house that pressed four hundred
+  notes: The band's first record, cut in the canteen in 2617 for a Mars house that pressed four hundred
     copies and did nothing else with them. Relay Road Import bought the master unheard on the recommendation
     of a clerk at the road head who had a cousin on Mars, which is the whole of the house's acquisition
     process and the reason it has the band at all. Nan Sudell is on drums throughout and plays with brushes
@@ -2679,7 +2680,7 @@ albums:
   release_year: 2612
   kind: album
   cornerstone: false
-  notes: 'Cut in a Titan lake yard''s hall over two evenings in 2611 and issued at the road head in 2612,
+  notes: 'Cut in a Titan lake yard''s hall over two evenings in 2610 and issued at the road head in 2612,
     the first Shore Rounds record to leave the home system. The edition the station holds is not the one
     Titan bought: the crate had room for eight songs and the importer dropped the ninth, told nobody,
     and the band learned of it in 2616 from a letter written by a listener who had heard both. Relay Road
@@ -2696,7 +2697,7 @@ albums:
   release_year: 2619
   kind: album
   cornerstone: false
-  notes: Made in 2618 in the lake yard's meeting room, which had a table, two lamps and one microphone,
+  notes: Made in 2617 in the lake yard's meeting room, which had a table, two lamps and one microphone,
     and issued at the road head in 2619. The band had refused a studio in the settlement for the second
     time and the importer stopped offering. Saira Dunn, of Undershore Local, came from Europa for it and
     spent two days tuning the yard office piano, which had not been touched since it was installed. This
@@ -2711,12 +2712,13 @@ albums:
   kind: ep
   cornerstone: false
   notes: The first record anybody in the home system made because the settled worlds asked for one. Relay
-    Road Import wrote to the Shore Rounds in 2622 asking for more and, being an importer rather than a
-    label, specified the request in minutes of crate space rather than songs. The band cut five in 2623
-    and the record runs to within a minute of the length the letter named. Amon Furlow came from Mars
-    to play piano on one track, invited by the same letter, and met the band on the morning of the session.
-    It is the only Shore Rounds record made in a hired room, and Effa Lomm has said that agreeing to the
-    length was the concession and the room was merely the consequence.
+    Road Import wrote to the Shore Rounds in 2618 asking for more and, being an importer rather than a
+    label, specified the request in minutes of crate space rather than songs. The letter reached Titan
+    two years after it was sent; the band cut five in 2620 and the record runs to within a minute of the
+    length the letter named. Amon Furlow came from Mars to play piano on one track, invited by the same
+    letter, and met the band on the morning of the session. It is the only Shore Rounds record made in
+    a hired room, and Effa Lomm has said that agreeing to the length was the concession and the room was
+    merely the consequence.
 - id: al_103
   artist: b_048
   label: label_7
@@ -2724,16 +2726,15 @@ albums:
   release_year: 2600
   kind: album
   cornerstone: false
-  notes: Cut in 2599 in the canteens and galleries of the Europa under-ice works, where the band had played
-    for eleven years, and issued at the road head in 2600. The union local paid for the recording out
-    of its own funds after the works refused, which is why the sleeve of the Europa pressing carries a
-    branch number instead of a producer's name. The cold defeated the piano — it could not be brought
-    to pitch and Saira Dunn played it flat rather than move rooms — and the yard's four-second decay is
-    on the tracks cut in the gallery. Relay Road Import took it because it was cheap and because the house
-    had nothing else that season, and it is the oldest record in the station's import catalogue. Nera
-    Ostell clerked the berth the crate came in on and has said this is the record that told her a voice
-    and a room were enough, which is the only time anybody on the frontier has credited an import with
-    anything.
+  notes: Cut in 2598 in the canteens and galleries of the Europa under-ice works, where the band had played
+    for ten years, and issued at the road head in 2600. The union local paid for the recording out of
+    its own funds after the works refused, which is why the sleeve of the Europa pressing carries a branch
+    number instead of a producer's name. The cold defeated the piano — it could not be brought to pitch
+    and Saira Dunn played it flat rather than move rooms — and the yard's four-second decay is on the
+    tracks cut in the gallery. Relay Road Import took it because it was cheap and because the house had
+    nothing else that season, and it is the oldest record in the station's import catalogue. Nera Ostell
+    clerked the berth the crate came in on and has said this is the record that told her a voice and a
+    room were enough, which is the only time anybody on the frontier has credited an import with anything.
 - id: al_104
   artist: b_048
   label: label_7
@@ -2741,7 +2742,7 @@ albums:
   release_year: 2607
   kind: album
   cornerstone: false
-  notes: The band's second and last record, cut in 2606 across four nights in the same canteen and issued
+  notes: The band's second and last record, cut in 2605 across four nights in the same canteen and issued
     at the road head in 2607. The works had gone to a rolling shift pattern that never put the four of
     them off duty together, and the sessions were arranged around the two nights a month it did — which
     is why it took four nights spread over a season to make a record of seven songs. Saira Dunn arranged
@@ -3204,8 +3205,8 @@ albums:
   notes: Cut in 2621 and issued at the road head in 2624, because the first copy was in the crate that
     went astray in 2622 and very nearly closed the house. Fenna Crole had kept the band's second copy
     on the lock house shelf and it went out on the first crossing after the loss was worked out. The record
-    exists at all because Relay Road Import had, in 2619, sent something up the road for once — a Shore
-    Rounds pressing with no letter and no name on the sleeve — and the Ninefoot Cut spent a season finding
+    exists at all because Relay Road Import had, in 2616, sent something up the road for once — a Shore
+    Rounds pressing with no letter and no name on the sleeve — and the Ninefoot Cut spent years finding
     out whose it was and then learned one of the rounds off it. It is the only record in the house's list
     on which the road ran both ways, and Effa Lomm has written that she would like to hear it and has
     not been sent one.
@@ -23646,8 +23647,8 @@ tracks:
   - midtempo
   language: en
   licence_note: suno-pro-2026-09
-  fact: The record the importer sent to the lock house in 2619 arrived with no letter and no name on the
-    sleeve, and the band wrote to the road head and waited a season to find out whose it was.
+  fact: The record the importer sent to the lock house in 2616 arrived with no letter and no name on the
+    sleeve, and the band wrote to the road head and waited years to find out whose it was.
 - id: s_1165
   album: al_143
   artist: b_063
@@ -23767,18 +23768,18 @@ tracks:
   artist: b_064
   title: The Late Fare
   track_no: 1
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_144/01.mp3
+  duration_sec: 273.96
+  intro_ramp_sec: 13.84
+  outro_type: sustain
+  category: gold
   mood:
   - wry
   - unhurried
   - warm
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: The fare Nesta Vire names in the second verse is what the room's own staff were charged to get
     home after the last ferry, which Ollan Beke copied off the board on the wall.
 - id: s_1172
@@ -23786,18 +23787,18 @@ tracks:
   artist: b_064
   title: Coats on the Chair Backs
   track_no: 2
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_144/02.mp3
+  duration_sec: 303.16
+  intro_ramp_sec: 11.63
+  outro_type: sustain
+  category: gold
   mood:
   - tender
   - hushed
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Deran Shale plays the whole song with brushes on the back of a chair, because the room's kit had
     gone out on loan to a wedding and came back a night late.
 - id: s_1173
@@ -23805,18 +23806,18 @@ tracks:
   artist: b_064
   title: Same Round Again
   track_no: 3
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_144/03.mp3
+  duration_sec: 314.2
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - resigned
   - warm
   - midtempo
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Tarrin Meel's bass figure is Odile Prenn's, learned off a handwritten part that has been kept
     behind the Lower Bell's bar since before anyone working there was born.
 - id: s_1174
@@ -23824,18 +23825,18 @@ tracks:
   artist: b_064
   title: Who Waits Up
   track_no: 4
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_144/04.mp3
+  duration_sec: 304.6
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - aching
   - spare
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Nesta Vire wrote it for the room's night porter, who waited up for a partner whose shift ended
     at a different hour every night of the week.
 - id: s_1175
@@ -23843,18 +23844,18 @@ tracks:
   artist: b_064
   title: Ferry Board Blank
   track_no: 5
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_144/05.mp3
+  duration_sec: 309.64
+  intro_ramp_sec: 15.79
+  outro_type: sustain
+  category: gold
   mood:
   - cold
   - patient
   - low
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Hessa Lin holds one chord under the whole first verse because the band played it the night the
     ferry board showed nothing at all and nobody knew whether the room would fill.
 - id: s_1176
@@ -23862,18 +23863,18 @@ tracks:
   artist: b_064
   title: Turn the Lamps Down
   track_no: 6
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_144/06.mp3
+  duration_sec: 288.68
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - warm
   - final
   - hushed
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: The closing line is the phrase the Lower Bell's staff used to clear the room, and Maro Deyn objected
     to putting it on a record and printed it on the sleeve anyway.
 - id: s_1177
@@ -23881,18 +23882,18 @@ tracks:
   artist: b_064
   title: Two Ferries Missed
   track_no: 1
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_145/01.mp3
+  duration_sec: 229.04
+  intro_ramp_sec: 11.45
+  outro_type: sustain
+  category: gold
   mood:
   - wry
   - warm
   - midtempo
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Nesta Vire counted the two ferries she had actually missed that week into the opening line and
     refused to change the number afterwards, so the band has sung it wrong on purpose ever since.
 - id: s_1178
@@ -23900,18 +23901,18 @@ tracks:
   artist: b_064
   title: The Room Fills at One
   track_no: 2
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_145/02.mp3
+  duration_sec: 277.88
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - patient
   - glowing
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Sel Ardin built the three answering voices around a lead she had heard once, standing at the bar
     with her coat still on.
 - id: s_1179
@@ -23919,18 +23920,18 @@ tracks:
   artist: b_064
   title: Your Coat, My Fault
   track_no: 3
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_145/03.mp3
+  duration_sec: 304.64
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - rueful
   - tender
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Ollan Beke wrote the piano part out of an argument he had in the coat room and has never said
     which half of it was his.
 - id: s_1180
@@ -23938,18 +23939,18 @@ tracks:
   artist: b_064
   title: Nothing Until Morning
   track_no: 4
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_145/04.mp3
+  duration_sec: 208.16
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - aching
   - hushed
   - spare
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Tarrin Meel plays Toben Alt's bass on this one, borrowed off Coldwater Court for a fortnight while
     his own was away being repaired, and it is a whole tone darker than the rest of the record.
 - id: s_1181
@@ -23957,18 +23958,18 @@ tracks:
   artist: b_064
   title: The Fourth Night
   track_no: 5
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_145/05.mp3
+  duration_sec: 284.24
+  intro_ramp_sec: 13.37
+  outro_type: cold
+  category: gold
   mood:
   - tired
   - warm
   - building
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: The band played a fourth night the house had not paid for and would not sign for it, which is
     the only bill Maro Deyn ever wrote off.
 - id: s_1182
@@ -23976,18 +23977,18 @@ tracks:
   artist: b_064
   title: Down to the Last Lamp
   track_no: 6
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_145/06.mp3
+  duration_sec: 302.56
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - final
   - warm
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Hessa Lin plays the closing figure on the room's upright piano because her own instrument had
     been sold that spring to pay the band what the house owed it.
 - id: s_1183
@@ -23995,18 +23996,18 @@ tracks:
   artist: b_064
   title: Everything on Account
   track_no: 1
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_146/01.mp3
+  duration_sec: 323.88
+  intro_ramp_sec: 0.0
+  outro_type: cold
+  category: gold
   mood:
   - wry
   - bitter
   - midtempo
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: The four amounts Nesta Vire sings are the four credit notes the band was last paid in, in the
     order they were issued.
 - id: s_1184
@@ -24014,18 +24015,18 @@ tracks:
   artist: b_064
   title: Who Signs for This
   track_no: 2
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_146/02.mp3
+  duration_sec: 246.6
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - cold
   - tense
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Ollan Beke wrote it in the plant's waiting room while the band argued for its own copies, and
     the count-in is the number on the clerk's window.
 - id: s_1185
@@ -24033,18 +24034,18 @@ tracks:
   artist: b_064
   title: Paid in Paper
   track_no: 3
-  playable: false
-  file: null
-  duration_sec: null
-  intro_ramp_sec: null
-  outro_type: null
-  category: null
+  playable: true
+  file: music/audio/label_6/al_146/03.mp3
+  duration_sec: 297.8
+  intro_ramp_sec: 0.0
+  outro_type: sustain
+  category: gold
   mood:
   - resigned
   - warm
   - slow
   language: en
-  licence_note: null
+  licence_note: suno-pro-2026-09
   fact: Tarrin Meel was paid for the record in paper the plant would not accept, kept all of it, and has
     it framed on the wall of the room the band still plays.
 - id: s_1186

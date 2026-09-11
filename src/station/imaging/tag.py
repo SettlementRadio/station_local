@@ -36,6 +36,7 @@ from pydantic import BaseModel
 
 from station.tagging import (
     FAILED,
+    SEALED,
     TAG_KEYS,
     UNCHANGED,
     WRITTEN,
@@ -95,7 +96,7 @@ class Result(BaseModel):
 
     name: str
     path: str
-    action: str  # written | unchanged | failed
+    action: str  # written | unchanged | sealed | failed
     note: str = ""
     provenance: Provenance | None = None  # None only where the file could not say when it was made
 
@@ -105,6 +106,7 @@ class Summary(BaseModel):
 
     written: int
     unchanged: int
+    sealed: int  # carries Suno's signed credential; never written, and not a failure (D-117)
     failed: int
 
     @property
@@ -222,6 +224,11 @@ def summarise(results: list[Result]) -> Summary:
     """What the pass did, counted."""
     counted = {
         action: sum(1 for r in results if r.action == action)
-        for action in (WRITTEN, UNCHANGED, FAILED)
+        for action in (WRITTEN, UNCHANGED, SEALED, FAILED)
     }
-    return Summary(written=counted[WRITTEN], unchanged=counted[UNCHANGED], failed=counted[FAILED])
+    return Summary(
+        written=counted[WRITTEN],
+        unchanged=counted[UNCHANGED],
+        sealed=counted[SEALED],
+        failed=counted[FAILED],
+    )

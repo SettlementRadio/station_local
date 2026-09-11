@@ -113,7 +113,7 @@ TAG_HEADER = f"{'PIECE':<38}{'LICENCE':<20}{'MODEL':<8}{'DATE':<12}{'':<10}"
 
 def tag_row(result: Result) -> None:
     """One file: what it now says, and whether this pass had to write it."""
-    colour = {"failed": "red", "written": "green"}.get(result.action)
+    colour = {"failed": "red", "written": "green", "sealed": "cyan"}.get(result.action)
     values = result.provenance
     said = (
         f"{values.licence_period:<20}{values.model_version:<8}{values.generated_on:<12}"
@@ -127,7 +127,7 @@ def tag_summary(summary: Summary, results: list[Result]) -> None:
     """The counts, one file's tags in full, and a non-zero exit if anything is still uncovered."""
     typer.echo(
         f"\n{summary.written} written · {summary.unchanged} already correct · "
-        f"{summary.failed} failed"
+        f"{summary.sealed} sealed by Suno, left untouched · {summary.failed} failed"
     )
     for result in (r for r in results if r.action == "failed"):
         typer.secho(f"  FAILED      {result.name} — {result.note}", fg="red", err=True)
@@ -147,9 +147,14 @@ def tag_summary(summary: Summary, results: list[Result]) -> None:
             fg="red",
         )
         raise typer.Exit(code=1)
+    sealed = (
+        f"; {summary.sealed} more carry Suno's signed credential and were left untouched (D-117)"
+        if summary.sealed
+        else ""
+    )
     typer.secho(
         f"\nall {summary.carrying_tags} piece(s) carry the four tags, and Suno's own comment is "
-        "still on every one of them",
+        f"still on every one of them{sealed}",
         fg="green",
     )
 

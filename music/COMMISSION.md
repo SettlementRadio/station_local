@@ -491,6 +491,13 @@ presenter says about it, it has crossed the line.
 - **In the file itself:** write the licence period, generation date, model version and an
   AI-generated marker into the audio file's own tags. The audio and the wiki will be separated
   eventually — by a backup, a move, a hand-off — and the file has to carry its own provenance.
+  **Except where the vendor has signed the file** (D-117): from September 2026 every Suno download
+  carries a C2PA content credential that any write breaks, and that credential already says the
+  vendor, the creation time and that the file is machine-made. A signed file is kept exactly as
+  downloaded, and its four values live in its lyrics file and the catalogue.
+- **Only a permitted download is commercial** (terms of August 10, 2026, in force from 2026-09-03).
+  Download every keeper through Suno's own download button, inside the plan's monthly allowance —
+  never record or rip a stream — and never strip or alter what Suno writes into the file.
 
 ---
 

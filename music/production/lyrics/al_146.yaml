@@ -16,7 +16,7 @@
 # Vire would not sing it on her own. The wiki wins (D-092's precedent) and the prompt asks for five
 # voices, ragged and unmatched, on the choruses only.
 #
-# `generation:` and every `take:` are empty until M-36.
+# `generation:` and the takes filed so far were filled in by M-36 from the dispatch manifest.
 
 album:
   id: al_146
@@ -39,13 +39,22 @@ album:
     counts in on a spoken number and the count is left on the take.
 
 generation:
-  # Empty until M-36's Suno sitting. See al_001.yaml for what each field means.
-  model_version: null
-  licence_period: null
-  generated_on: null
-  sittings: []
-  ai_generated: true # never changes; written into every file's tags by M-05
-  notes: null
+  # Filled from the manifest by M-36. Suno Pro, remixing disabled, generated 2026-09-04 and
+  # downloaded 2026-09-10 with Suno's own download button, inside the plan's monthly download
+  # allowance (operator, 2026-09-10). These are the first takes in the catalogue made under Suno's
+  # August 10 2026 terms, in force from 2026-09-03 (2026-09-suno-licence-note.md), which make
+  # commercial use depend on a permitted download. Every file carries Suno's signed C2PA content
+  # credential and is left exactly as downloaded: no tag is written into it, because any write at
+  # all breaks the signature (D-117). Times are UTC, as the manifest records them.
+  model_version: v5.5
+  licence_period: suno-pro-2026-09
+  generated_on: 2026-09-04
+  sittings:
+    - {date: 2026-09-04, from: '15:48:32', to: '15:49:35', tracks: [1, 2, 3]}
+  ai_generated: true # never changes; for these takes it is stated here and in Suno's credential (D-117)
+  notes: >-
+    Dispatched from music/RAW by `make music-dispatch`, which proved every take against the lyric
+    it carries in its own tags (D-091) — one pile of fifteen across al_144, al_145 and al_146. Tracks 4–6 were not in the pile and are still owed.
 
 songs:
   - id: s_1183
@@ -132,7 +141,15 @@ songs:
       these four wait above the keys, unspent.
 
       [Outro - piano fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: b541ac4a-66e6-4c22-8cb9-844c77903697
+      suno_created: 2026-09-04T15:48:32Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_146/01.mp3
 
   - id: s_1184
     title: Who Signs for This
@@ -199,7 +216,15 @@ songs:
       and a stranger's hand across the seal.
 
       [Outro - cold stop]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 91910f25-44b3-4088-91e4-9e266ce5f224
+      suno_created: 2026-09-04T15:49:00Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_146/02.mp3
 
   - id: s_1185
     title: Paid in Paper
@@ -269,7 +294,15 @@ songs:
       the room remembers who gave up the hours.
 
       [Outro - bass and piano, fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 56db0d3e-9469-4aa2-8b51-94688048456e
+      suno_created: 2026-09-04T15:49:35Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_146/03.mp3
 
   - id: s_1186
     title: Keep the Room Open

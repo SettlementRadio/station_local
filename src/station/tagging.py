@@ -23,6 +23,13 @@ replace the original in one atomic move. An interrupted run leaves whole files b
 half-written one. A take costs a Suno sitting to make again and a jingle cannot be re-made at all,
 so nothing here trusts a rewrite it has not verified.
 
+**A file that carries a signed content credential is never written at all** (D-117). From
+September 2026 Suno signs every download with a C2PA manifest held in the ID3 tag, and the
+signature covers the whole file: ffmpeg's remux drops the manifest outright, and adding four frames
+in place breaks its hash. That credential is the vendor's own proof of a permitted download and a
+machine-readable AI marker, so for such a file the four values stay in the lyrics files and the
+catalogue, and the file stays exactly as it was downloaded.
+
 **Re-running is a no-op.** A file already carrying the four right values is not rewritten at all.
 """
 
@@ -52,8 +59,15 @@ TAG_DATE = "GENERATION_DATE"
 TAG_KEYS = (TAG_AI, TAG_MODEL, TAG_LICENCE, TAG_DATE)
 
 # What happened to one file. `pending` is not a failure: music writes lyrics before its Suno
-# sitting, so a song with no audio yet is a card that has not run, not a fault here.
-WRITTEN, UNCHANGED, PENDING, FAILED = "written", "unchanged", "pending", "failed"
+# sitting, so a song with no audio yet is a card that has not run, not a fault here. Nor is
+# `sealed`: the file is complete as the vendor signed it, and writing into it would unsign it.
+WRITTEN, UNCHANGED, SEALED, PENDING, FAILED = "written", "unchanged", "sealed", "pending", "failed"
+SEALED_NOTE = "carries Suno's signed content credential — left exactly as downloaded (D-117)"
+
+# An ID3v2 tag opens with ten bytes: `ID3`, two version bytes, a flags byte, and the size of the
+# tag body in four 7-bit bytes. A C2PA manifest in an mp3 sits in a `GEOB` frame of this MIME type.
+ID3_HEADER_BYTES = 10
+C2PA_MIME = b"application/c2pa"
 
 logger = log.get_logger(job="tagging")
 
@@ -96,6 +110,26 @@ def run(command: list[str], timeout: int, path: Path) -> bytes:
         detail = result.stderr.decode("utf-8", "replace").strip().splitlines()
         raise TagError(f"{path}: {command[0]} failed — {detail[-1] if detail else 'no output'}")
     return result.stdout
+
+
+def sealed(path: Path) -> bool:
+    """Whether the file's ID3 tag holds a C2PA manifest — a signature any write would break.
+
+    Only the tag body is searched, never the audio after it, so a run of mp3 frames that happens to
+    contain those bytes cannot seal a file by accident. The signature itself is not verified here:
+    the question is only whether writing would destroy something, and presence answers it.
+    """
+    try:
+        with path.open("rb") as handle:
+            header = handle.read(ID3_HEADER_BYTES)
+            if len(header) < ID3_HEADER_BYTES or header[:3] != b"ID3":
+                return False
+            size = 0
+            for byte in header[6:10]:
+                size = (size << 7) | (byte & 0x7F)
+            return C2PA_MIME in handle.read(size)
+    except OSError as exc:
+        raise TagError(f"{path}: could not be read — {exc}") from None
 
 
 def read_tags(path: Path) -> dict[str, str]:
@@ -157,11 +191,14 @@ def carries(present: dict[str, str], wanted: dict[str, str]) -> bool:
 def apply(path: Path, provenance: Provenance) -> tuple[str, str]:
     """Write the four values into one file, and say what that took: the action and a note.
 
-    The one decision both callers share — already right, write it, or failed — and the one place
-    that decides it. A caller turns the pair into whatever row it prints.
+    The one decision both callers share — sealed, already right, write it, or failed — and the one
+    place that decides it. A caller turns the pair into whatever row it prints. The seal is checked
+    first, before anything else reads or writes the file.
     """
     wanted = provenance.tags()
     try:
+        if sealed(path):
+            return SEALED, SEALED_NOTE
         if carries(read_tags(path), wanted):
             return UNCHANGED, ""
         write_tags(path, wanted)

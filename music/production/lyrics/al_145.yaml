@@ -18,7 +18,7 @@
 # upright piano because Hessa Lin's instrument had been sold that spring to clear the band's back pay,
 # which is the last thing `s_1182` is about and the first thing it sounds like.
 #
-# `generation:` and every `take:` are empty until M-36.
+# `generation:` and the takes filed so far were filled in by M-36 from the dispatch manifest.
 
 album:
   id: al_145
@@ -43,13 +43,22 @@ album:
     tone rather than as a different instrument.
 
 generation:
-  # Empty until M-36's Suno sitting. See al_001.yaml for what each field means.
-  model_version: null
-  licence_period: null
-  generated_on: null
-  sittings: []
-  ai_generated: true # never changes; written into every file's tags by M-05
-  notes: null
+  # Filled from the manifest by M-36. Suno Pro, remixing disabled, generated 2026-09-04 and
+  # downloaded 2026-09-10 with Suno's own download button, inside the plan's monthly download
+  # allowance (operator, 2026-09-10). These are the first takes in the catalogue made under Suno's
+  # August 10 2026 terms, in force from 2026-09-03 (2026-09-suno-licence-note.md), which make
+  # commercial use depend on a permitted download. Every file carries Suno's signed C2PA content
+  # credential and is left exactly as downloaded: no tag is written into it, because any write at
+  # all breaks the signature (D-117). Times are UTC, as the manifest records them.
+  model_version: v5.5
+  licence_period: suno-pro-2026-09
+  generated_on: 2026-09-04
+  sittings:
+    - {date: 2026-09-04, from: '15:32:56', to: '15:35:49', tracks: [1, 2, 3, 4, 5, 6]}
+  ai_generated: true # never changes; for these takes it is stated here and in Suno's credential (D-117)
+  notes: >-
+    Dispatched from music/RAW by `make music-dispatch`, which proved every take against the lyric
+    it carries in its own tags (D-091) — one pile of fifteen across al_144, al_145 and al_146.
 
 songs:
   - id: s_1177
@@ -115,7 +124,15 @@ songs:
       is exactly where I have ended up. Go on.
 
       [Outro - piano and bass, fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 81d9560a-a5b7-4c2e-8350-4fad03905c59
+      suno_created: 2026-09-04T15:32:56Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_145/01.mp3
 
   - id: s_1178
     title: The Room Fills at One
@@ -183,7 +200,15 @@ songs:
       it starts about an hour from now. Sit there.
 
       [Outro - voices and piano sustaining]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 8f3ebb26-f258-4d57-bb1a-30be859db282
+      suno_created: 2026-09-04T15:33:31Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_145/02.mp3
 
   - id: s_1179
     title: Your Coat, My Fault
@@ -252,7 +277,15 @@ songs:
       Somebody saying sorry to the side.
 
       [Outro - piano fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: dfbc10a6-8e7b-4303-a7b8-d16139858122
+      suno_created: 2026-09-04T15:34:05Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_145/03.mp3
 
   - id: s_1180
     title: Nothing Until Morning
@@ -316,7 +349,15 @@ songs:
       There is a whole day coming. Let it come.
 
       [Outro - cold stop]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits v5.5; its credential names build chirp-fenix-t4-d213-g-il, the other fourteen chirp-fenix-t4
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 240caef8-1649-4cf4-8f3e-1f97c259a577
+      suno_created: 2026-09-04T15:34:37Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_145/04.mp3
 
   - id: s_1181
     title: The Fourth Night
@@ -390,7 +431,15 @@ songs:
       Morning came and never asked its money back.
 
       [Outro - cold stop]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 3aa1e2ea-6793-4b51-bc27-53c6aabb1eb9
+      suno_created: 2026-09-04T15:35:11Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_145/05.mp3
 
   - id: s_1182
     title: Down to the Last Lamp
@@ -459,4 +508,12 @@ songs:
       Down to the last lamp. Take your coat.
 
       [Outro - the closing figure alone, fading]
-    take: null # M-36 fills this in at the Suno sitting
+    take:
+      attempts: null # the sitting did not record how many were generated
+      model_version: null # inherits generation.model_version (v5.5)
+      generated_on: 2026-09-04
+      prompt_used: null # null means the prompt above was used unchanged
+      suno_id: 5cbb3c55-a56d-4d5f-a5b4-7af15ee9bb1e
+      suno_created: 2026-09-04T15:35:49Z
+      lyric_match: 1.0000 # how much of the take is the written lyric (D-091)
+      file: music/audio/label_6/al_145/06.mp3
