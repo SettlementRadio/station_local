@@ -3706,3 +3706,19 @@ life of the project and is never reused (D-120's own rule for cards), and moving
 end would have broken the date order that makes this file readable. **`make check` now fails on a
 heading number used twice** and names it (`tests/unit/test_decisions.py`), so the next collision is
 caught in the commit that makes it rather than a month later.
+
+### D-123 · The repository stays public — 2026-09-11
+
+**Operator's choice, 2026-09-11.** `PHASES.md` A said the repo stays private until phase J. It has
+been public since at least T-004 (2026-08-06), whose card already said so, and it stays public.
+`PHASES.md` A now says the same.
+
+**What that rests on is built, not planned.** gitleaks runs on every commit, on every push and in
+every CI run, and 8.30.1 was proved red on a planted fake key on 2026-09-10; no workflow reads a
+secret and a fork's run gets none (§30); `.env` is ignored and has never been committed; and
+`LICENSE` is in the repo, all rights reserved except the paths its Part 2 names.
+
+**What it means.** The canon, the music wiki, the lyrics and the cast cards are readable by anyone
+now, before phase G's legal review, and it is the licence rather than privacy that governs their
+reuse. C10 stays in J, where that licence gets its review. **The stream is a separate question and
+this changes nothing about it**: B still keeps it unlisted and access-restricted until G closes.

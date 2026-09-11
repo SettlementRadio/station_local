@@ -200,9 +200,10 @@ budget.
 > that applies to *every* task from the first one, and `make benchmark` is the gate the writer-model
 > decision is settled with — so the taxonomy and the workflows are built here, not retrofitted.
 >
-> **The repo stays private until J.** §27's public-repo hygiene and §30's no-secrets-on-forks rule
-> are built now and become load-bearing then; gitleaks runs from the first commit regardless. This
-> is why C10 sits in J rather than here.
+> **The repo is public, and stays public** (D-123). §27's public-repo hygiene and §30's
+> no-secrets-on-forks rule were built in this phase and are load-bearing already; gitleaks runs on
+> every commit, every push and every CI run. C10 sits in J because that is where the licence gets its
+> legal review, not because the repository is hidden until then.
 >
 > **§36.3 is an afternoon and it decides a design question.** The batch gives assembly 20 minutes at
 > 06:30 and nobody has timed it. Measure it here, because the fix for a slow assemble — building the
