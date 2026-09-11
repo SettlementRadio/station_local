@@ -18,17 +18,13 @@ after it is the next card in this file whose `Depends on:` line is satisfied.
 
 ## Agent track — one at a time, top to bottom
 
-### T-004 · The three CI workflows — **IN PROGRESS**
-Goal: Every push is checked by GitHub before it reaches you, and a leaked key cannot get in — the
-repo is already public.
-Reads: ARCHITECTURE §29, §30, §27
-Files: `.github/workflows/pr.yml`, `nightly.yml`, `web.yml`
-Check: Open a pull request: the checks run and finish under three minutes. A pull request opened
-from someone else's fork gets no access to any secret. A deliberately committed fake key turns the
-build red. Every action used is pinned to an exact version.
-Note: `nightly.yml` runs only the suites that exist today; it gains the smoke and conformance jobs
-in C and D as those pipelines get built.
-Depends on: T-003
+**Done:** T-003 · repo scaffold, toolchain, config and logging (2026-08-06) · T-004 · the three CI
+workflows (2026-08-06, confirmed 2026-09-10: 91 runs on GitHub, 90 green, and the one red run is
+GitHub failing to supply a runner; `pr` finishes in 41 s – 1 m 35 s; every action pinned to a commit;
+nothing reads a secret and the trigger is `pull_request`, so a fork gets none; gitleaks 8.30.1 exits
+red on a planted fake key).
+
+**Nothing is IN PROGRESS. The next card, T-011, waits on T-010.**
 
 ### T-011 · Liquidsoap, Icecast and the six-level failure chain
 Goal: A stream that never goes silent, whatever is missing behind it. This is the milestone the

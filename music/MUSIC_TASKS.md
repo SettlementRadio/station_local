@@ -1900,7 +1900,7 @@ Depends on: M-41
 ## When this file is finished
 
 - [ ] 9 genres written, checked and screened — **1,358** songs of text, 500 of them pressed
-- [ ] 25 layer-A bands with a fixed voice
+- [x] 25 layer-A bands with a fixed voice — every one has a style card (M-16, M-20 · 2026-08-16)
 - [ ] **63** layer-A albums with lyrics and prompts in git
 - [ ] 500 songs with audio, a measured ramp, a duration and an outro type
 - [ ] Every audio file carrying its own licence tags
