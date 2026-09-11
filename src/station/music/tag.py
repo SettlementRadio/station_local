@@ -22,7 +22,7 @@ from datetime import date
 from pathlib import Path
 
 import yaml
-from pydantic import BaseModel, ConfigDict, ValidationError, field_validator
+from pydantic import AwareDatetime, BaseModel, ConfigDict, ValidationError, field_validator
 
 from station.music import analyse
 from station.tagging import (
@@ -69,6 +69,7 @@ class Song(BaseModel):
     track_number: int
     path: Path
     provenance: Provenance
+    created: AwareDatetime | None = None  # the take's own `suno_created` — what proves its month
 
 
 class Result(BaseModel):
@@ -131,6 +132,7 @@ class _Block(BaseModel):
 
 class _Take(_Block):
     file: str | None = None  # written from the repository root, as M-18's dispatch recorded it
+    suno_created: AwareDatetime | None = None  # per take, from the manifest — never inherited
 
 
 class _SongEntry(BaseModel):
@@ -203,6 +205,7 @@ def _album_songs(music_dir: Path, path: Path, parsed: _AlbumFile) -> list[Song]:
                 track_number=entry.track_number,
                 path=music_dir.parent / entry.take.file,
                 provenance=_resolve(path.name, entry, parsed.generation),
+                created=entry.take.suno_created,
             )
         )
     return songs

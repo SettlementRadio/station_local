@@ -62,7 +62,7 @@ marked **NEXT**.
 |---|---|---|---|
 | 0 · Tooling that needed nothing | M-01 · M-02 · M-03 | **M-03** name screening · 2026-08-09 | all done |
 | **R · The re-weight** | M-43 · M-44 · M-45 · M-47 · M-46 · M-48 · M-49 | **M-49** old-system sessions grows to 90 · 2026-08-13 | **all done.** §12's rules 1–6 are live and green; 7–8 stay owed to M-15. No genre carries an `owed_to:` marker any more |
-| 1 · The pilot — 45 songs end to end | M-16 · M-17 · M-18 · M-40 · M-51 · M-19 | **M-19** the fourteen-song listen · 2026-08-16 | **done, and the pilot passed.** 45 takes on Suno Pro v5.5, filed, licensed, measured and tagged · **the operator has listened and said yes**, so stages 4–6 run as written · **M-40 stays open until M-38, and M-51 is open and unstarted** — it counts the two licence rules that are still prose. **Its trigger has passed**: it was to run before a second generator's first pile, and M-34 finished on Suno instead, so there is no longer a sitting in front of it. Both invariants would be green as things stand (D-105) |
+| 1 · The pilot — 45 songs end to end | M-16 · M-17 · M-18 · M-40 · M-51 · M-19 | **M-51** the two licence invariants · 2026-09-11 | **done, and the pilot passed.** 45 takes on Suno Pro v5.5, filed, licensed, measured and tagged · **the operator has listened and said yes**, so stages 4–6 run as written · **M-40 stays open until M-38** — capture each month's terms and note the downloads. **M-51 is done**: `make check` now goes red on a take whose licence period names a different month than its `suno_created`, or names a period with no file in `music/licence-evidence/` — all 489 filed takes are green on both (D-124) |
 | 2 · The wiki — the catalogue-wide pass | M-07 … M-15 | **M-15** the catalogue-wide pass · 2026-08-14 | **finished. The wiki is frozen.** 500 playable songs across 9 genre files, 25 bands and 63 albums · every label clears §5's floor · layer B carries 55 release years · all eight of §12's rules as they then stood live and green (M-50 has since made it ten) |
 | 3 · Tooling that needed audio | M-04 · M-05 · M-06 | **M-06** `music/catalogue.yaml` · 2026-08-16 | **all done.** The takes are measured (D-083), tagged (D-084), and joined into the one file the station's database ingests — 1,358 tracks, 45 of them playable, checked against the wiki by `make check` (D-085) |
 | **D · The duration rule** | M-50 | **M-50** three verses and a word floor · 2026-08-16 | **done.** §12 is ten rules: 3 verse sections and **288 sung words**, both live and green, with the pilot's four albums exempt by id and their 72 failures counted where they can be seen. Solos are §7 prose for lane-rock, Frontier Reels and void-lounge |
@@ -494,7 +494,7 @@ stripped. **Per month from now on:** capture that month's terms, and note how ma
 allows and how many were used.
 Depends on: M-18
 
-### M-51 · `[agent]` The two licence invariants that are arithmetic
+### M-51 · `[agent]` The two licence invariants that are arithmetic — **DONE 2026-09-11**
 Goal: A take cannot claim a licence period it was not generated in, or one with no evidence behind
 it. **M-40 is a prose rule — "save the PDF at the start of each month you generate in" — and it has
 already been missed once**, on 2026-09-01. §12's whole argument applies: across six writing sessions
@@ -519,6 +519,21 @@ at M-34 (D-098) in `tests/unit/test_music_tag.py`; it replaced a `startswith("su
 two. If the shape check is better placed in `check.py` alongside these, move it and say so.
 **Do this before the next generator's first pile is filed**, not after — that is the sitting where a
 period gets typed for the first time and there is nothing to copy it from.
+Result: **both invariants are counted and `make check` runs them over all 489 filed takes, and
+all 489 are green** — 74 on `suno-pro-2026-07`, 348 on `-08`, 67 on `-09`, every one with a
+`suno_created` in the month it claims and a file in `music/licence-evidence/` behind it.
+`check.check_licences()` reads each take through `make music-tag`'s own resolution (D-062), so a
+song's override beats its album's block, as `al_098` track 1's does. **Measured red on a scratch
+copy of the real lyrics files:** `al_098` track 1 put back to August's period gives *"claims
+suno-pro-2026-08, but was created 2026-09-01T11:48:05+00:00 — another month's terms"*, and
+`al_145` changed to an invented `suno-pro-2026-10` gives six takes with no evidence and six in the
+wrong month — 13 problems, each naming album, track, song and title. **The shape check moved to
+`check.py`**, because the evidence rule has to split the period into vendor and month anyway, and
+one regex now does both. Three things beyond the card's two, all in D-124: **a take with no
+`suno_created` goes red** (otherwise it passes the month rule by saying nothing); **a timestamp
+with no time zone is refused** when the lyrics file is read, because its month cannot be known; and
+**the tests live in `tests/unit/test_music_tag.py`**, not `test_music.py`, which is 375 lines and
+would have crossed §31's 400. `check.py` is 398.
 Depends on: M-06 for the take blocks, M-40 for the folder. Nothing depends on it, and it does not
 block M-34.
 

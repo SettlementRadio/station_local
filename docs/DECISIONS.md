@@ -3722,3 +3722,23 @@ secret and a fork's run gets none (§30); `.env` is ignored and has never been c
 now, before phase G's legal review, and it is the licence rather than privacy that governs their
 reuse. C10 stays in J, where that licence gets its review. **The stream is a separate question and
 this changes nothing about it**: B still keeps it unlisted and access-restricted until G closes.
+
+### D-124 · A licence period is counted against its month and its evidence, and a take with no timestamp cannot pass — 2026-09-11
+
+**Agent decisions on M-51.** `check.check_licences()` goes red on a take whose `licence_period`
+names a different year-month than its own `suno_created` in UTC, and on a period with no file in
+`music/licence-evidence/` beginning `<YYYY>-<MM>-<vendor>-` — a prefix, so September's note counts
+as evidence without a PDF of its own. All 489 filed takes are green; a scratch copy with `al_098`
+track 1 put back to August's period, and `al_145` given an invented October, went red with 13
+problems. It reads the takes through `tag.load_songs()`, so D-062's song-before-album resolution is
+the one being checked, not a copy of it. **Three calls the card did not make.** *The shape check
+moved from `test_music_tag.py` into `check.py`*: the evidence rule has to split the period into
+vendor and month, and the regex that does that is the shape check, so keeping two would be two
+copies of one rule. *A take with no `suno_created` goes red*, because the month rule would
+otherwise pass it by having nothing to compare; all 489 carry one today, so this costs nothing now,
+and a take from a generator that records its creation time under another name will need the field
+widened rather than the rule waived. *A `suno_created` with no time zone is refused* as the lyrics
+file is read — `AwareDatetime`, which also stops `make music-tag` on that file — because a naive
+23:30 on the last of the month has no knowable month; every value written so far ends in `Z`.
+**The tests are in `tests/unit/test_music_tag.py`, not `test_music.py`**, which the card's
+"its unit test" meant: that file is 375 lines and these would have taken it past §31's 400.

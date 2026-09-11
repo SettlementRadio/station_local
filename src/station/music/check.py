@@ -18,8 +18,11 @@ Why this is code: a checker prompt asks a model to count 105 songs across eleven
 model that miscounts is indistinguishable from a wiki that is wrong (D-054). The counting half
 lives here; the reading half stays with the operator.
 
-Nothing here fixes anything. It returns problems, each naming the genre and the number, and
-`tests/unit/test_music.py` turns them into a red `make check`.
+**The licence a filed take claims is counted here too** (M-51) — its shape, the evidence behind it
+and the month it was made in. Whether the terms say what the note beside them says stays a reading.
+
+Nothing here fixes anything. It returns problems, each naming the genre or album and the number,
+and `tests/unit/test_music.py` and `test_music_tag.py` turn them into a red `make check`.
 """
 
 from __future__ import annotations
@@ -27,12 +30,13 @@ from __future__ import annotations
 import re
 from collections import defaultdict
 from dataclasses import dataclass
+from datetime import UTC
 from pathlib import Path
 
 import yaml
 from pydantic import BaseModel, Field
 
-from station.music import wiki
+from station.music import tag, wiki
 
 # `CONSTANTS.md` §1 is the one place the anchor years are written down. They are read out of that
 # table rather than copied into code, because two copies of eight numbers is two copies too many.
@@ -46,6 +50,11 @@ _CARD_HEADING = re.compile(r"^###\s+(M-\d+)\s+·(.*)$", re.MULTILINE)
 
 # The card that gives layer B its own calendar — see `year_layers()` and `COMMISSION.md` §12.
 LAYER_B_CALENDAR_CARD = "M-15"
+
+# `<vendor>-<tier>-<YYYY>-<MM>` — §9's licence period as a shape, not one vendor's name (D-098). The
+# vendor and the month are also what an evidence file's name begins with: `2026-08-suno-terms.pdf`.
+LICENCE_PERIOD = re.compile(r"(?P<vendor>[a-z0-9]+)-[a-z0-9]+-(?P<month>\d{4}-(0[1-9]|1[0-2]))")
+EVIDENCE_DIR = "licence-evidence"  # under `music/` — M-40's dated terms and the notes reading them
 
 
 class CheckError(RuntimeError):
@@ -348,3 +357,42 @@ def check_wiki(root: Path) -> list[Problem]:
             problems += _years(slug, genre, anchors, layers)
         problems += _facts(slug, genre)
     return problems + _duplicate_ids(found)
+
+
+def check_licences(root: Path) -> list[Problem]:
+    """Every filed take against the licence period it claims. An empty list is every take covered.
+
+    M-40's "save the terms at the start of each month you generate in" is prose, and it was missed
+    once. Evidence matches on the name's prefix, not on a PDF: 2026-09's evidence is legitimately
+    August's PDF, named by a note, and a PDF per period would go red on a state that is correct.
+    """
+    folder = root / "music" / EVIDENCE_DIR
+    if not folder.is_dir():
+        raise CheckError(f"missing {folder} — it is the evidence every licence period names")
+    evidence = [path.name for path in folder.iterdir()]
+    return [
+        problem for song in tag.load_songs(root / "music") for problem in _licence(song, evidence)
+    ]
+
+
+def _licence(song: tag.Song, evidence: list[str]) -> list[Problem]:
+    """Shape first, because a period that is not `<vendor>-<tier>-<YYYY>-<MM>` has nothing to match."""
+    period, created = song.provenance.licence_period, song.created
+    where = f'track {song.track_number} ({song.song_id} "{song.title}") claims {period}'
+    match = LICENCE_PERIOD.fullmatch(period)
+    if match is None:
+        return [Problem(song.album_id, f"{where}, which is not <vendor>-<tier>-<YYYY>-<MM>")]
+    out: list[Problem] = []
+    prefix = f"{match['month']}-{match['vendor']}-"
+    if not any(name.startswith(prefix) for name in evidence):
+        out.append(
+            Problem(song.album_id, f"{where}, and no file in music/{EVIDENCE_DIR}/ begins {prefix}")
+        )
+    if created is None:
+        out.append(
+            Problem(song.album_id, f"{where} and records no suno_created to prove the month")
+        )
+    elif created.astimezone(UTC).strftime("%Y-%m") != match["month"]:
+        detail = f"{where}, but was created {created.isoformat()} — another month's terms"
+        out.append(Problem(song.album_id, detail))
+    return out
