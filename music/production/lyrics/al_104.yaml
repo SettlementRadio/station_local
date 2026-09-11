@@ -31,8 +31,9 @@
 # per prompt and both arrived for each of them, and a pair matches one lyric twice — so the words
 # that prove every other take in the project could not choose between them, and `make
 # music-dispatch` refused the whole pile until the operator listened and chose, on 2026-09-03. Both
-# `take:` blocks name the generation that was not used, both rejects are kept under
-# `music/audio/RAW/M-34-REJECTED/`, and both are in the dispatch manifest as NOT DISPATCHED rows.
+# `take:` blocks name the generation that was not used, both rejects were kept under
+# `music/audio/RAW/M-34-REJECTED/` until the operator deleted them, and both stay in the dispatch
+# manifest as NOT DISPATCHED rows.
 
 album:
   id: al_104
@@ -146,8 +147,8 @@ songs:
       attempts: 2 # this prompt returned two takes one second apart and the other is
                   # cd1fadb9-e1d5-4fb9-bdb5-8d5d1a47c8e5, 4:57 against this one's 4:39.
                   # Both match the lyric at 100%, so the words could not separate them and
-                  # the operator chose by ear on 2026-09-03 (M-34). The other is kept at
-                  # music/audio/RAW/M-34-REJECTED/849_1.mp3 and is in the manifest.
+                  # the operator chose by ear on 2026-09-03 (M-34). The other was kept at
+                  # music/audio/RAW/M-34-REJECTED/849_1.mp3, since deleted; it is in the manifest.
       model_version: null # inherits generation.model_version (v5.5)
       generated_on: 2026-09-02
       prompt_used: null # null means the prompt above was used unchanged
@@ -226,8 +227,8 @@ songs:
                   # d1ac47c0-9984-4093-8ace-c43aabb899df. Both match the lyric at 100%; this
                   # one was chosen on 2026-09-03 because it is the one that sings what was
                   # written — a 16.9s run-up and a fade, where the other has no run-up and a
-                  # sustain against a declared 8 and fade. The rejected take is kept at
-                  # music/audio/RAW/M-34-REJECTED/850.mp3 and is in the manifest.
+                  # sustain against a declared 8 and fade. The rejected take was kept at
+                  # music/audio/RAW/M-34-REJECTED/850.mp3, since deleted; it is in the manifest.
       model_version: null # inherits generation.model_version (v5.5)
       generated_on: 2026-09-02
       prompt_used: null # null means the prompt above was used unchanged

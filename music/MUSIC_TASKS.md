@@ -67,8 +67,8 @@ marked **NEXT**.
 | 3 · Tooling that needed audio | M-04 · M-05 · M-06 | **M-06** `music/catalogue.yaml` · 2026-08-16 | **all done.** The takes are measured (D-083), tagged (D-084), and joined into the one file the station's database ingests — 1,358 tracks, 45 of them playable, checked against the wiki by `make check` (D-085) |
 | **D · The duration rule** | M-50 | **M-50** three verses and a word floor · 2026-08-16 | **done.** §12 is ten rules: 3 verse sections and **288 sung words**, both live and green, with the pilot's four albums exempt by id and their 72 failures counted where they can be seen. Solos are §7 prose for lane-rock, Frontier Reels and void-lounge |
 | **4 · Style cards — the other 20 bands** | M-20 | **M-20** style cards for the other 20 bands · 2026-08-16 | **done.** All 25 layer-A bands carry a six-line card and every one of the 63 playable albums reads `yes` in `make music-albums`. The three soloing forms name their break instrument on the card; the two forms that take no solo exclude one. Two lead voices were decided here (D-089) |
-| **5 · The bulk — 7 genres, lyrics → audio → measure** | M-21 … M-39 | **M-27** void-lounge's 55 lyrics · 2026-09-03 | **M-36 is under way — 15 of void-lounge's 55 takes are filed (2026-09-10)**: After the Ferry's `al_144` and `al_145` whole and `al_146` 3 of 6, so **415 of the 500 now exist**. They are the first takes under Suno's August 10 terms, where only **a permitted download** is commercial and **5 downloads are left in September**, and each carries Suno's signed content credential, so they are kept exactly as downloaded and read `sealed` in `make music-tag` (D-117). The genre runs **0.965 seconds a sung word and averages 4:45** — slower than old-system. **M-34 is DONE and old-system sessions is finished** — 90 of 90 takes filed, measured, tagged and in the catalogue, all eleven records complete and all four bands whole on one model in one licence period. **400 of the 500 playable songs now exist**, and **every lyric written in this project has audio**; the 100 outstanding are the three genres whose lyrics are not written yet — void-lounge 55, core-harmonies 20, void-ballads 25 (M-27 · M-28 · M-29, then M-36 · M-37 · M-38). **The 46 came back on Suno after all, not on a second generator**, so nothing is split across vendors and the September evidence already covers them (D-105). **`make music-tag`'s unclaimed report drops from 48 files to 2** — the two rejected twins, which are kept on purpose. **M-27 is DONE and void-lounge has its words** — 55 lyrics across 9 albums, `al_144` … `al_152`, green on all ten rules, with the genre's only male lead and the only records in the catalogue with no piano on them. Next is **M-36**, void-lounge's audio, and **it is yours**: 55 takes, four bands, one band per sitting. **Two findings sit under M-27's Result and D-106.** Void-lounge's cards run **44–84 BPM**, slower than old-system's 58–124, so its floor-length lyrics come back near **4:29** at the slowest measured rate and an hour of it is eleven or twelve songs — **D-105 asked the three unwritten genres to pull the 500's average back and this one cannot.** The only lever left is §12 rule 10's 288, and moving it is the operator's call. **45 songs of lyrics remain** — core-harmonies 20 and void-ballads 25 (M-28 · M-29), each waiting on the audio card before it |
-| **7 · The July collection** | M-52 · M-53 · M-54 · M-55 · M-56 | **M-56** the pile retired · 2026-09-02 | **the stage is closed and the collection is done.** `music/wiki/independents.yaml` carries **42 bands, 77 albums and 135 songs — 74 the station holds at `music/audio/unsigned/al_NNN/NN.mp3` and 61 titles it can only name**, all `label: unsigned`, all re-dated into 2613–2621 so the whole shelf is `gold` and none of it crowds the 500. **428 playable rows** in `music/catalogue.yaml`; 42 stub lyrics files `al_170` … `al_211` carry provenance and no lyrics; the July licence note covers **132** assets. `s_1362` *Cargo-Hold Lullaby* is a runaway the operator heard, `playable: false` on `al_245` (D-102), and `s_1368` *Departure Hymn* and `s_1369` *The Blue Cradle* went the same way on 2026-09-03 against canon fact 21 — layer B on `al_246`, audio deleted (D-104). **M-56 deleted `music/audio/RAW/music/` — 137 files — and kept the folder above it**: it still held `M-25-SECOND/`, the 48 takes M-34 needed, and the dispatch manifest, so the card's own "delete `music/audio/RAW/`" would have destroyed live work (D-103). **M-34 has since filed 46 of those 48**; the folder now holds only the manifest and the two rejected twins under `M-34-REJECTED/`. Check 4 caught three album retitles M-53 never wrote down and they are in the wiki now. **Nothing here blocks M-42 any more** |
+| **5 · The bulk — 7 genres, lyrics → audio → measure** | M-21 … M-39 | **M-27** void-lounge's 55 lyrics · 2026-09-03 | **M-36 is under way — 15 of void-lounge's 55 takes are filed (2026-09-10)**: After the Ferry's `al_144` and `al_145` whole and `al_146` 3 of 6, so **415 of the 500 now exist**. They are the first takes under Suno's August 10 terms, where only **a permitted download** is commercial and **5 downloads are left in September**, and each carries Suno's signed content credential, so they are kept exactly as downloaded and read `sealed` in `make music-tag` (D-117). The genre runs **0.965 seconds a sung word and averages 4:45** — slower than old-system. **M-34 is DONE and old-system sessions is finished** — 90 of 90 takes filed, measured, tagged and in the catalogue, all eleven records complete and all four bands whole on one model in one licence period. **400 of the 500 playable songs now exist**, and **every lyric written in this project has audio**; the 100 outstanding are the three genres whose lyrics are not written yet — void-lounge 55, core-harmonies 20, void-ballads 25 (M-27 · M-28 · M-29, then M-36 · M-37 · M-38). **The 46 came back on Suno after all, not on a second generator**, so nothing is split across vendors and the September evidence already covers them (D-105). **`make music-tag`'s unclaimed report drops from 48 files to 2** — the two rejected twins, which the operator has since deleted, so it now reports none. **M-27 is DONE and void-lounge has its words** — 55 lyrics across 9 albums, `al_144` … `al_152`, green on all ten rules, with the genre's only male lead and the only records in the catalogue with no piano on them. Next is **M-36**, void-lounge's audio, and **it is yours**: 55 takes, four bands, one band per sitting. **Two findings sit under M-27's Result and D-106.** Void-lounge's cards run **44–84 BPM**, slower than old-system's 58–124, so its floor-length lyrics come back near **4:29** at the slowest measured rate and an hour of it is eleven or twelve songs — **D-105 asked the three unwritten genres to pull the 500's average back and this one cannot.** The only lever left is §12 rule 10's 288, and moving it is the operator's call. **45 songs of lyrics remain** — core-harmonies 20 and void-ballads 25 (M-28 · M-29), each waiting on the audio card before it |
+| **7 · The July collection** | M-52 · M-53 · M-54 · M-55 · M-56 | **M-56** the pile retired · 2026-09-02 | **the stage is closed and the collection is done.** `music/wiki/independents.yaml` carries **42 bands, 77 albums and 135 songs — 74 the station holds at `music/audio/unsigned/al_NNN/NN.mp3` and 61 titles it can only name**, all `label: unsigned`, all re-dated into 2613–2621 so the whole shelf is `gold` and none of it crowds the 500. **428 playable rows** in `music/catalogue.yaml` when it closed (489 on 2026-09-10); 42 stub lyrics files `al_170` … `al_211` carry provenance and no lyrics; the July licence note covers **132** assets. `s_1362` *Cargo-Hold Lullaby* is a runaway the operator heard, `playable: false` on `al_245` (D-102), and `s_1368` *Departure Hymn* and `s_1369` *The Blue Cradle* went the same way on 2026-09-03 against canon fact 21 — layer B on `al_246`, audio deleted (D-104). **M-56 deleted `music/audio/RAW/music/` — 137 files — and kept the folder above it**: it still held `M-25-SECOND/`, the 48 takes M-34 needed, and the dispatch manifest, so the card's own "delete `music/audio/RAW/`" would have destroyed live work (D-103). **M-34 has since filed 46 of those 48**; the folder now holds only the manifest — the two rejected twins once under `M-34-REJECTED/` were deleted by the operator (confirmed 2026-09-11), and the manifest still records them. Check 4 caught three album retitles M-53 never wrote down and they are in the wiki now. **Nothing here blocks M-42 any more** |
 | 6 · Hand over | M-41 · M-42 | — nothing yet | last |
 
 **Read the Last done column, not your memory.** Two stages run at once (below), so "the last thing
@@ -97,7 +97,7 @@ and 3 are all closed: the wiki is frozen, the tooling exists and is green on the
 **M-19 passed on 2026-08-16**, which was the one decision everything after it was conditional on.
 Nothing is blocked on a judgement any more.
 
-**Stage 5 was 455 songs and 285 of them are left, and it alternates.** M-50 has fixed the writing
+**Stage 5 was 455 songs and 85 of them are left, and it alternates.** M-50 has fixed the writing
 rules the pilot showed were needed, M-20 has given the other twenty bands a fixed voice, and stage 5
 goes genre by genre — an `[agent]` lyrics card and a `[you]` Suno card at a time, a genre finished
 before the next one starts. That pairing is the point: a problem shows up after about sixty songs
@@ -106,10 +106,11 @@ rather than running side by side.**
 
 **Four genres are finished and the fifth has its words.** Relay-pop is 105 of 105, lane-rock is
 110 of 110, Frontier Reels closed on 2026-08-28 (M-33) and old-system sessions closed on 2026-09-03
-(M-34) — 400 of the 500 exist, and every lyric written before this session has audio. **M-27 closed
+(M-34) — 400 of the 500 existed then, and every lyric written up to then had audio. **M-27 closed
 on 2026-09-03** — void-lounge's 55 lyrics across 9 albums, written and green on all ten of §12's
-rules, at the word floor plus seventeen. **M-36 is next and it is yours**: 55 takes, four bands, one
-band per sitting, and this is the genre with the catalogue's only male lead and its only records with
+rules, at the word floor plus seventeen. **M-36 is under way and it is yours**: 15 of 55 takes were
+filed on 2026-09-10, so 415 of the 500 exist, and the rest is paced by Suno's monthly download
+allowance (D-117). It is four bands, one band per sitting, and this is the genre with the catalogue's only male lead and its only records with
 no piano on them — a folded late-club house in the core, and two bands on a storm coast who disagree
 about whose music it is.
 
@@ -1456,8 +1457,8 @@ tagged and in the catalogue** — `music/audio/label_7/al_103`, `al_104` and `al
 **old-system sessions is 90 of 90, all eleven records complete, and all four of its bands finished**.
 **400 of the 500 exist, and every lyric written in this project now has audio**: 474 songs carry a
 take, 474 files sit under `music/audio/`, and `make music-tag`'s unclaimed sweep is down from 48
-files to 2 — the two rejected twins below, which are kept deliberately and will always read as
-unclaimed because the sweep covers the staging area too.
+files to 2 — the two rejected twins below, which were kept deliberately at the time and have since
+been deleted by the operator, so the sweep now reports none.
 **The second generator never happened, and that closes three worries at once** (D-105). The operator
 generated all 46 on Suno v5.5 on **2026-09-02**, in seven sittings across five hours: `al_103` in
 four minutes fifteen — the fastest record in the catalogue — then `al_104` within the hour, so
@@ -1478,8 +1479,9 @@ choice.** Tracks 1 and 2 of `al_104` both arrived as the two takes Suno returns 
 a pair claims one lyric twice — so the words that prove every other take in this project could not
 separate them and the pile was refused until the operator listened. `s_0849` went to the shorter
 take by ear; `s_0850` went to the one that sings what was written, a 16.9-second run-up and a fade
-against the other's no run-up and a sustain. Both rejects are kept under
-`music/audio/RAW/M-34-REJECTED/` and both are in the dispatch manifest as NOT DISPATCHED rows.
+against the other's no run-up and a sustain. Both rejects were kept under
+`music/audio/RAW/M-34-REJECTED/`; the operator has since deleted the files, and both stay in the
+dispatch manifest as NOT DISPATCHED rows.
 **Two measurements the operator should see before M-27's lyrics are written.** This genre is **much
 slower than any other: 0.882 seconds per sung word**, against Frontier Reels' 0.698, lane-rock's
 0.779 and relay-pop's 0.746 — so its lyrics, written for 3:36, came back averaging **4:30**, and
@@ -1604,6 +1606,14 @@ and 10 sustain. Suno gave back two fades out of seventeen asked for and turned t
 ending. On a form this slow a sustain and a fade are a close call by ear, which is worth knowing
 before the remaining 52 are made somewhere else.
 All 348 playable songs now average **3:50** against §7's 3:30.
+Old-system sessions passes, parts 2 and 3, 2026-09-01 and 2026-09-03 — **the other 52 measured and
+tagged, and the genre is whole at 90 of 90.** Recorded at the time under M-34's Result and entered
+here on 2026-09-11 from the rebuilt catalogue, which re-measures every take. The 52 average **4:37**,
+3:19 to 5:33, nothing under 2:00. Ramps: 13 of 52 reach 8 seconds (25%) and 7 reach 15 (13%).
+Outros: **21 cold · 5 fade · 26 sustain**. **The whole genre, 90 takes:** average **4:30**, 23 reach 8
+seconds (26%, against §7's 40%) and 13 reach 15 (14%, against 15%), and outros land **35 cold · 7
+fade · 48 sustain** — 39 / 8 / 53 against §7's 30 / 45 / 25. The fade is the miss, as part 1 found.
+The 400 commissioned songs averaged 3:56 when M-34 closed.
 Void-lounge pass, part 1, 2026-09-10 — **15 of 55 measured, and none tagged, on purpose.** These
 are the first takes carrying Suno's signed content credential, which any write breaks, so
 `make music-tag` reads them as `sealed` and their four values stay in the lyrics files and the

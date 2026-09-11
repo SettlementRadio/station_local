@@ -83,22 +83,22 @@ phase, so the person who has to write all of it can see it at once.
 
 | Item | Due for | Rough size | Can start |
 |---|---|---|---|
-| **Canon seed** (C1) | **C** | ~150 facts minimum, all seventeen domains present | **now** — markdown, no machine |
+| **Canon seed** (C1) | **C** | ~150 facts minimum, all seventeen domains present | **done** — 450 active facts across all seventeen domains; the CR-01 – CR-09 revision closed (D-116) |
 | **`banned-entities.yaml`** (C8) | **C** | a list, grown by `make banned-add` thereafter | **now** |
-| **Cast cards + speech profiles** (C2) | **D** | six people: breakfast host, evening host, scripted newsreader, chart voice, two beat correspondents | **now** — drafting; the profiles need the register spec |
+| **Cast cards + speech profiles** (C2) | **D** | six people: breakfast host, evening host, scripted newsreader, chart voice, two beat correspondents | **drafted** — all six with speech profiles in `cast/CAST.md`; nothing validates them until D, and they predate the canon revision |
 | **Voice reference clips** (C3) | **D** | 6 × 10–20s WAV, committed, with `voices/PROVENANCE.md` | after the TTS engine is chosen (A) |
 | **Stock voice bank** (C9) | **D** | 12–20 clips, varied by age, register and settlement | after A |
 | **`grid.yaml`** (C4) | **D** | ~30 programme entries from PROGRAMMING §8 | **now** — the grid is written and validated |
 | **Pool pieces** (C7) | **E** | 37 minimum across three length bands, all filler — idents are imaging (D-008) | after D |
 | **Imaging + jingles** (C6) | **F** | **~30 jingle sets** — one per strand, each an open, close and bed, plus a sting for news — and the station furniture on top. Call it 100+ pieces, listed in `imaging/catalogue.yaml` (D-093). **56 already exist** — see `music/jingles/README.md` | **partly done** — the remainder after F's Suno account |
-| **Music wiki** (C5a) | **F** | **~100 musicians · ~195 albums · ~1,700 song titles**, spanning ~200 years in three layers (D-044) | **now** — text only, no account, no hardware |
-| **Music audio** (C5b) | **F** | **500 songs** — the playable layer of the wiki, plus lyrics and style cards | after F's Suno account |
+| **Music wiki** (C5a) | **F** | **~100 musicians · ~195 albums · ~1,700 song titles**, spanning ~200 years in three layers (D-044) | **done** — frozen at M-15, 2026-08-14 |
+| **Music audio** (C5b) | **F** | **500 songs** — the playable layer of the wiki, plus lyrics and style cards | **under way** — 415 of 500 on 2026-09-10, paced by Suno's monthly download allowance (D-117) |
 | **The archive** | **H** | ~4,000 speech-minutes, ~165 hours | **not before F** (D-006) |
-| **LICENSE decision** (C10) | **J** | code and canon almost certainly want different terms | **now** |
+| **LICENSE decision** (C10) | **J** | code and canon almost certainly want different terms | **decided** — `LICENSE` is in the repo, all rights reserved except the paths its Part 2 names; the legal review is still owed |
 
-**Four items can start before any hardware arrives** — canon, banned entities, cast drafting and
-`grid.yaml`. Canon is the big one: it gates phase C and is the largest single thing only the
-operator can make.
+**Four items could start before any hardware arrived** — canon, banned entities, cast drafting and
+`grid.yaml`. Canon and the cast drafts are done; **`banned-entities.yaml` and `grid.yaml` are the two
+still open**, and neither needs the machine.
 
 > **Imaging is not "a pack."** The grid has around thirty named strands and ARCHITECTURE §17a makes
 > a `jingle_set` mandatory for every one of them, so this is a hundred-odd short pieces, not a dozen.
@@ -177,7 +177,9 @@ freshness tier the grid ships at — and the writer-model field is narrowed to t
 - **Hardware** — Mac mini M4 16GB + external Thunderbolt SSD 2TB. Nothing in this phase starts
   without both.
 - **Accounts** — Hugging Face (model downloads) · **GitHub** (the repo and its three CI workflows).
-- **Content** — none.
+- **Content** — **T-002's two hand-written pieces**, both the operator's: about 60 minutes of
+  realistic two-hander scripts for the RTF measurement, and one brief for a 20-minute two-hander for
+  the cold read. Neither needs the machine to write, and both are needed the day it arrives.
 - **Depends on** — nothing.
 
 **Completes in ARCHITECTURE:** §21 repo layout · §22 toolchain · §23 config and secrets ·

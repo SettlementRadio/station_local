@@ -17,11 +17,11 @@ furniture around it (`PHASES.md`, "The map").
 **Numbers are identities, not order.** `I-06` names one card for the life of the project. The order
 is the order the cards are printed in; the card to work is the one marked **NEXT**.
 
-> ### Status: every card below is a DRAFT
+> ### Status: accepted
 >
-> §33 rule 3 — *card by card, and silence is not acceptance.* Nothing here is work until you have
-> accepted, rewritten or rejected each card by number. When you have, this box comes out and `I-01`
-> is marked **NEXT**.
+> §33 rule 3 — *card by card, and silence is not acceptance.* **The operator accepted every card
+> below as written, I-01 … I-17, on 2026-09-11.** I-01 … I-03 had already run; the card to work is
+> the one marked **NEXT**.
 
 ---
 

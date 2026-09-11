@@ -137,7 +137,8 @@ dispatch again to file everything else, then put the keeper back on its own and 
 the matcher compares against every written lyric in the genre, so a pile of one still has to prove
 itself. Do not delete the reject: put it somewhere named, like `music/audio/RAW/M-34-REJECTED/`, and
 add a row for it to the manifest with `"song": null` and a `verified:` line saying which take won and
-why. M-34 did this for tracks 1 and 2 of `al_104` and it is the only record of the choice (D-105).
+why. M-34 did this for tracks 1 and 2 of `al_104` (D-105); the operator later deleted those two files,
+so their manifest rows are now the only record of the choice.
 
 **Every take is matched against every written lyric in the genre and filed only against the ones
 still waiting**, which is not the same thing. Topping up a single missing song against a pool of one
@@ -245,8 +246,8 @@ confidently describing last week's catalogue.
 
 **`playable: true` means the audio is on disk and measured.** Every other row is a title with no
 file — either a record the world knows and the station has never held (layer B), or a song whose
-Suno card has not run yet. Today that reads *45 playable, 1313 titles*; when the music job is
-finished it reads 500 and 858. A track that could not be measured is left unplayable and named in
+Suno card has not run yet. On 2026-09-10 it read *489 playable, 1004 titles*; when the music job
+is finished it reads 574 — the 500 plus the July collection's 74 — and 919. A track that could not be measured is left unplayable and named in
 red rather than given a guessed run-up.
 
 **Nothing in the file is hand-edited.** The next run overwrites it whole.
