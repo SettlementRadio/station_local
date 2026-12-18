@@ -3742,3 +3742,16 @@ file is read — `AwareDatetime`, which also stops `make music-tag` on that file
 23:30 on the last of the month has no knowable month; every value written so far ends in `Z`.
 **The tests are in `tests/unit/test_music_tag.py`, not `test_music.py`**, which the card's
 "its unit test" meant: that file is 375 lines and these would have taken it past §31's 400.
+
+### D-125 · The records agree with the disk and with later decisions — 2026-09-24
+
+**Operator's request: resolve the contradictions between documents.** Nothing new is decided; each
+line below now agrees with the files on disk or with a later entry here, which already outranked it
+(§32). ARCHITECTURE §21: `music/` holds the wiki, lyrics and catalogue, and the takes sit in
+`music/audio/`, gitignored (D-051). §35 C10 is closed by D-032, its review in J (D-123). CLAUDE.md
+routes `I-` cards to `imaging/IMAGING_TASKS.md`, as that file already said. PHASES: `grid.yaml` is
+not written. TASKS: four hardware cards, not five; no music card count; T-002's note was stale.
+PROGRAMMING §9: the `W` line is ~39, as its own table says. PRODUCT §4: The Count is Friday's
+(D-010). README: `src/` is MIT (LICENSE Part 2). **Left for the operator:** §2's memory timetable
+has retrieval alone until 20:40, but §14 runs the tick on the writer at 20:05; and LICENSE Part 2
+still says no code exists.

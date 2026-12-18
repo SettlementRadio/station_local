@@ -2882,7 +2882,8 @@ settlement-radio/
 │                               # Never atomised, embedded or retrieved
 ├── canon/                      # authored world content; three named guides excluded (§7)
 ├── cast/                       # DJ cards + speech profiles (§11a, C2) — Tier 0, not canon
-├── music/                      # yaml manifests (audio files on the external volume)
+├── music/                      # wiki, lyrics, catalogue.yaml; takes in music/audio/, gitignored
+│                               # (D-051) — §4 moves them to the external volume
 ├── voices/                     # reference clips — COMMITTED, irreplaceable
 ├── config/                     # liquidsoap, icecast, grid.yaml (dayparts live in it),
 │                               # models.yaml, measured.yaml
@@ -3567,7 +3568,7 @@ when the work is split into tasks.
 | C7 | **Pool pieces** — 37 minimum across three length bands (§13) | eng **10** (back-timing cannot run without some pool at all) and eng **13c** (where the 37 minimum is reached and `make pool-check` goes green) |
 | C8 | **`banned-entities.yaml` seed** | eng 4 |
 | C9 | **Stock voice bank** — 12–20 synthetic reference clips for `figures` (§3), varied by age, register and settlement. Required by every two-way, interview, vox pop and package, i.e. by most of the grid | eng 8 |
-| C10 | **LICENSE decision** — the repo is public. Code and canon/voices probably want different terms; MIT or Apache-2.0 for `src/`, a restrictive or all-rights-reserved statement for `canon/`, `voices/` and `music/` | before the repo is public |
+| C10 | **LICENSE decision** — the repo is public. Code and canon/voices probably want different terms; MIT or Apache-2.0 for `src/`, a restrictive or all-rights-reserved statement for `canon/`, `voices/` and `music/` | **closed** — D-032, after the repo went public; its legal review is in phase J |
 
 0. **Scaffold** — repo layout, toolchain, `config.py`, `log.py`, Makefile, hooks, CI (§21–22).
 0b. **Task zero: resolve the five model slots** to real downloadable artifacts and pin repo +

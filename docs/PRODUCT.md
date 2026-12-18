@@ -85,7 +85,7 @@ later today, and the statement that this is a fictional AI-generated broadcast.
 **Between the hours**, a programme with a shape. The morning magazine opens with the host, goes to a
 correspondent for two minutes on the tariff vote, runs a five-minute interview with someone affected
 by it, plays ninety seconds of settlement voices reacting, reads a letter, and hands back to the
-newsroom. In the afternoon, a chart with real movement — the one music programme of the day. Late
+newsroom. On Friday afternoon, a chart with real movement — the one music programme of the daytime. Late
 at night the music returns properly: a show whose host knows which label released the record, then
 one long piece — a label retrospective, an artist profile, the story of an album.
 

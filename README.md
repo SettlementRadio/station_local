@@ -8,7 +8,8 @@ batch on one Mac mini and streamed from one small Linux box. One operator. No li
 - `docs/ADMIN.md` — how to run it
 - `docs/TASKS.md` — what is being built right now
 
-The code is public and readable. Nothing here is licensed for reuse — see `LICENSE`.
+The code is public and readable. The code is MIT-licensed and everything else is all rights
+reserved — see `LICENSE` for which paths are which.
 
 ## Install from scratch
 

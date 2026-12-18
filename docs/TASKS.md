@@ -4,11 +4,11 @@ Current work only, maximum 10 items (ARCHITECTURE §33). WIP is 1 for agent task
 items sit alongside them and do not consume the slot.
 
 **The music content track is not here. It lives in `music/MUSIC_TASKS.md`** — one long sequence of
-42 cards that does not fit a ten-item window (D-053). Nothing on this page depends on it.
+cards that does not fit a ten-item window (D-053). Nothing on this page depends on it.
 
 **Phase B · The Transmitter**, running beside the part of **Phase A** that needs no hardware
 (`docs/PHASES.md`: A and B are independent, and B is the phase to run while hardware is in transit).
-A's five hardware-bound cards — T-005, T-006, T-008, T-009 — are out until the machine arrives and
+A's four hardware-bound cards — T-005, T-006, T-008, T-009 — are out until the machine arrives and
 return with those numbers.
 
 **Numbers are identities, not order.** What runs next is the card marked IN PROGRESS; what runs
@@ -116,6 +116,5 @@ Check: Two things exist. First, a set of scripts totalling 60 minutes of speech 
 two-handers with overlaps, nonverbal beats and idents, not one long monologue. Second, one
 hand-written context for a 20-minute two-hander: a page of world detail, who the two speakers are,
 and what the programme is about. No retrieval, no canon pipeline, no grid.
-Note: `PHASES.md` says Phase A needs no content. It does — neither piece has a C-number in the
-content track, and the phase document needs the correction.
+Note: `PHASES.md` A lists both pieces as its content; neither has a C-number in the content track.
 

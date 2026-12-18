@@ -482,7 +482,7 @@ Speech is ~75% of a talk slot; the rest is imaging, beds and links.
 | **Fresh speech, weekday** | | **~526 min** |
 
 Airings cost nothing; **only production costs render time**, which is why the `W` and `R` rows carry
-zero and the amortised production line carries 27.
+zero and the amortised production line carries ~39.
 
 **A weekend day** is the same 1,440 minutes with twelve slots overridden. `F` falls from 532 to 224
 slot minutes and archive rises to 784 (Sat) / 812 (Sun):

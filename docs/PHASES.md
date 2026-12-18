@@ -88,7 +88,7 @@ phase, so the person who has to write all of it can see it at once.
 | **Cast cards + speech profiles** (C2) | **D** | six people: breakfast host, evening host, scripted newsreader, chart voice, two beat correspondents | **drafted** — all six with speech profiles in `cast/CAST.md`; nothing validates them until D, and they predate the canon revision |
 | **Voice reference clips** (C3) | **D** | 6 × 10–20s WAV, committed, with `voices/PROVENANCE.md` | after the TTS engine is chosen (A) |
 | **Stock voice bank** (C9) | **D** | 12–20 clips, varied by age, register and settlement | after A |
-| **`grid.yaml`** (C4) | **D** | ~30 programme entries from PROGRAMMING §8 | **now** — the grid is written and validated |
+| **`grid.yaml`** (C4) | **D** | ~30 programme entries from PROGRAMMING §8 | **now** — the schedule exists as the table in PROGRAMMING §8; `grid.yaml` itself is not written |
 | **Pool pieces** (C7) | **E** | 37 minimum across three length bands, all filler — idents are imaging (D-008) | after D |
 | **Imaging + jingles** (C6) | **F** | **~30 jingle sets** — one per strand, each an open, close and bed, plus a sting for news — and the station furniture on top. Call it 100+ pieces, listed in `imaging/catalogue.yaml` (D-093). **56 already exist** — see `music/jingles/README.md` | **partly done** — the remainder after F's Suno account |
 | **Music wiki** (C5a) | **F** | **~100 musicians · ~195 albums · ~1,700 song titles**, spanning ~200 years in three layers (D-044) | **done** — frozen at M-15, 2026-08-14 |
